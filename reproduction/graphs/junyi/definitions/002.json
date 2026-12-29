@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK275: exponents 4 [exponents-radicals]\nK394: logarithms 1 [exponents-radicals]\nK395: logarithms 2 [exponents-radicals]\nK463: multiplying and dividing scientific notation [exponents-radicals]\nK476: multiplying radicals [exponents-radicals]\nK581: radical equations [exponents-radicals]\nK582: radical multiplication and division [exponents-radicals]\nK645: scientific notation [exponents-radicals]\nK646: scientific notation decimals [exponents-radicals]\nK647: scientific notation intuition [exponents-radicals]\nK674: significant figures 1 [exponents-radicals]\nK685: simplify the root type [exponents-radicals]\nK686: simplifying expressions with exponents [exponents-radicals]\nK688: simplifying radicals [exponents-radicals]\nK717: square root calculation 3 [exponents-radicals]\nK718: square roots [exponents-radicals]\nK719: square roots 2 [exponents-radicals]\nK754: the four arithmetic exponentially [exponents-radicals]\nK164: converting between point slope and slope intercept [linear-equations-and-inequalitie]\nK165: converting between slope intercept and standard form [linear-equations-and-inequalitie]\nK256: equation of a line [linear-equations-and-inequalitie]\nK324: graphing inequalities [linear-equations-and-inequalitie]\nK325: graphing inequalities 2 [linear-equations-and-inequalitie]\nK326: graphing linear equations [linear-equations-and-inequalitie]\nK330: graphing points [linear-equations-and-inequalitie]\nK331: graphing points 2 [linear-equations-and-inequalitie]\nK333: graphing points fraction 2 [linear-equations-and-inequalitie]\nK338: graphs of linear equations [linear-equations-and-inequalitie]\nK344: identifying points 1 [linear-equations-and-inequalitie]\nK345: identifying points 2 [linear-equations-and-inequalitie]\nK360: interpreting linear equations [linear-equations-and-inequalitie]\nK385: line graph intuition [linear-equations-and-inequalitie]\nK386: line relationships [linear-equations-and-inequalitie]\nK398: marking inequalities range on a number line [linear-equations-and-inequalitie]\nK438: moving points [linear-equations-and-inequalitie]\nK544: plugging in values [linear-equations-and-inequalitie]\nK545: point slope form [linear-equations-and-inequalitie]\nK627: relationships linear equations [linear-equations-and-inequalitie]\nK694: slope intercept form [linear-equations-and-inequalitie]\nK695: slope of a line [linear-equations-and-inequalitie]\nK699: solving for the x-intercept [linear-equations-and-inequalitie]\nK700: solving for the y-intercept [linear-equations-and-inequalitie]\nK12: adding and subtracting polynomials [polynomials]\nK113: combinations of polynomials [polynomials]\nK117: common factor [polynomials]"
+      }
+    ]
+  },
+  "response": {
+    "id": "691df775-d61d-43b8-bd58-9b179202958c",
+    "created": 1797207345,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 730,
+      "completion_tokens": 442,
+      "total_tokens": 1172,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 730
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K275: evaluating powers with positive integer exponents.\nK394: evaluating logarithms as inverse exponential statements.\nK395: applying logarithm properties to simplify expressions.\nK463: multiplying and dividing numbers in scientific notation.\nK476: multiplying radical expressions using product rules.\nK581: solving equations containing radical expressions.\nK582: multiplying and dividing radical expressions.\nK645: expressing numbers as coefficient times power of ten.\nK646: converting decimal numbers to scientific notation.\nK647: estimating magnitude using scientific notation.\nK674: counting meaningful digits in measurements.\nK685: identifying root type for simplification.\nK686: simplifying expressions using exponent rules.\nK688: simplifying radical expressions to simplest form.\nK717: computing square roots of larger numbers.\nK718: finding square roots of numbers.\nK719: evaluating square roots with simplification.\nK754: performing arithmetic operations on exponential expressions.\nK164: rewriting equations between point-slope and slope-intercept.\nK165: rewriting equations between slope-intercept and standard form.\nK256: writing equations representing linear relationships.\nK324: graphing linear inequalities in two variables.\nK325: graphing systems of linear inequalities.\nK326: graphing linear equations on coordinate plane.\nK330: plotting ordered pairs on coordinate plane.\nK331: plotting points with integer coordinates.\nK333: plotting points with fractional coordinates.\nK338: interpreting graphs representing linear equations.\nK344: identifying coordinates of plotted points.\nK345: identifying points from coordinate descriptions.\nK360: interpreting slope and intercepts in context.\nK385: recognizing linear patterns from graphs.\nK386: identifying parallel and perpendicular line relationships.\nK398: representing inequality solutions on number line.\nK438: repositioning points on coordinate plane.\nK544: substituting values into expressions or equations.\nK545: writing equations in point-slope form.\nK627: recognizing relationships expressed by linear equations.\nK694: writing equations in slope-intercept form.\nK695: computing slope between two points.\nK699: finding x-intercept from linear equation.\nK700: finding y-intercept from linear equation.\nK12: adding and subtracting polynomial expressions.\nK113: performing combined operations on polynomials.\nK117: identifying greatest common factor of expressions."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "nodes": [
+    "K794",
+    "K825",
+    "K59",
+    "K145",
+    "K231",
+    "K232",
+    "K233",
+    "K234",
+    "K279",
+    "K292",
+    "K313",
+    "K314",
+    "K323",
+    "K340",
+    "K377",
+    "K378",
+    "K379",
+    "K552",
+    "K553",
+    "K671",
+    "K755",
+    "K10",
+    "K21",
+    "K22",
+    "K27",
+    "K28",
+    "K35",
+    "K38",
+    "K127",
+    "K128",
+    "K129",
+    "K142",
+    "K166",
+    "K167",
+    "K169",
+    "K170",
+    "K199",
+    "K203"
+  ],
+  "edges": [
+    [
+      "K794",
+      "K825",
+      {
+        "weight": 1.0,
+        "description": "P: decimal notation precedes decimal movement",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K825",
+      "K169",
+      {
+        "weight": 1.0,
+        "description": "P: fraction to decimal supports decimal notation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K59",
+      "K292",
+      {
+        "weight": 1.0,
+        "description": "P: computing GCF LCM enables applications",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K59",
+      "K279",
+      {
+        "weight": 1.0,
+        "description": "S: both apply factors and multiples",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K145",
+      "K231",
+      {
+        "weight": 1.0,
+        "description": "P: divisibility helps identify composite numbers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K145",
+      "K553",
+      {
+        "weight": 1.0,
+        "description": "P: primes contrast with composite numbers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K231",
+      "K232",
+      {
+        "weight": 1.0,
+        "description": "P: basic divisibility precedes even division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K231",
+      "K233",
+      {
+        "weight": 1.0,
+        "description": "P: divisibility intuition precedes even division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K231",
+      "K234",
+      {
+        "weight": 1.0,
+        "description": "P: divisibility rules support even division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K292",
+      "K340",
+      {
+        "weight": 1.0,
+        "description": "P: GCD concept enables computing GCF",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K292",
+      "K378",
+      {
+        "weight": 1.0,
+        "description": "P: LCM concept enables computing LCM",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K292",
+      "K323",
+      {
+        "weight": 1.0,
+        "description": "S: both compute GCD and LCM",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K292",
+      "K671",
+      {
+        "weight": 1.0,
+        "description": "S: both find GCF and LCM",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K292",
+      "K313",
+      {
+        "weight": 1.0,
+        "description": "P: computing GCF LCM enables word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K292",
+      "K379",
+      {
+        "weight": 1.0,
+        "description": "P: computing GCF LCM enables combined problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K314",
+      "K340",
+      {
+        "weight": 1.0,
+        "description": "P: GCD concept enables real-world sharing",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K323",
+      "K671",
+      {
+        "weight": 1.0,
+        "description": "S: both compute GCD and LCM",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K340",
+      "K552",
+      {
+        "weight": 1.0,
+        "description": "P: prime factorization computes GCD",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K377",
+      "K378",
+      {
+        "weight": 1.0,
+        "description": "P: LCM concept enables LCM word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K378",
+      "K552",
+      {
+        "weight": 1.0,
+        "description": "P: prime factorization computes LCM",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K552",
+      "K755",
+      {
+        "weight": 1.0,
+        "description": "P: prime factorization illustrates unique factorization",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K10",
+      "K21",
+      {
+        "weight": 1.0,
+        "description": "P: adding fractions precedes add subtract",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K10",
+      "K35",
+      {
+        "weight": 1.0,
+        "description": "S: both add fractions with unlike denominators",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K21",
+      "K22",
+      {
+        "weight": 1.0,
+        "description": "P: common denominators precede unlike denominators",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K21",
+      "K35",
+      {
+        "weight": 1.0,
+        "description": "S: both add fractions with varying denominators",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K27",
+      "K28",
+      {
+        "weight": 1.0,
+        "description": "P: basic mixed numbers precede advanced",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K27",
+      "K170",
+      {
+        "weight": 1.0,
+        "description": "P: converting mixed numbers enables operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K127",
+      "K128",
+      {
+        "weight": 1.0,
+        "description": "P: basic comparison precedes unlike denominators",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K128",
+      "K203",
+      {
+        "weight": 1.0,
+        "description": "P: denominator comparison supports unlike comparison",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K128",
+      "K129",
+      {
+        "weight": 1.0,
+        "description": "P: comparing fractions precedes improper mixed",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K129",
+      "K170",
+      {
+        "weight": 1.0,
+        "description": "P: converting mixed improper enables comparison",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K142",
+      "K199",
+      {
+        "weight": 1.0,
+        "description": "P: decomposing fractions supports complex fractions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K166",
+      "K167",
+      {
+        "weight": 1.0,
+        "description": "P: basic decimal conversion precedes advanced",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K166",
+      "K169",
+      {
+        "weight": 1.0,
+        "description": "S: both convert between decimals and fractions",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

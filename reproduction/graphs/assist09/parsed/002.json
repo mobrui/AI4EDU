@@ -1,0 +1,205 @@
+{
+  "nodes": [
+    "K21",
+    "K22",
+    "K23",
+    "K25",
+    "K26",
+    "K27",
+    "K28",
+    "K29",
+    "K50",
+    "K86",
+    "K87",
+    "K88",
+    "K89",
+    "K90",
+    "K91",
+    "K92",
+    "K93",
+    "K94",
+    "K95"
+  ],
+  "edges": [
+    [
+      "K21",
+      "K92",
+      {
+        "weight": 1.0,
+        "description": "P: nets underlies prism surface area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K21",
+      "K91",
+      {
+        "weight": 1.0,
+        "description": "P: nets underlies cylinder surface area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K22",
+      "K28",
+      {
+        "weight": 1.0,
+        "description": "S: both involve measurement units",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K23",
+      "K50",
+      {
+        "weight": 1.0,
+        "description": "P: scale factor underlies dimension change effects",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K23",
+      "K29",
+      {
+        "weight": 1.0,
+        "description": "S: both involve proportional reasoning",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K25",
+      "K91",
+      {
+        "weight": 1.0,
+        "description": "P: circle area underlies cylinder surface area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K25",
+      "K93",
+      {
+        "weight": 1.0,
+        "description": "P: circle area underlies cylinder volume",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K25",
+      "K26",
+      {
+        "weight": 1.0,
+        "description": "S: both describe circle measurements",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K26",
+      "K91",
+      {
+        "weight": 1.0,
+        "description": "P: circumference underlies cylinder curved surface",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K27",
+      "K28",
+      {
+        "weight": 1.0,
+        "description": "P: measuring lengths supports perimeter",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K27",
+      "K86",
+      {
+        "weight": 1.0,
+        "description": "P: perimeter supports irregular figure area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K29",
+      "K50",
+      {
+        "weight": 2.0,
+        "description": "P: scale factor enables similar figure calculations\nS: both involve similar figure proportions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K86",
+      "K88",
+      {
+        "weight": 1.0,
+        "description": "P: rectangle area supports irregular figure area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K86",
+      "K90",
+      {
+        "weight": 1.0,
+        "description": "P: triangle area supports irregular figure area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K87",
+      "K88",
+      {
+        "weight": 1.0,
+        "description": "P: rectangle area underlies parallelogram area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K87",
+      "K89",
+      {
+        "weight": 1.0,
+        "description": "S: both use base and height for area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K88",
+      "K90",
+      {
+        "weight": 1.0,
+        "description": "P: rectangle area underlies triangle area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K88",
+      "K92",
+      {
+        "weight": 1.0,
+        "description": "P: rectangle area underlies prism surface area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K88",
+      "K94",
+      {
+        "weight": 1.0,
+        "description": "P: rectangle area underlies prism volume",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K89",
+      "K90",
+      {
+        "weight": 1.0,
+        "description": "P: triangle area underlies trapezoid area",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

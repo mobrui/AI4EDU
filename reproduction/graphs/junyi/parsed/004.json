@@ -1,0 +1,287 @@
+{
+  "nodes": [
+    "K284",
+    "K285",
+    "K286",
+    "K287",
+    "K288",
+    "K289",
+    "K451",
+    "K452",
+    "K453",
+    "K454",
+    "K467",
+    "K468",
+    "K475",
+    "K549",
+    "K618",
+    "K211",
+    "K434",
+    "K566",
+    "K567",
+    "K712",
+    "K119",
+    "K120",
+    "K138",
+    "K139",
+    "K140",
+    "K141",
+    "K277",
+    "K278",
+    "K290",
+    "K327",
+    "K328",
+    "K329",
+    "K569",
+    "K574",
+    "K575",
+    "K689",
+    "K690",
+    "K705"
+  ],
+  "edges": [
+    [
+      "K284",
+      "K285",
+      {
+        "weight": 1.0,
+        "description": "P: level one precedes level two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K284",
+      "K287",
+      {
+        "weight": 1.0,
+        "description": "P: basic factoring precedes grouping",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K285",
+      "K286",
+      {
+        "weight": 1.0,
+        "description": "P: level two precedes level three",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K285",
+      "K288",
+      {
+        "weight": 1.0,
+        "description": "P: factoring precedes two-variable factoring",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K286",
+      "K289",
+      {
+        "weight": 1.0,
+        "description": "P: advanced factoring precedes add-sub square",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K451",
+      "K452",
+      {
+        "weight": 1.0,
+        "description": "P: formula application precedes sum formula",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K452",
+      "K453",
+      {
+        "weight": 1.0,
+        "description": "S: sum and difference formulas similar",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K453",
+      "K454",
+      {
+        "weight": 1.0,
+        "description": "S: difference and subtraction formulas similar",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K467",
+      "K468",
+      {
+        "weight": 1.0,
+        "description": "P: half level precedes level one",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K468",
+      "K475",
+      {
+        "weight": 1.0,
+        "description": "P: multiplying expressions precedes polynomials",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K549",
+      "K618",
+      {
+        "weight": 1.0,
+        "description": "P: polynomial concept precedes recognizing factoring",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K211",
+      "K434",
+      {
+        "weight": 1.0,
+        "description": "S: distance and midpoint formulas similar",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K566",
+      "K567",
+      {
+        "weight": 1.0,
+        "description": "P: application follows theorem level one",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K567",
+      "K712",
+      {
+        "weight": 1.0,
+        "description": "P: Pythagorean theorem precedes special triangles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K119",
+      "K120",
+      {
+        "weight": 1.0,
+        "description": "P: common factors level one precedes level two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K119",
+      "K689",
+      {
+        "weight": 1.0,
+        "description": "P: common factors precede simplifying rationals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K138",
+      "K139",
+      {
+        "weight": 1.0,
+        "description": "S: same skill revised version",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K138",
+      "K140",
+      {
+        "weight": 1.0,
+        "description": "P: completing square level one precedes level two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K140",
+      "K141",
+      {
+        "weight": 1.0,
+        "description": "S: same skill revised version",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K277",
+      "K278",
+      {
+        "weight": 1.0,
+        "description": "P: unknown variables level one precedes level two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K290",
+      "K705",
+      {
+        "weight": 1.0,
+        "description": "P: factoring quadratics precedes solving by factoring",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K290",
+      "K569",
+      {
+        "weight": 1.0,
+        "description": "P: factoring quadratics precedes quadratic equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K327",
+      "K328",
+      {
+        "weight": 1.0,
+        "description": "P: half level precedes level one",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K328",
+      "K329",
+      {
+        "weight": 1.0,
+        "description": "P: level one precedes level two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K569",
+      "K574",
+      {
+        "weight": 1.0,
+        "description": "P: quadratic equations precede word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K574",
+      "K575",
+      {
+        "weight": 1.0,
+        "description": "S: quadratic word problems similar",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K689",
+      "K690",
+      {
+        "weight": 1.0,
+        "description": "P: simplifying level one precedes level two",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

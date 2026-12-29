@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK615: recognize graph zoom effect [similar-triangle]\nK675: similar triangles 1 [similar-triangle]\nK676: similar triangles 2 [similar-triangle]\nK677: similar triangles review [similar-triangle]\nK708: solving similar triangles 1 [similar-triangle]\nK709: solving similar triangles 2 [similar-triangle]\nK778: triangles similar nature [similar-triangle]\nK93: axis of symmetry [transformations]\nK293: finding axis of symmetry [transformations]\nK365: judging axis of symmetry [transformations]\nK737: symmetry concept and application [transformations]\nK46: altitude and hypotenuse [triangle-properties]\nK50: angle bisector theorem [triangle-properties]\nK54: angles 1 [triangle-properties]\nK55: angles 2 [triangle-properties]\nK97: basic concept of circumcenter [triangle-properties]\nK376: large angle long edge [triangle-properties]\nK480: nature of isosceles triangle [triangle-properties]\nK590: range of triangle sides 2 [triangle-properties]\nK767: triangle angles 1 [triangle-properties]\nK768: triangle angles sum [triangle-properties]\nK769: triangle central core concept [triangle-properties]\nK770: triangle inequality theorem [triangle-properties]\nK771: triangle length of side [triangle-properties]\nK772: triangle types [triangle-properties]\nK152: conditional statements 2 [logical-reasoning]\nK153: conditional statements and truth value [logical-reasoning]\nK163: converse inverse and contrapositive [logical-reasoning]\nK396: logical arguments deductive reasoning [logical-reasoning]\nK479: narrative and opposite narrative [logical-reasoning]\nK100: basic concepts of probability 1 [probability]\nK101: basic concepts of probability 2 [probability]\nK183: counting 1 [probability]\nK184: counting 2 [probability]\nK204: dependent probability [probability]\nK347: independent probability [probability]\nK537: permutations 1 [probability]\nK542: planting problems [probability]\nK554: probability 1 [probability]\nK92: average word problems [statistics]\nK103: calculating averages advanced [statistics]\nK121: common form for life [statistics]\nK185: creating bar charts 1 [statistics]\nK186: creating box and whisker plots [statistics]\nK248: draw a pie chart [statistics]"
+      }
+    ]
+  },
+  "response": {
+    "id": "d11f424e-06e2-46fa-adb6-897072ce4dd8",
+    "created": 1797207354,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 584,
+      "completion_tokens": 511,
+      "total_tokens": 1095,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 584
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K615: Identify enlarged or reduced graph images preserving shape via scale factor.\nK675: Identify corresponding parts and proportionality in similar triangles.\nK676: Apply similarity criteria to establish triangle similarity.\nK677: Review similar triangle properties and proportional reasoning.\nK708: Compute unknown side lengths using similar triangle proportions.\nK709: Solve multi-step similar triangle problems with ratios.\nK778: Understand triangles sharing equal angles have proportional sides.\nK93: Line dividing figure into mirror-image halves.\nK293: Calculate axis of symmetry from equation or graph.\nK365: Determine whether a line is an axis of symmetry.\nK737: Recognize and apply line symmetry in figures.\nK46: Relate altitude to hypotenuse in right triangles.\nK50: Angle bisector divides opposite side proportionally to adjacent sides.\nK54: Identify and classify angles by measure.\nK55: Apply angle relationships including complementary and supplementary.\nK97: Circumcenter is equidistant from triangle vertices.\nK376: Larger angles lie opposite longer sides in triangles.\nK480: Isosceles triangles have two equal sides and base angles.\nK590: Determine possible side lengths satisfying triangle inequality.\nK767: Find missing angles using triangle angle relationships.\nK768: Interior angles of a triangle sum to 180 degrees.\nK769: Core triangle properties connecting sides and angles.\nK770: Sum of two sides exceeds third side.\nK771: Calculate side lengths using triangle properties.\nK772: Classify triangles by sides and angles.\nK152: Analyze compound conditional statements and their components.\nK153: Determine truth values of conditional statements.\nK163: Form converse, inverse, and contrapositive of conditionals.\nK396: Construct valid deductive arguments from premises.\nK479: Distinguish statements from their negations.\nK100: Compute basic probabilities of simple events.\nK101: Apply fundamental probability rules to events.\nK183: Count outcomes using systematic enumeration methods.\nK184: Apply counting principles to determine event outcomes.\nK204: Calculate probability of dependent events.\nK347: Calculate probability of independent events.\nK537: Count ordered arrangements using permutation formulas.\nK542: Solve counting problems involving arranged objects.\nK554: Compute probabilities using favorable over total outcomes.\nK92: Solve word problems involving arithmetic mean.\nK103: Compute weighted and multi-step averages.\nK121: Interpret common statistical forms in real contexts.\nK185: Construct bar charts from data sets.\nK186: Create box-and-whisker plots from data.\nK248: Construct pie charts representing data proportions."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

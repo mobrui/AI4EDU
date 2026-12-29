@@ -1,0 +1,418 @@
+{
+  "nodes": [
+    "K732",
+    "K800",
+    "K810",
+    "K830",
+    "K36",
+    "K88",
+    "K90",
+    "K133",
+    "K235",
+    "K236",
+    "K237",
+    "K238",
+    "K239",
+    "K240",
+    "K241",
+    "K242",
+    "K243",
+    "K244",
+    "K245",
+    "K442",
+    "K443",
+    "K444",
+    "K445",
+    "K446",
+    "K447",
+    "K448",
+    "K449",
+    "K455",
+    "K456",
+    "K458",
+    "K459",
+    "K460",
+    "K84",
+    "K109",
+    "K212",
+    "K295",
+    "K356",
+    "K450",
+    "K486",
+    "K495",
+    "K513",
+    "K557",
+    "K558"
+  ],
+  "edges": [
+    [
+      "K732",
+      "K810",
+      {
+        "weight": 1.0,
+        "description": "P: equivalent fractions support unlike denominator subtraction",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K732",
+      "K830",
+      {
+        "weight": 1.0,
+        "description": "P: fraction writing supports subtraction of fractions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K800",
+      "K830",
+      {
+        "weight": 1.0,
+        "description": "P: fraction writing supports dividing objects",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K800",
+      "K244",
+      {
+        "weight": 1.0,
+        "description": "S: both are division word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K810",
+      "K830",
+      {
+        "weight": 1.0,
+        "description": "S: both concern fraction representations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K36",
+      "K88",
+      {
+        "weight": 1.0,
+        "description": "P: addition supports arithmetic word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K88",
+      "K90",
+      {
+        "weight": 1.0,
+        "description": "S: parallel arithmetic word problem sets",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K88",
+      "K84",
+      {
+        "weight": 1.0,
+        "description": "P: arithmetic word problems build reasoning",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K90",
+      "K84",
+      {
+        "weight": 1.0,
+        "description": "P: arithmetic word problems build reasoning",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K133",
+      "K445",
+      {
+        "weight": 1.0,
+        "description": "P: multiplication supports multiplicative comparison",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K235",
+      "K442",
+      {
+        "weight": 1.0,
+        "description": "S: parallel division and multiplication by 0.5",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K236",
+      "K237",
+      {
+        "weight": 1.0,
+        "description": "S: nearby division fact families",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K237",
+      "K443",
+      {
+        "weight": 1.0,
+        "description": "S: parallel division and multiplication by 1",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K238",
+      "K239",
+      {
+        "weight": 1.0,
+        "description": "S: nearby division fact families",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K239",
+      "K444",
+      {
+        "weight": 1.0,
+        "description": "S: parallel division and multiplication by 1.5",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K240",
+      "K445",
+      {
+        "weight": 1.0,
+        "description": "S: parallel division and multiplication by 2",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K241",
+      "K242",
+      {
+        "weight": 1.0,
+        "description": "S: nearby division fact families",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K242",
+      "K446",
+      {
+        "weight": 1.0,
+        "description": "S: parallel division and multiplication by 3",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K243",
+      "K447",
+      {
+        "weight": 1.0,
+        "description": "S: parallel division and multiplication by 4",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K244",
+      "K245",
+      {
+        "weight": 1.0,
+        "description": "S: parallel division word problem sets",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K244",
+      "K449",
+      {
+        "weight": 1.0,
+        "description": "S: both are division word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K245",
+      "K449",
+      {
+        "weight": 1.0,
+        "description": "S: both are division word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K442",
+      "K443",
+      {
+        "weight": 1.0,
+        "description": "S: nearby multiplication fact families",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K443",
+      "K444",
+      {
+        "weight": 1.0,
+        "description": "S: nearby multiplication fact families",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K444",
+      "K445",
+      {
+        "weight": 1.0,
+        "description": "S: nearby multiplication fact families",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K445",
+      "K446",
+      {
+        "weight": 1.0,
+        "description": "S: nearby multiplication fact families",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K446",
+      "K447",
+      {
+        "weight": 1.0,
+        "description": "S: nearby multiplication fact families",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K448",
+      "K513",
+      {
+        "weight": 1.0,
+        "description": "P: order of operations supports multiplication division order",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K448",
+      "K460",
+      {
+        "weight": 2.0,
+        "description": "S: both combine multiplication and division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K449",
+      "K456",
+      {
+        "weight": 1.0,
+        "description": "S: both are operation word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K455",
+      "K459",
+      {
+        "weight": 2.0,
+        "description": "P: area models support carrying multiplication\nS: both concern multi-digit multiplication",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K455",
+      "K458",
+      {
+        "weight": 1.0,
+        "description": "P: place value supports multiplying by tens",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K456",
+      "K450",
+      {
+        "weight": 1.0,
+        "description": "S: both are multiplication word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K458",
+      "K459",
+      {
+        "weight": 1.0,
+        "description": "S: both concern multi-digit multiplication",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K84",
+      "K109",
+      {
+        "weight": 1.0,
+        "description": "P: arithmetic reasoning supports puzzle solving",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K212",
+      "K557",
+      {
+        "weight": 1.0,
+        "description": "S: distributive property is a number property",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K212",
+      "K558",
+      {
+        "weight": 1.0,
+        "description": "P: number properties support distributive property",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K295",
+      "K356",
+      {
+        "weight": 1.0,
+        "description": "S: both concern arithmetic with signed values",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K486",
+      "K513",
+      {
+        "weight": 1.0,
+        "description": "P: notation reading supports order of operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K495",
+      "K557",
+      {
+        "weight": 1.0,
+        "description": "S: both concern number properties terminology",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K557",
+      "K558",
+      {
+        "weight": 1.0,
+        "description": "S: parallel number property sets",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

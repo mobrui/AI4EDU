@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK308: fractions word problem [fractions]\nK341: halves and fourths [fractions]\nK457: multiplicative problems [fractions]\nK469: multiplying fractions [fractions]\nK470: multiplying fractions 0.5 [fractions]\nK471: multiplying fractions and whole numbers word problems [fractions]\nK472: multiplying fractions by integers [fractions]\nK473: multiplying fractions word problems [fractions]\nK474: multiplying mixed numbers 1 [fractions]\nK515: ordering fractions [fractions]\nK516: ordering improper fractions and mixed numbers [fractions]\nK518: ordering numbers [fractions]\nK606: reading fractions in chinese [fractions]\nK619: recognizing fractions [fractions]\nK620: recognizing fractions 0.5 [fractions]\nK687: simplifying fractions [fractions]\nK722: subtract of positive negative fraction [fractions]\nK725: subtracting fractions [fractions]\nK726: subtracting fractions with common denominators [fractions]\nK732: subtraction of vary denominator fraction [fractions]\nK800: using fractions to divide pizzas pies and cakes [fractions]\nK810: visualizing equivalent fraction [fractions]\nK830: writing fractions 1 [fractions]\nK36: addition two numbers [multiplication-division]\nK88: arithmetic word problems [multiplication-division]\nK90: arithmetic word problems 2 [multiplication-division]\nK133: comparing with multiplication [multiplication-division]\nK235: division 0.5 [multiplication-division]\nK236: division 0.9 [multiplication-division]\nK237: division 1 [multiplication-division]\nK238: division 1.4 [multiplication-division]\nK239: division 1.5 [multiplication-division]\nK240: division 2 [multiplication-division]\nK241: division 2.9 [multiplication-division]\nK242: division 3 [multiplication-division]\nK243: division 4 [multiplication-division]\nK244: division word problems 1 [multiplication-division]\nK245: division word problems 2 [multiplication-division]\nK442: multiplication 0.5 [multiplication-division]\nK443: multiplication 1 [multiplication-division]\nK444: multiplication 1.5 [multiplication-division]\nK445: multiplication 2 [multiplication-division]\nK446: multiplication 3 [multiplication-division]\nK447: multiplication 4 [multiplication-division]\nK448: multiplication and division order [multiplication-division]"
+      }
+    ]
+  },
+  "response": {
+    "id": "47ebb37f-18ab-45fd-9171-2bd5fff267fb",
+    "created": 1797207350,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 609,
+      "completion_tokens": 438,
+      "total_tokens": 1047,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 609
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K308: Solving word problems involving fractions in real contexts.\nK341: Recognizing and working with halves and fourths.\nK457: Solving multiplication problems involving fractional quantities.\nK469: Multiplying two fractions numerically.\nK470: Multiplying fractions with factor 0.5.\nK471: Word problems multiplying fractions by whole numbers.\nK472: Multiplying fractions by integer values.\nK473: Word problems requiring multiplication of fractions.\nK474: Multiplying mixed numbers in basic cases.\nK515: Arranging fractions in ascending or descending order.\nK516: Ordering improper fractions and mixed numbers.\nK518: Ordering numbers including fractional values.\nK606: Reading fraction notation aloud in Chinese.\nK619: Identifying fractions from visual representations.\nK620: Recognizing fractions with value 0.5.\nK687: Reducing fractions to lowest terms.\nK722: Subtracting positive and negative fractions.\nK725: Subtracting fractions generally.\nK726: Subtracting fractions sharing common denominators.\nK732: Subtracting fractions with unlike denominators.\nK800: Dividing pizzas, pies, cakes using fractions.\nK810: Visualizing equivalent fractions via models.\nK830: Writing fractions from given representations.\nK36: Adding two numbers together.\nK88: Solving arithmetic word problems.\nK90: Solving arithmetic word problems, second set.\nK133: Comparing quantities using multiplication.\nK235: Division involving 0.5.\nK236: Division involving 0.9.\nK237: Division involving 1.\nK238: Division involving 1.4.\nK239: Division involving 1.5.\nK240: Division involving 2.\nK241: Division involving 2.9.\nK242: Division involving 3.\nK243: Division involving 4.\nK244: Division word problems, first set.\nK245: Division word problems, second set.\nK442: Multiplication involving 0.5.\nK443: Multiplication involving 1.\nK444: Multiplication involving 1.5.\nK445: Multiplication involving 2.\nK446: Multiplication involving 3.\nK447: Multiplication involving 4.\nK448: Applying order of operations with multiplication and division."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

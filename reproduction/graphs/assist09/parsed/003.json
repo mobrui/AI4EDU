@@ -1,0 +1,151 @@
+{
+  "nodes": [
+    "K30",
+    "K31",
+    "K32",
+    "K33",
+    "K36",
+    "K38",
+    "K39",
+    "K41",
+    "K42",
+    "K44",
+    "K48",
+    "K49",
+    "K51",
+    "K74",
+    "K75",
+    "K76",
+    "K78",
+    "K80",
+    "K82"
+  ],
+  "edges": [
+    [
+      "K30",
+      "K31",
+      {
+        "weight": 1.0,
+        "description": "P: equivalent fractions support conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K30",
+      "K75",
+      {
+        "weight": 1.0,
+        "description": "P: percents convert with fractions decimals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K31",
+      "K33",
+      {
+        "weight": 1.0,
+        "description": "P: equivalent fractions enable ordering fractions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K32",
+      "K36",
+      {
+        "weight": 1.0,
+        "description": "P: rounding helps order decimals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K36",
+      "K39",
+      {
+        "weight": 1.0,
+        "description": "P: rounding supports estimation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K38",
+      "K42",
+      {
+        "weight": 1.0,
+        "description": "S: inverse fraction operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K41",
+      "K82",
+      {
+        "weight": 1.0,
+        "description": "P: LCM needed for fraction addition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K42",
+      "K82",
+      {
+        "weight": 1.0,
+        "description": "S: fraction operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K44",
+      "K75",
+      {
+        "weight": 1.0,
+        "description": "P: percent of uses percents",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K44",
+      "K74",
+      {
+        "weight": 1.0,
+        "description": "P: discount uses percent of",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K48",
+      "K75",
+      {
+        "weight": 1.0,
+        "description": "P: finding percents uses percents",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K49",
+      "K76",
+      {
+        "weight": 2.0,
+        "description": "P: proportion relates to rates\nS: rate and proportion closely related",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K51",
+      "K76",
+      {
+        "weight": 1.0,
+        "description": "P: unit rate is a rate",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K78",
+      "K80",
+      {
+        "weight": 1.0,
+        "description": "S: decimal operations",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

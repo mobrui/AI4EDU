@@ -1,0 +1,724 @@
+﻿chunk,src,dst,kind,reason,strength,status
+0,47,48,P,P: angle classification precedes naming by measure,8,keep
+0,48,47,S,S: both concern angle types,7,keep
+0,190,191,S,S: cube and cuboid volume formulas,7,keep
+0,191,190,S,S: cuboid generalizes cube volume,6,keep
+0,672,190,P,P: cube side length underlies cube volume,7,keep
+0,672,191,P,P: relates cube side to cuboid formula,6,keep
+0,678,191,P,P: composite volume needs cuboid volume,7,keep
+0,678,190,P,P: composite volume needs cube volume,6,keep
+0,106,190,S,S: both involve cubic volume units,5,keep
+0,296,302,P,P: reciprocal division supports fractional parts,6,keep
+0,301,302,S,S: both concern fractions of quantities,5,keep
+0,656,657,P,P: sequence recognition precedes common difference,8,keep
+0,657,658,P,P: common difference enables extending sequences,8,keep
+0,656,658,P,P: recognizing sequences precedes extending them,7,keep
+0,512,519,S,S: both order objects by attribute,7,keep
+0,519,512,S,S: ordering objects includes ordering lengths,6,keep
+0,0,5,S,S: absolute value as distance and magnitude,8,keep
+0,0,359,P,P: absolute value definition enables context use,7,keep
+0,0,162,P,P: definition enables constructing expressions,7,keep
+0,1,0,P,P: operations require absolute value definition,7,keep
+0,2,1,P,P: properties follow add subtract operations,7,keep
+0,123,0,P,P: comparing magnitudes needs absolute value,7,keep
+0,123,5,S,S: both concern magnitude interpretation,6,keep
+0,201,0,S,S: opposites relate to absolute value,6,keep
+0,11,23,P,P: signed addition builds on number line addition,7,keep
+0,23,483,S,S: both use number line for negatives,7,keep
+0,11,6,P,P: signed addition extends to negative fractions,6,keep
+0,6,11,S,S: both add and subtract negatives,6,keep
+0,26,11,P,P: mixed forms extend signed addition,6,keep
+0,26,301,P,P: percentage conversion supports mixed operations,5,keep
+0,461,482,S,S: both multiply divide signed numbers,8,keep
+0,482,462,S,S: same skill different practice,8,keep
+0,461,11,P,P: signed multiplication builds on signed addition,6,keep
+0,481,361,P,P: word problems need negative number interpretation,7,keep
+0,481,461,P,P: word problems apply signed operations,6,keep
+0,361,483,P,P: real contexts precede number line location,6,keep
+0,488,489,S,S: same decimal number line skill,8,keep
+0,489,490,S,S: decimal placement to different limits,7,keep
+0,488,490,S,S: decimal number line placement,7,keep
+0,483,488,S,S: number line placement of numbers,6,keep
+1,489,490,P,P: extending decimal placement to 0.7,6,keep
+1,490,491,S,S: same decimal placement to 0.7,8,keep
+1,492,493,P,P: extending number placement to 3,6,keep
+1,493,494,P,P: extending number placement to 4,6,keep
+1,511,517,P,P: operations support ordering negatives,5,keep
+1,161,200,P,P: constant function supports defining functions,5,keep
+1,200,309,P,P: defining functions precedes function concepts,6,keep
+1,208,309,P,P: variation supports function concepts,4,keep
+1,246,247,P,P: introductory domain range precedes domain,7,keep
+1,247,589,S,S: domain and range are paired concepts,6,keep
+1,266,309,P,P: even odd functions build on function concepts,4,keep
+1,309,310,P,P: functions 1 precedes functions 2,8,keep
+1,310,311,P,P: functions 2 precedes functions 3,8,keep
+1,311,670,P,P: transformations build on function analysis,6,keep
+1,364,311,P,P: inverses build on function analysis,5,keep
+1,484,485,P,P: new definitions 1 precedes new definitions 2,7,keep
+1,570,571,P,P: quadratic concept precedes graphing,7,keep
+1,571,572,P,P: graphing precedes max min finding,6,keep
+1,572,573,P,P: max min precedes word problems,6,keep
+1,4,143,P,P: modulus supports polar form intuition,6,keep
+1,8,464,P,P: addition precedes multiplication of complex numbers,5,keep
+1,464,214,P,P: multiplication precedes division,6,keep
+1,346,464,P,P: powers of i support multiplication,5,keep
+1,143,753,P,P: polar intuition supports complex plane,6,keep
+1,253,254,P,P: circle equation 1 precedes circle equation 2,8,keep
+1,753,4,S,S: complex plane and modulus both geometric,5,keep
+2,253,254,P,P: circle equation derivation precedes applying circle equations,8,keep
+2,520,521,P,P: parabola locus intuition precedes connecting equations to properties,8,keep
+2,521,522,P,P: connecting parabola equations precedes analyzing parabola features,8,keep
+2,255,617,P,P: hyperbola equations support recognizing conic sections,6,keep
+2,257,617,P,P: ellipse equations support recognizing conic sections,6,keep
+2,253,617,P,P: circle equations support recognizing conic sections,6,keep
+2,272,273,P,P: introductory exponents precede negative and zero exponents,8,keep
+2,273,274,P,P: negative and zero exponents precede rational exponents,8,keep
+2,271,686,P,P: exponent rules enable simplifying expressions with exponents,8,keep
+2,275,148,P,P: evaluating integer powers precedes computing with power laws,7,keep
+2,148,754,P,P: power laws enable arithmetic on exponential expressions,7,keep
+2,64,271,P,P: index laws precede exponent rules,7,keep
+2,394,395,P,P: evaluating logarithms precedes applying logarithm properties,8,keep
+2,645,646,P,P: scientific notation form precedes converting decimals,8,keep
+2,645,647,P,P: scientific notation form precedes magnitude estimation,7,keep
+2,645,463,P,P: scientific notation form precedes multiplying and dividing,8,keep
+2,62,63,P,P: basic applications precede further applications,7,keep
+2,718,719,P,P: finding square roots precedes evaluating with simplification,8,keep
+2,718,717,P,P: basic square roots precede larger number computation,7,keep
+2,189,685,P,P: cube roots support identifying root type,6,keep
+2,685,688,P,P: identifying root type precedes simplifying radicals,8,keep
+2,13,688,P,P: adding radicals supports simplifying radicals,6,keep
+2,476,582,P,P: multiplying radicals precedes radical multiplication and division,8,keep
+2,688,581,P,P: simplifying radicals supports solving radical equations,7,keep
+2,164,165,P,P: point-slope conversion precedes standard form conversion,7,keep
+2,256,164,P,P: writing line equations precedes converting forms,7,keep
+2,256,324,P,P: line equations support graphing inequalities,6,keep
+2,62,645,S,S: both involve scientific notation applications,5,keep
+2,476,13,S,S: both involve radical expression operations,5,keep
+3,330,331,P,P: plotting integer points builds on plotting ordered pairs,8,keep
+3,331,333,P,P: fractional coordinates extend integer point plotting,7,keep
+3,330,344,S,S: plotting and identifying points are inverse skills,7,keep
+3,344,345,P,P: identifying coordinates supports identifying from descriptions,7,keep
+3,330,438,P,P: plotting points supports repositioning points,6,keep
+3,330,326,P,P: plotting points is prerequisite for graphing lines,8,keep
+3,326,338,S,S: graphing and interpreting linear graphs are linked,7,keep
+3,326,385,P,P: graphing linear equations supports line graph intuition,6,keep
+3,695,694,P,P: computing slope supports slope-intercept form,8,keep
+3,695,545,P,P: slope computation supports point-slope form,7,keep
+3,694,165,S,S: slope-intercept and standard form conversions,8,keep
+3,545,256,P,P: point-slope form supports writing line equations,7,keep
+3,694,256,P,P: slope-intercept form supports writing line equations,7,keep
+3,256,627,S,S: writing and recognizing linear relationships,7,keep
+3,699,700,S,S: finding x and y intercepts are parallel skills,7,keep
+3,694,699,P,P: slope-intercept form supports finding x-intercept,6,keep
+3,694,700,P,P: slope-intercept form supports finding y-intercept,6,keep
+3,360,695,P,P: slope computation supports interpreting slope,7,keep
+3,360,338,S,S: interpreting equations and graphs are linked,7,keep
+3,386,695,P,P: slope computation supports parallel perpendicular analysis,7,keep
+3,324,398,P,P: two-variable inequalities support number line ranges,6,keep
+3,324,325,P,P: single inequalities support systems of inequalities,8,keep
+3,544,256,P,P: substitution supports writing line equations,6,keep
+3,12,113,P,P: adding polynomials supports combined operations,8,keep
+3,117,118,P,P: basic common factor supports advanced factoring,8,keep
+3,117,284,P,P: common factor supports factoring polynomials,7,keep
+3,118,284,P,P: advanced common factor supports factoring polynomials,7,keep
+3,280,284,P,P: difference of squares supports factoring polynomials,7,keep
+3,281,280,P,P: level two builds on level one,8,keep
+3,282,281,P,P: level three builds on level two,8,keep
+3,283,282,P,P: level four builds on level three,8,keep
+3,285,284,P,P: level two builds on level one,8,keep
+3,224,225,P,P: general division supports level one practice,7,keep
+3,225,226,P,P: level two builds on level one,8,keep
+3,226,227,P,P: level three builds on level two,8,keep
+3,227,228,P,P: level four builds on level three,8,keep
+3,228,229,P,P: level five builds on level four,8,keep
+3,229,230,P,P: level six builds on level five,8,keep
+3,113,224,P,P: polynomial operations support polynomial division,7,keep
+4,284,285,P,P: level one precedes level two,8,keep
+4,285,286,P,P: level two precedes level three,8,keep
+4,284,287,P,P: basic factoring precedes grouping,6,keep
+4,285,288,P,P: factoring precedes two-variable factoring,6,keep
+4,286,289,P,P: advanced factoring precedes add-sub square,5,keep
+4,451,452,P,P: formula application precedes sum formula,7,keep
+4,452,453,S,S: sum and difference formulas similar,7,keep
+4,453,454,S,S: difference and subtraction formulas similar,7,keep
+4,467,468,P,P: half level precedes level one,8,keep
+4,468,475,P,P: multiplying expressions precedes polynomials,7,keep
+4,549,618,P,P: polynomial concept precedes recognizing factoring,6,keep
+4,211,434,S,S: distance and midpoint formulas similar,6,keep
+4,566,567,P,P: application follows theorem level one,7,keep
+4,567,712,P,P: Pythagorean theorem precedes special triangles,6,keep
+4,119,120,P,P: common factors level one precedes level two,8,keep
+4,138,139,S,S: same skill revised version,9,keep
+4,138,140,P,P: completing square level one precedes level two,8,keep
+4,140,141,S,S: same skill revised version,9,keep
+4,277,278,P,P: unknown variables level one precedes level two,8,keep
+4,290,705,P,P: factoring quadratics precedes solving by factoring,7,keep
+4,327,328,P,P: half level precedes level one,8,keep
+4,328,329,P,P: level one precedes level two,8,keep
+4,569,574,P,P: quadratic equations precede word problems,6,keep
+4,574,575,S,S: quadratic word problems similar,7,keep
+4,689,690,P,P: simplifying level one precedes level two,8,keep
+4,119,689,P,P: common factors precede simplifying rationals,6,keep
+4,290,569,P,P: factoring quadratics precedes quadratic equations,6,keep
+5,705,706,P,P: K705 is prerequisite for K706,9,keep
+5,705,707,S,S: Both solve quadratic equations,6,keep
+5,706,707,S,S: Both solve quadratic equations,6,keep
+5,39,40,P,P: K39 is prerequisite for K40,8,keep
+5,40,41,P,P: K40 is prerequisite for K41,8,keep
+5,39,41,S,S: Both solve age word problems,7,keep
+5,60,61,P,P: K60 is prerequisite for K61,9,keep
+5,114,115,P,P: K114 is prerequisite for K115,9,keep
+5,115,116,P,P: K115 is prerequisite for K116,8,keep
+5,114,116,S,S: Both combine like terms,6,keep
+5,172,173,P,P: K172 is prerequisite for K173,9,keep
+5,263,264,S,S: Both evaluate expressions,6,keep
+5,264,265,P,P: K264 is prerequisite for K265,9,keep
+5,263,265,S,S: Both evaluate expressions,6,keep
+5,348,349,P,P: K348 is prerequisite for K349,7,keep
+5,349,350,P,P: K349 is prerequisite for K350,7,keep
+5,350,351,P,P: K350 is prerequisite for K351,7,keep
+5,387,388,P,P: K387 is prerequisite for K388,9,keep
+5,388,389,P,P: K388 is prerequisite for K389,9,keep
+5,389,390,P,P: K389 is prerequisite for K390,9,keep
+5,390,391,P,P: K390 is prerequisite for K391,8,keep
+5,392,510,S,S: Both solve inequalities,6,keep
+5,507,508,S,S: Both involve one-step equations,7,keep
+5,508,509,P,P: K508 is prerequisite for K509,8,keep
+5,510,392,P,P: K510 is prerequisite for K392,8,keep
+5,613,348,S,S: Both interpret inequalities,6,keep
+5,623,624,S,S: Both write expressions for life problems,8,keep
+5,387,439,P,P: K387 is prerequisite for K439,7,keep
+5,213,114,P,P: K213 is prerequisite for K114,7,keep
+5,146,392,S,S: Both involve compound inequalities,6,keep
+6,623,624,S,S: both write expressions from life problems,8,keep
+6,629,632,S,S: both represent unknowns with symbols,7,keep
+6,630,631,S,S: both represent unknowns with symbols,7,keep
+6,682,683,P,P: basic simplification precedes intermediate,8,keep
+6,683,684,P,P: intermediate simplification precedes advanced,8,keep
+6,698,701,P,P: isolating variables enables solving equations,8,keep
+6,701,702,S,S: both solve degree one relations,7,keep
+6,786,701,P,P: equivalent equations support solving equations,7,keep
+6,801,802,P,P: basic word problems precede multi-step,8,keep
+6,826,827,P,P: basic expressions precede intermediate,8,keep
+6,827,828,P,P: intermediate expressions precede advanced,8,keep
+6,826,829,P,P: basic expressions precede two-variable,7,keep
+6,336,337,P,P: basic inequality graphing precedes complex,8,keep
+6,738,743,S,S: both elimination with basic coefficients,8,keep
+6,738,744,P,P: basic elimination precedes intermediate,7,keep
+6,744,745,P,P: intermediate elimination precedes advanced,8,keep
+6,739,740,P,P: basic substitution precedes intermediate,8,keep
+6,739,746,S,S: both substitution method solving,8,keep
+6,740,746,S,S: both substitution method solving,7,keep
+6,741,742,P,P: chosen method includes elimination,7,keep
+6,741,746,P,P: chosen method includes substitution,7,keep
+6,697,741,P,P: checking solutions supports solving systems,7,keep
+6,747,741,P,P: word problems apply system solving,7,keep
+6,335,741,P,P: graphing supports solving systems,6,keep
+7,746,747,P,P: substitution solves systems used in word problems,7,keep
+7,400,401,P,P: basic matrix addition precedes larger matrices,7,keep
+7,400,402,P,P: elementwise addition precedes zero negative matrices,6,keep
+7,400,403,P,P: matrix addition applied in contexts,5,keep
+7,400,404,P,P: matrix operations applied to distance problems,5,keep
+7,400,405,P,P: matrix operations applied to percentage problems,5,keep
+7,406,410,P,P: basic product precedes two-by-two product,7,keep
+7,406,411,P,P: product precedes zero identity matrices,6,keep
+7,408,406,P,P: scalar multiplication supports matrix product,5,keep
+7,413,412,P,P: row operations produce row echelon form,7,keep
+7,412,407,P,P: row echelon precedes Gaussian elimination,7,keep
+7,413,407,P,P: row operations used in Gaussian elimination,7,keep
+7,415,416,P,P: transpose relates to symmetric matrices,5,keep
+7,414,415,S,S: both matrix structural operations,4,keep
+7,30,804,S,S: both componentwise vector addition,7,keep
+7,644,30,P,P: scalar scaling supports vector addition,5,keep
+7,644,804,P,P: scaling supports vector add sub,5,keep
+7,49,650,S,S: additive angle and segment postulates,6,keep
+7,53,421,P,P: angle types require measuring angles,5,keep
+7,136,137,P,P: complementary supplementary precedes complementary,7,keep
+7,136,734,P,P: supplementary angle pairs precede supplementary,7,keep
+7,137,734,S,S: complementary and supplementary angle pairs,6,keep
+7,268,136,P,P: exploring pairs uses complementary supplementary,6,keep
+7,268,807,P,P: exploring pairs includes vertical angles,6,keep
+7,807,808,P,P: vertical angles precede vertical angles 2,7,keep
+7,421,420,P,P: measuring angles precedes comparing angles,7,keep
+7,425,157,P,P: measuring segments supports congruent segments,5,keep
+7,435,433,P,P: midpoint of segment precedes midpoint coordinates,7,keep
+7,546,621,P,P: points lines planes precede rays lines segments,6,keep
+7,621,397,P,P: recognizing lines supports constructing lines,5,keep
+7,202,421,P,P: measuring angles supports degree to radian,5,keep
+8,808,807,P,P: applies vertical angle equality,8,keep
+8,580,579,P,P: specific radians to degrees conversion,8,keep
+8,202,579,S,S: both convert angle measures,7,keep
+8,782,781,P,P: builds on foundational trigonometry,8,keep
+8,783,782,P,P: advances intermediate trigonometry,8,keep
+8,781,780,P,P: builds on introductory ratios,8,keep
+8,779,782,P,P: identities within intermediate trig,7,keep
+8,797,781,P,P: unit circle defines trig functions,7,keep
+8,339,783,P,P: graphs part of advanced trig,7,keep
+8,363,781,P,P: inverse trig builds on ratios,6,keep
+8,568,782,P,P: triangle applications use theorem,6,keep
+8,32,31,P,P: two-digit builds on single-digit,8,keep
+8,33,32,P,P: three-digit builds on two-digit,8,keep
+8,34,33,P,P: larger multi-digit builds on three-digit,8,keep
+8,37,31,S,S: addition facts within twenty,7,keep
+8,14,37,P,P: adding within twenty builds facts,7,keep
+8,24,32,P,P: carrying builds two-digit addition,7,keep
+8,25,24,P,P: three-digit carry builds two-digit,7,keep
+8,29,33,P,P: no-carry builds three-digit addition,7,keep
+8,57,34,P,P: column methods for large numbers,7,keep
+8,261,25,P,P: estimation uses three-digit add sub,6,keep
+8,89,14,P,P: word problems use within twenty,6,keep
+8,135,134,S,S: comparing numbers within ten,8,keep
+8,503,134,P,P: ordering within ten supports comparison,6,keep
+8,178,181,P,P: counting to twenty uses correspondence,7,keep
+8,179,178,S,S: counting to twenty practice,8,keep
+8,182,181,S,S: sequential counting one by one,7,keep
+8,180,178,P,P: counting to fifty builds to twenty,7,keep
+8,177,180,P,P: counting to hundred builds to fifty,7,keep
+8,487,503,P,P: number line supports ordering,6,keep
+8,419,89,P,P: equal sign meaning supports equations,5,keep
+9,503,504,P,P: ordering within ten precedes numbers to fifty,6,keep
+9,504,616,P,P: numbers to fifty precede numbers to ten thousand,6,keep
+9,506,503,P,P: one more one less builds on ten sequence,6,keep
+9,692,691,S,S: both are skip counting patterns,5,keep
+9,693,692,S,S: both are skip counting patterns,5,keep
+9,727,728,P,P: single-digit subtraction precedes regrouping within twenty,7,keep
+9,728,729,P,P: subtraction within twenty precedes two-digit borrowing,7,keep
+9,729,730,P,P: two-digit borrowing precedes multi-digit regrouping,7,keep
+9,731,727,P,P: inverse operations support basic subtraction,6,keep
+9,733,728,S,S: both target subtraction within twenty,6,keep
+9,651,731,S,S: both relate addition and subtraction,6,keep
+9,628,752,P,P: repeated addition precedes multiplying by ten,5,keep
+9,15,16,P,P: same place value addition precedes one decimal place,7,keep
+9,16,18,P,P: one decimal place precedes two decimal places,7,keep
+9,17,16,S,S: revised practice of one decimal place addition,6,keep
+9,18,19,P,P: two decimal places precede mixed decimal places,7,keep
+9,20,19,S,S: revised practice of mixed decimal addition,6,keep
+9,9,15,P,P: decimal addition supports word problems,6,keep
+9,124,125,P,P: place value comparison precedes one decimal place,7,keep
+9,125,126,P,P: one decimal place precedes multiple decimal places,7,keep
+9,196,197,P,P: plotting decimals precedes ordering on number line,7,keep
+9,198,197,S,S: revised number line decimal comparison tasks,6,keep
+9,197,126,S,S: both compare and order decimals,6,keep
+9,193,195,P,P: decimal multiplication precedes distributive property,6,keep
+9,194,193,P,P: decimal multiplication supports two-step problems,6,keep
+9,215,193,S,S: both are decimal operations,5,keep
+9,65,126,S,S: both involve decimal magnitude comparison,5,keep
+10,217,215,P,P: basic division before general decimal division,7,keep
+10,215,218,P,P: simple division before complex division,7,keep
+10,216,215,P,P: halving division before general division,6,keep
+10,219,215,P,P: integer division before decimal division,6,keep
+10,220,219,S,S: similar integer to decimal division,6,keep
+10,357,465,S,S: similar integer decimal multiplication,7,keep
+10,358,357,S,S: additional practice same skill,7,keep
+10,465,466,P,P: decimal by integer before decimal by decimal,7,keep
+10,538,540,P,P: digit values before place value concept,7,keep
+10,540,792,P,P: place value concept before decimal place value,7,keep
+10,538,614,S,S: similar decimal digit position,7,keep
+10,792,614,P,P: decimal place value before digit position,6,keep
+10,540,539,S,S: similar place value large numbers,6,keep
+10,539,787,P,P: place value before large number conversion,6,keep
+10,636,637,S,S: similar rounding numbers,7,keep
+10,540,636,P,P: place value before rounding,6,keep
+10,723,724,S,S: similar decimal subtraction,7,keep
+10,625,723,P,P: regrouping before decimal subtraction,6,keep
+10,538,625,P,P: place value before regrouping,6,keep
+10,514,198,S,S: similar decimal ordering and placement,6,keep
+10,538,514,P,P: place value before ordering decimals,6,keep
+10,788,426,P,P: length units before meter centimeter conversion,6,keep
+10,426,436,S,S: similar length unit conversion,6,keep
+10,436,441,P,P: single unit before multiple unit conversion,6,keep
+10,369,441,S,S: similar unit conversion with decimals,6,keep
+10,788,793,S,S: similar length unit understanding,6,keep
+10,794,466,P,P: decimal point movement before decimal multiplication,6,keep
+10,794,215,P,P: decimal point movement before decimal division,6,keep
+10,825,198,P,P: decimal notation before number line placement,6,keep
+10,262,723,S,S: similar decimal operations estimation,5,keep
+11,232,231,P,P: basic divisibility precedes even division,7,keep
+11,233,231,P,P: divisibility intuition precedes even division,6,keep
+11,234,231,P,P: divisibility rules support even division,7,keep
+11,231,145,P,P: divisibility helps identify composite numbers,6,keep
+11,553,145,P,P: primes contrast with composite numbers,6,keep
+11,552,755,P,P: prime factorization illustrates unique factorization,7,keep
+11,552,340,P,P: prime factorization computes GCD,6,keep
+11,552,378,P,P: prime factorization computes LCM,6,keep
+11,340,292,P,P: GCD concept enables computing GCF,7,keep
+11,378,292,P,P: LCM concept enables computing LCM,7,keep
+11,292,323,S,S: both compute GCD and LCM,7,keep
+11,292,671,S,S: both find GCF and LCM,6,keep
+11,323,671,S,S: both compute GCD and LCM,6,keep
+11,292,59,P,P: computing GCF LCM enables applications,6,keep
+11,292,313,P,P: computing GCF LCM enables word problems,6,keep
+11,292,379,P,P: computing GCF LCM enables combined problems,6,keep
+11,340,314,P,P: GCD concept enables real-world sharing,6,keep
+11,378,377,P,P: LCM concept enables LCM word problems,6,keep
+11,279,59,S,S: both apply factors and multiples,6,keep
+11,22,21,P,P: common denominators precede unlike denominators,7,keep
+11,21,10,P,P: adding fractions precedes add subtract,7,keep
+11,21,35,S,S: both add fractions with varying denominators,7,keep
+11,10,35,S,S: both add fractions with unlike denominators,6,keep
+11,27,28,P,P: basic mixed numbers precede advanced,7,keep
+11,170,129,P,P: converting mixed improper enables comparison,6,keep
+11,170,27,P,P: converting mixed numbers enables operations,6,keep
+11,127,128,P,P: basic comparison precedes unlike denominators,7,keep
+11,203,128,P,P: denominator comparison supports unlike comparison,6,keep
+11,128,129,P,P: comparing fractions precedes improper mixed,6,keep
+11,199,142,P,P: decomposing fractions supports complex fractions,5,keep
+11,166,167,P,P: basic decimal conversion precedes advanced,7,keep
+11,169,825,P,P: fraction to decimal supports decimal notation,6,keep
+11,825,794,P,P: decimal notation precedes decimal movement,6,keep
+11,166,169,S,S: both convert between decimals and fractions,6,keep
+12,170,516,P,P: mixed numbers needed for ordering,6,keep
+12,199,258,P,P: decomposition supports equivalence understanding,5,keep
+12,203,515,P,P: denominator comparison enables ordering,7,keep
+12,221,222,P,P: general division precedes introductory,6,keep
+12,221,223,P,P: division skill applied in word problems,7,keep
+12,221,300,P,P: division skill applied to real-life,6,keep
+12,222,223,P,P: introductory division precedes word problems,6,keep
+12,252,619,P,P: equal parts support recognizing fractions,6,keep
+12,258,259,P,P: basic equivalence precedes advanced,7,keep
+12,258,260,P,P: equivalence recognition enables conversion,7,keep
+12,259,260,P,P: advanced equivalence supports conversion,6,keep
+12,297,170,P,P: whole as fraction supports mixed numbers,6,keep
+12,298,299,P,P: one-step equations support word problems,5,keep
+12,303,304,P,P: basic cut copy precedes advanced,6,keep
+12,305,306,P,P: basic number line precedes intermediate,7,keep
+12,306,307,P,P: intermediate precedes advanced number line,7,keep
+12,308,299,S,S: both fraction word problem solving,5,keep
+12,341,252,P,P: halves fourths build on equal parts,6,keep
+12,457,469,P,P: multiplicative problems support fraction multiplication,6,keep
+12,469,470,P,P: general multiplication precedes factor 0.5,6,keep
+12,469,472,P,P: fraction multiplication supports integer multiplication,6,keep
+12,469,473,P,P: multiplication skill applied in word problems,7,keep
+12,471,473,P,P: whole number problems precede general word problems,6,keep
+12,472,474,P,P: integer multiplication supports mixed numbers,6,keep
+12,515,516,P,P: ordering fractions precedes improper mixed ordering,7,keep
+12,515,518,P,P: fraction ordering supports number ordering,6,keep
+12,619,620,P,P: recognizing fractions precedes value 0.5,6,keep
+12,687,258,P,P: simplifying supports equivalence recognition,6,keep
+12,725,726,P,P: general subtraction precedes common denominators,7,keep
+12,726,732,P,P: common denominators precede unlike denominators,7,keep
+12,722,725,P,P: positive negative subtraction supports general,6,keep
+12,800,221,P,P: fraction division applied to dividing objects,6,keep
+13,732,810,P,P: equivalent fractions support unlike denominator subtraction,6,keep
+13,732,830,P,P: fraction writing supports subtraction of fractions,5,keep
+13,800,830,P,P: fraction writing supports dividing objects,5,keep
+13,800,244,S,S: both are division word problems,5,keep
+13,810,830,S,S: both concern fraction representations,6,keep
+13,36,88,P,P: addition supports arithmetic word problems,6,keep
+13,88,90,S,S: parallel arithmetic word problem sets,7,keep
+13,88,84,P,P: arithmetic word problems build reasoning,5,keep
+13,90,84,P,P: arithmetic word problems build reasoning,5,keep
+13,133,445,P,P: multiplication supports multiplicative comparison,6,keep
+13,235,442,S,S: parallel division and multiplication by 0.5,6,keep
+13,236,237,S,S: nearby division fact families,5,keep
+13,237,443,S,S: parallel division and multiplication by 1,6,keep
+13,238,239,S,S: nearby division fact families,5,keep
+13,239,444,S,S: parallel division and multiplication by 1.5,6,keep
+13,240,445,S,S: parallel division and multiplication by 2,6,keep
+13,241,242,S,S: nearby division fact families,5,keep
+13,242,446,S,S: parallel division and multiplication by 3,6,keep
+13,243,447,S,S: parallel division and multiplication by 4,6,keep
+13,244,245,S,S: parallel division word problem sets,7,keep
+13,244,449,S,S: both are division word problems,6,keep
+13,245,449,S,S: both are division word problems,6,keep
+13,442,443,S,S: nearby multiplication fact families,5,keep
+13,443,444,S,S: nearby multiplication fact families,5,keep
+13,444,445,S,S: nearby multiplication fact families,5,keep
+13,445,446,S,S: nearby multiplication fact families,5,keep
+13,446,447,S,S: nearby multiplication fact families,5,keep
+13,448,513,P,P: order of operations supports multiplication division order,7,keep
+13,448,460,S,S: both combine multiplication and division,6,keep
+13,449,456,S,S: both are operation word problems,6,keep
+13,455,459,S,S: both concern multi-digit multiplication,6,keep
+13,455,458,P,P: place value supports multiplying by tens,5,keep
+13,456,450,S,S: both are multiplication word problems,6,keep
+13,458,459,S,S: both concern multi-digit multiplication,5,keep
+13,459,455,P,P: area models support carrying multiplication,5,keep
+13,460,448,S,S: both combine multiplication and division,6,keep
+13,84,109,P,P: arithmetic reasoning supports puzzle solving,5,keep
+13,212,557,S,S: distributive property is a number property,6,keep
+13,295,356,S,S: both concern arithmetic with signed values,5,keep
+13,486,513,P,P: notation reading supports order of operations,6,keep
+13,495,557,S,S: both concern number properties terminology,7,keep
+13,557,558,S,S: parallel number property sets,7,keep
+13,558,212,P,P: number properties support distributive property,5,keep
+14,557,558,P,P: basic number properties precede further properties,7,keep
+14,496,497,P,P: length level 1 precedes level 2,7,keep
+14,497,498,P,P: length level 2 precedes level 3,7,keep
+14,499,501,P,P: weight level 1 precedes level 2,7,keep
+14,501,502,P,P: weight level 2 precedes level 3,7,keep
+14,499,500,S,S: both estimate and compare weights level 1,6,keep
+14,94,95,P,P: baseline compareline precedes its application,7,keep
+14,94,96,P,P: baseline comparison supports reference comparison,6,keep
+14,562,563,P,P: basic proportions precede advanced proportions,7,keep
+14,562,564,P,P: basic proportions precede cross-products,6,keep
+14,562,104,P,P: basic proportions precede proportion calculation,6,keep
+14,104,559,S,S: both compute proportional values,6,keep
+14,559,560,P,P: proportional calculation precedes life problems,6,keep
+14,561,362,P,P: distinguishing types precedes inverse calculation,6,keep
+14,597,598,P,P: ratio precedes ratio relationships,6,keep
+14,597,276,P,P: ratio precedes ratio as fraction,6,keep
+14,597,596,P,P: ratio precedes rates and ratios,6,keep
+14,596,601,P,P: rates and ratios precede ratio word problems,6,keep
+14,592,593,P,P: introductory rate problems precede basic rate problems,7,keep
+14,593,594,P,P: basic rate problems precede intermediate rate problems,7,keep
+14,595,798,S,S: both convert rate units,6,keep
+14,799,798,P,P: units precede unit conversion rate,6,keep
+14,831,562,P,P: writing proportions precedes solving proportions,6,keep
+14,168,171,S,S: inverse conversions between decimals and percents,6,keep
+14,294,209,P,P: finding percentage precedes discount tax tip problems,6,keep
+14,599,209,P,P: ratio discount precedes discount word problems,6,keep
+14,600,601,S,S: both ratio word problem applications,5,keep
+14,715,714,P,P: speed formula precedes applying speed,7,keep
+14,642,831,P,P: scale supports writing proportions,5,keep
+15,789,294,P,P: understanding percentage precedes finding percentage,8,keep
+15,294,530,P,P: finding percentage precedes basic percentage problems,7,keep
+15,530,531,P,P: basic percentage problems precede complex ones,7,keep
+15,294,209,P,P: finding percentage precedes discount tax tip problems,6,keep
+15,294,399,P,P: finding percentage precedes markup commission problems,6,keep
+15,171,789,S,S: both concern percentage concepts,5,keep
+15,664,666,P,P: basic sequences precede arithmetic sequences,7,keep
+15,665,667,P,P: basic sequences precede arithmetic sequences,7,keep
+15,666,654,P,P: understanding arithmetic sequences precedes practice,7,keep
+15,654,655,P,P: level one precedes level two sequences,7,keep
+15,655,85,P,P: level two precedes level three sequences,7,keep
+15,666,83,P,P: arithmetic sequences precede arithmetic means,6,keep
+15,83,652,P,P: arithmetic means precede practice set one,7,keep
+15,652,653,P,P: means practice set one precedes set two,6,keep
+15,85,86,P,P: arithmetic sequences precede arithmetic series,7,keep
+15,87,86,P,P: introductory series precedes summing series,6,keep
+15,662,663,P,P: pattern set one precedes pattern set two,6,keep
+15,664,665,P,P: understanding sequences set one precedes set two,6,keep
+15,666,667,P,P: arithmetic sequences set one precedes set two,6,keep
+15,659,660,P,P: sequence exam one precedes exam two,5,keep
+15,660,661,P,P: sequence exam two precedes exam three,5,keep
+15,86,668,P,P: arithmetic series precedes sequence word problems,6,keep
+15,626,662,S,S: both involve identifying patterns,5,keep
+15,756,748,P,P: time terminology precedes telling time,6,keep
+15,748,749,P,P: telling time precedes half-hour intervals,6,keep
+15,749,750,P,P: half-hour precedes level two telling time,6,keep
+15,750,751,P,P: telling time precedes comparing times,6,keep
+15,437,748,P,P: day parts precede telling time,5,keep
+15,757,758,P,P: time conversion set one precedes set two,6,keep
+15,758,759,P,P: time conversion set two precedes set three,6,keep
+15,759,760,P,P: time conversion precedes time word problems,6,keep
+15,760,761,P,P: basic time problems precede moderate ones,6,keep
+15,761,762,P,P: moderate time problems precede multi-step ones,6,keep
+15,762,763,P,P: multi-step precedes comparison time problems,6,keep
+15,192,437,S,S: both relate to time and calendar concepts,4,keep
+16,761,762,P,P: moderate time problems precede multi-step problems,6,keep
+16,762,763,P,P: multi-step problems precede comparison problems,5,keep
+16,763,764,P,P: comparison problems precede advanced mixed problems,5,keep
+16,366,368,P,P: kg g arithmetic precedes unit conversion,6,keep
+16,368,367,P,P: unit conversion precedes kg g time division,5,keep
+16,372,374,P,P: l ml arithmetic precedes unit conversion,6,keep
+16,374,373,P,P: unit conversion precedes l ml time division,5,keep
+16,374,375,P,P: unit conversion precedes l ml word problems,6,keep
+16,368,430,S,S: both convert metric mass units,5,keep
+16,371,427,S,S: both convert metric length units,5,keep
+16,428,429,P,P: area unit comparison precedes area conversion,6,keep
+16,430,431,P,P: weight conversion precedes weight unit selection,5,keep
+16,431,432,P,P: weight unit selection precedes weight word problems,5,keep
+16,205,206,P,P: derivative intuition precedes basic derivatives,7,keep
+16,206,551,P,P: basic derivatives precede power rule,6,keep
+16,206,555,P,P: basic derivatives precede product rule,6,keep
+16,206,578,P,P: basic derivatives precede quotient rule,6,keep
+16,206,711,P,P: basic derivatives precede special derivatives,6,keep
+16,551,108,P,P: power rule precedes chain rule,6,keep
+16,555,108,P,P: product rule precedes chain rule,5,keep
+16,383,384,P,P: basic limits precede complex limits,7,keep
+16,384,381,P,P: complex limits precede L'Hôpital's rule,6,keep
+16,206,381,P,P: basic derivatives precede L'Hôpital's rule,5,keep
+16,382,107,P,P: foundational life science precedes cell biology,5,keep
+16,382,112,P,P: foundational life science precedes classification,5,keep
+16,382,249,P,P: foundational life science precedes ecology,5,keep
+16,382,267,P,P: foundational life science precedes evolution,5,keep
+16,382,352,P,P: foundational life science precedes inheritance,5,keep
+16,382,635,P,P: foundational life science precedes reproduction,5,keep
+16,382,505,P,P: foundational life science precedes nutrition,5,keep
+16,249,251,S,S: ecology and environment closely related,6,keep
+16,107,112,S,S: both biology benchmark concepts,4,keep
+16,352,635,S,S: inheritance and reproduction closely related,5,keep
+17,67,71,P,P: area basics precede parallelogram area,6,keep
+17,67,72,P,P: area basics precede square rectangle area,7,keep
+17,67,73,P,P: area basics precede triangle area,7,keep
+17,67,68,P,P: area basics precede circle area,6,keep
+17,68,69,S,S: both compute circle area,8,keep
+17,68,78,P,P: circle area precedes sector areas,7,keep
+17,110,78,P,P: circles and arcs precede sector areas,6,keep
+17,71,82,P,P: parallelogram area precedes combined areas,5,keep
+17,79,82,P,P: kite area precedes combined areas,6,keep
+17,80,82,P,P: rhombus area precedes combined areas,6,keep
+17,81,82,P,P: trapezoid area precedes combined areas,6,keep
+17,73,74,S,S: both compute triangle areas,8,keep
+17,73,342,P,P: triangle area precedes Heron formula,6,keep
+17,72,71,S,S: both compute quadrilateral areas,5,keep
+17,77,716,P,P: square cm unit precedes unit conversion,7,keep
+17,811,823,P,P: volume units precede volume conversion,7,keep
+17,822,811,P,P: volume concept precedes volume measurement,6,keep
+17,822,815,P,P: volume concept precedes container volume,6,keep
+17,812,818,S,S: both compute box volume,8,keep
+17,818,819,S,S: rectangular box volume variants,8,keep
+17,819,820,S,S: rectangular box volume variants,8,keep
+17,812,813,S,S: box volume with cover,7,keep
+17,812,814,S,S: box volume without cover,7,keep
+17,815,816,P,P: container volume precedes height volume,6,keep
+17,817,735,S,S: cylinder volume and surface area,6,keep
+17,821,696,P,P: prism volume precedes solid geometry,5,keep
+17,696,565,P,P: solid geometry precedes pyramidal prism,5,keep
+17,696,735,P,P: solid geometry precedes cylinder surface area,5,keep
+17,696,736,P,P: solid geometry precedes box surface area,5,keep
+17,736,818,S,S: box surface area and volume,6,keep
+17,669,102,S,S: shaded and composite graph areas,6,keep
+17,679,680,P,P: hologram concept precedes hologram surface area,7,keep
+17,680,154,S,S: surface area computations,5,keep
+17,578,711,S,S: differentiation rules,6,keep
+17,790,102,S,S: graph range and graph areas,5,keep
+17,52,110,P,P: angle rotation precedes circles and arcs,5,keep
+18,73,72,P,P: triangle area builds on rectangle area,7,keep
+18,74,73,P,P: triangular shapes extend triangle area,7,keep
+18,122,91,P,P: comparing shapes needs shape attributes,7,keep
+18,131,130,P,P: comparing objects needs comparing lengths,6,keep
+18,132,131,P,P: comparing size needs measurable attributes,6,keep
+18,207,188,P,P: solid vs plane needs 3D solids,6,keep
+18,423,422,P,P: measuring lengths 2 builds on level 1,7,keep
+18,424,423,P,P: unit conversion builds on measuring lengths,7,keep
+18,478,477,P,P: naming shapes 2 builds on level 1,7,keep
+18,533,532,P,P: perimeter deduction builds on perimeter basics,7,keep
+18,534,532,P,P: combined shape perimeter builds on basics,6,keep
+18,536,532,P,P: square rectangle perimeter builds on basics,6,keep
+18,583,528,P,P: radius diameter relation needs circle parts,7,keep
+18,586,583,P,P: circumference relation needs radius diameter,7,keep
+18,587,586,P,P: level 1 relation builds on full relation,6,keep
+18,588,586,P,P: pi 3.14 relation builds on circumference relation,6,keep
+18,784,528,P,P: understanding circle needs circle parts,7,keep
+18,806,523,P,P: vertical parallel builds on parallel perpendicular,6,keep
+18,66,784,P,P: arc length needs circle understanding,6,keep
+18,70,66,P,P: fan area builds on sector area,7,keep
+18,51,66,S,S: both involve curves and angles,4,keep
+18,795,72,P,P: square rectangle properties support area,6,keep
+18,673,91,P,P: sides and angles are shape attributes,6,keep
+18,622,477,P,P: recognizing shapes precedes naming shapes,6,keep
+18,602,622,P,P: interpreting graphics supports recognizing shapes,5,keep
+18,380,422,P,P: length word problems need measuring lengths,6,keep
+18,144,622,P,P: composing shapes needs recognizing shapes,6,keep
+18,315,316,P,P: construction builds on introductory geometry,6,keep
+18,791,673,P,P: comparing angles needs identifying angles,6,keep
+19,317,111,P,P: circle concepts prerequisite for inscribed angles,7,keep
+19,111,353,P,P: circumferential angle prerequisite for inscribed angle theorems,7,keep
+19,353,354,P,P: first level prerequisite for second level,8,keep
+19,354,355,P,P: second level prerequisite for third level,8,keep
+19,66,70,P,P: arc length and sector area prerequisite for fan area,6,keep
+19,66,535,P,P: sector area prerequisite for sector perimeter,6,keep
+19,66,648,P,P: sector area prerequisite for sector fractions,6,keep
+19,648,649,P,P: first level prerequisite for second level,8,keep
+19,584,585,P,P: radius angle prerequisite for percentage form,7,keep
+19,98,155,P,P: basic concept prerequisite for congruency postulates,7,keep
+19,155,158,P,P: postulates prerequisite for congruent triangle problems,7,keep
+19,158,159,P,P: first level prerequisite for proving triangles,7,keep
+19,155,773,P,P: postulates prerequisite for AAS criterion,6,keep
+19,155,774,P,P: postulates prerequisite for ASA criterion,6,keep
+19,155,775,P,P: postulates prerequisite for RHS criterion,6,keep
+19,155,776,P,P: postulates prerequisite for SAS criterion,6,keep
+19,155,777,P,P: postulates prerequisite for SSS criterion,6,keep
+19,773,774,S,S: both triangle congruence criteria,5,keep
+19,776,777,S,S: both triangle congruence criteria,5,keep
+19,322,320,P,P: proof structure prerequisite for formal proofs,7,keep
+19,320,321,P,P: basic proofs prerequisite for advanced proofs,7,keep
+19,319,320,P,P: identifying congruence prerequisite for proofs,6,keep
+19,418,541,P,P: congruent figures prerequisite for resizing,6,keep
+19,42,43,P,P: identification prerequisite for applying relationships,7,keep
+19,44,45,P,P: identification prerequisite for applying relationships,7,keep
+19,175,176,P,P: identification prerequisite for applying relationships,7,keep
+19,524,525,P,P: basic properties prerequisite for applying properties,7,keep
+19,525,526,P,P: parallel properties prerequisite for proportional segments,6,keep
+19,44,45,S,S: alternate interior angle pair topics,5,keep
+19,42,43,S,S: alternate exterior angle pair topics,5,keep
+20,524,525,P,P: basic properties prerequisite for applying,8,keep
+20,524,526,P,P: parallel line properties enable proportional segments,7,keep
+20,638,639,P,P: identification prerequisite for applying relationships,8,keep
+20,640,641,P,P: identification prerequisite for applying relationships,8,keep
+20,638,640,S,S: both identify angle pairs,5,keep
+20,639,641,S,S: both apply angle pair relationships,5,keep
+20,151,527,P,P: parallelogram definitions prerequisite for applications,8,keep
+20,149,151,S,S: both quadrilateral definitions,5,keep
+20,150,151,S,S: both quadrilateral definitions,5,keep
+20,577,576,P,P: classifying quadrilaterals uses angle relationships,6,keep
+20,151,577,P,P: parallelogram concept supports quadrilateral classification,6,keep
+20,766,577,P,P: trapezoid properties support classification,6,keep
+20,149,577,P,P: rhombus properties support classification,5,keep
+20,150,577,P,P: kite properties support classification,5,keep
+20,99,105,P,P: similar shapes concept enables length calculations,8,keep
+20,99,548,P,P: foundational similarity supports polygon similarity,7,keep
+20,99,75,P,P: similarity concept underlies area ratios,7,keep
+20,99,76,P,P: similarity concept underlies area ratios,7,keep
+20,75,76,S,S: graphical and numerical area ratios,6,keep
+20,99,334,P,P: similarity concept enables graphing scaled figures,6,keep
+20,99,615,P,P: similarity concept enables zoom recognition,6,keep
+20,334,615,S,S: both involve scaling figures,5,keep
+20,675,676,P,P: identifying parts prerequisite for similarity criteria,8,keep
+20,676,677,P,P: applying criteria prerequisite for review,7,keep
+20,675,708,P,P: proportionality identification enables side length computation,7,keep
+20,676,708,P,P: similarity criteria enable solving side lengths,7,keep
+20,708,709,P,P: single-step solving prerequisite for multi-step,8,keep
+20,677,709,P,P: review supports multi-step problems,6,keep
+20,778,675,P,P: equal angles proportional sides underlies corresponding parts,7,keep
+20,778,676,P,P: proportional sides concept supports similarity criteria,6,keep
+20,548,675,P,P: polygon similarity supports triangle similarity,6,keep
+20,93,293,P,P: symmetry axis concept enables calculation,8,keep
+20,93,365,P,P: symmetry axis concept enables judging,8,keep
+20,93,737,P,P: symmetry axis concept enables application,8,keep
+20,293,365,S,S: both determine axis of symmetry,6,keep
+20,54,55,P,P: classifying angles prerequisite for angle relationships,8,keep
+20,54,809,P,P: angle classification supports vertical angles,6,keep
+20,55,809,P,P: angle relationships support vertical angles,6,keep
+20,55,638,P,P: angle relationships support angle pair identification,6,keep
+20,55,640,P,P: angle relationships support angle pair identification,6,keep
+20,56,576,P,P: polygon angle sums support quadrilateral angles,7,keep
+20,576,577,P,P: quadrilateral angles support classification,6,keep
+20,46,97,S,S: both right triangle special points,4,keep
+20,50,556,S,S: both triangle special line properties,4,keep
+21,54,55,P,P: angle classification precedes angle relationships,7,keep
+21,768,767,P,P: angle sum enables finding missing angles,8,keep
+21,770,590,P,P: triangle inequality determines possible side lengths,9,keep
+21,769,771,P,P: core properties enable side length calculation,7,keep
+21,769,772,P,P: core properties support triangle classification,6,keep
+21,480,772,P,P: isosceles properties support classification,6,keep
+21,376,767,S,S: both relate triangle angles and sides,5,keep
+21,152,153,P,P: compound conditionals enable truth values,7,keep
+21,153,163,P,P: truth values support converse inverse contrapositive,6,keep
+21,153,396,P,P: truth values support deductive arguments,6,keep
+21,479,163,S,S: negation relates to contrapositive formation,5,keep
+21,100,101,P,P: basic probability precedes probability rules,8,keep
+21,183,184,P,P: enumeration precedes counting principles,7,keep
+21,184,537,P,P: counting principles support permutations,7,keep
+21,184,542,P,P: counting principles support planting problems,6,keep
+21,101,554,P,P: probability rules support favorable over total,7,keep
+21,101,204,P,P: probability rules support dependent events,6,keep
+21,101,347,P,P: probability rules support independent events,6,keep
+21,204,347,S,S: both compute event probabilities,5,keep
+21,92,103,P,P: arithmetic mean precedes advanced averages,7,keep
+21,417,269,P,P: computing measures enables comparing mean median,7,keep
+21,270,250,P,P: standard deviation supports empirical rule,7,keep
+21,417,270,P,P: central measures support standard deviation,6,keep
+21,529,248,P,P: percentage concept supports pie charts,6,keep
+21,185,603,S,S: creating and reading bar charts,6,keep
+21,603,604,P,P: simple charts precede grouped charts,7,keep
+21,604,605,P,P: grouped charts precede complex charts,7,keep
+21,186,591,P,P: box plots support quartile interpretation,7,keep
+21,543,121,S,S: both interpret statistical forms,5,keep
+22,603,604,P,P: simple bar charts precede grouped bar charts,8,keep
+22,604,605,P,P: grouped bar charts precede complex scaled charts,8,keep
+22,608,609,P,P: simple pictographs precede varied symbol values,8,keep
+22,611,612,P,P: simple tables precede multi-column tables,8,keep
+22,608,704,P,P: pictographs support picture graph problems,7,keep
+22,609,704,P,P: pictograph interpretation supports picture graphs,6,keep
+22,611,721,P,P: table reading supports statistical tables,7,keep
+22,612,721,P,P: multi-column tables support statistical charts,6,keep
+22,720,803,S,S: standard deviation and variance closely related,9,keep
+22,803,720,P,P: variance underlies standard deviation computation,9,keep
+22,720,832,P,P: standard deviation supports z-score calculation,8,keep
+22,803,832,P,P: variance supports z-score calculation,7,keep
+22,832,833,P,P: basic z-scores precede comparing distributions,8,keep
+22,833,834,P,P: comparing z-scores precedes applying them,8,keep
+22,796,720,P,P: median supports interpreting spread,5,keep

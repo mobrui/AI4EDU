@@ -1,0 +1,122 @@
+﻿chunk,src,dst,kind,reason,strength,status
+0,8,9,P,P: Mean and median both measure central tendency,6,keep
+0,8,11,S,S: Mean and range both summarize data sets,4,keep
+0,9,11,S,S: Median and range both describe data spread and center,4,keep
+0,0,9,P,P: Median needed to construct box and whisker plot,7,keep
+0,0,11,P,P: Range needed to construct box and whisker plot,6,keep
+0,2,6,S,S: Histogram and table both organize data,5,keep
+0,5,9,P,P: Median found by ordering stem and leaf data,5,keep
+0,5,11,P,P: Range found from stem and leaf extremes,5,keep
+0,4,117,P,P: Scatter plot requires interpreting coordinate graphs,7,keep
+0,12,14,P,P: Counting methods compute single event probability,7,keep
+0,12,13,P,P: Counting methods compute two event probability,6,keep
+0,14,13,P,P: Single event probability precedes two event probability,6,keep
+0,67,14,P,P: Probability concept underlies single event probability,7,keep
+0,67,13,P,P: Probability concept underlies two event probability,6,keep
+0,30,75,P,P: Converting fractions decimals percents precedes percents,7,keep
+0,75,44,P,P: Percents concept underlies percent of,7,keep
+0,75,48,P,P: Percents concept underlies finding percents,7,keep
+0,44,48,S,S: Percent of and finding percents both compute percentages,6,keep
+1,16,15,P,P: triangle angle sum extends to polygons,7,keep
+1,18,100,S,S: both classify angle measures,5,keep
+1,19,100,P,P: angle classification used in transversals,6,keep
+1,20,16,P,P: triangle angle sum supports right triangles,6,keep
+1,23,50,P,P: scale factor drives dimension changes,7,keep
+1,23,27,P,P: perimeter affected by dimension changes,6,keep
+1,27,28,P,P: ruler measures polygon side lengths,6,keep
+1,29,49,P,P: proportions solve similar figures,8,keep
+1,29,50,P,P: scale factor used in similar figures,8,keep
+1,49,50,S,S: both compare ratios,6,keep
+1,83,85,S,S: both are rigid transformations,6,keep
+1,84,85,S,S: both are rigid transformations,6,keep
+1,83,84,S,S: both are rigid transformations,6,keep
+1,111,117,P,P: midpoint uses coordinate averages,6,keep
+2,50,29,P,P: scale factor enables similar figure calculations,8,keep
+2,29,50,S,S: both involve similar figure proportions,7,keep
+2,88,87,P,P: rectangle area underlies parallelogram area,7,keep
+2,88,90,P,P: rectangle area underlies triangle area,7,keep
+2,90,89,P,P: triangle area underlies trapezoid area,7,keep
+2,87,89,S,S: both use base and height for area,6,keep
+2,88,92,P,P: rectangle area underlies prism surface area,8,keep
+2,88,94,P,P: rectangle area underlies prism volume,8,keep
+2,25,91,P,P: circle area underlies cylinder surface area,8,keep
+2,25,93,P,P: circle area underlies cylinder volume,8,keep
+2,26,91,P,P: circumference underlies cylinder curved surface,7,keep
+2,25,26,S,S: both describe circle measurements,6,keep
+2,27,28,P,P: measuring lengths supports perimeter,6,keep
+2,27,86,P,P: perimeter supports irregular figure area,5,keep
+2,88,86,P,P: rectangle area supports irregular figure area,6,keep
+2,90,86,P,P: triangle area supports irregular figure area,6,keep
+2,21,92,P,P: nets underlies prism surface area,7,keep
+2,21,91,P,P: nets underlies cylinder surface area,6,keep
+2,23,50,P,P: scale factor underlies dimension change effects,7,keep
+2,23,29,S,S: both involve proportional reasoning,6,keep
+2,22,28,S,S: both involve measurement units,5,keep
+3,31,30,P,P: equivalent fractions support conversion,7,keep
+3,33,31,P,P: equivalent fractions enable ordering fractions,6,keep
+3,32,36,P,P: rounding helps order decimals,5,keep
+3,38,42,S,S: inverse fraction operations,6,keep
+3,39,36,P,P: rounding supports estimation,7,keep
+3,41,82,P,P: LCM needed for fraction addition,7,keep
+3,44,75,P,P: percent of uses percents,7,keep
+3,48,75,P,P: finding percents uses percents,7,keep
+3,49,76,P,P: proportion relates to rates,6,keep
+3,51,76,P,P: unit rate is a rate,7,keep
+3,74,44,P,P: discount uses percent of,7,keep
+3,75,30,P,P: percents convert with fractions decimals,6,keep
+3,76,49,S,S: rate and proportion closely related,6,keep
+3,78,80,S,S: decimal operations,5,keep
+3,82,42,S,S: fraction operations,5,keep
+4,3,34,P,P: number line supports ordering integers,7,keep
+4,3,55,P,P: number line underlies distance from zero,7,keep
+4,55,68,S,S: both define absolute value as distance,9,keep
+4,37,45,S,S: inverse whole number operations,6,keep
+4,37,79,P,P: whole number addition extends to integers,7,keep
+4,45,79,P,P: whole number subtraction extends to integers,7,keep
+4,79,81,S,S: integer addition and multiplication operations,6,keep
+4,53,54,P,P: divisibility rules identify primes,7,keep
+4,53,101,P,P: divisibility tests support finding factors,7,keep
+4,54,101,P,P: prime factorization underlies greatest common factor,7,keep
+4,41,101,S,S: both involve common divisors and multiples,6,keep
+4,56,120,P,P: exponent notation underlies positive exponent rewriting,8,keep
+4,56,52,P,P: exponents underlie powers of ten,7,keep
+4,96,97,P,P: four operations precede all operations,8,keep
+4,37,96,P,P: addition is part of order of operations,6,keep
+4,45,96,P,P: subtraction is part of order of operations,6,keep
+4,46,56,S,S: square root relates to exponent powers,6,keep
+5,56,46,P,P: exponents relate squares to roots,6,keep
+5,56,120,P,P: exponent rules enable simplification,7,keep
+5,56,116,P,P: exponents are polynomial components,6,keep
+5,58,113,P,P: pattern finding recognizes quadratic patterns,6,keep
+5,69,110,P,P: distributive property simplifies expressions,7,keep
+5,69,120,S,S: both rewrite expressions to simpler form,6,keep
+5,70,98,P,P: basic solving precedes multi-step solving,8,keep
+5,70,119,S,S: both isolate unknowns via inverse operations,7,keep
+5,71,70,P,P: choosing equation precedes solving it,6,keep
+5,96,97,P,P: positive reals precede all operations,7,keep
+5,98,99,P,P: two-step solving precedes multi-step,8,keep
+5,99,119,P,P: multi-step solving uses variable isolation,7,keep
+5,110,69,P,P: distribution supports simplification,7,keep
+5,112,113,P,P: factoring relates to quadratic patterns,6,keep
+5,112,115,P,P: factoring supports quadratic solving,6,keep
+5,113,115,P,P: recognizing quadratics precedes formula use,6,keep
+5,114,70,P,P: systems build on equation solving,7,keep
+5,115,113,P,P: quadratic formula needs quadratic recognition,6,keep
+5,116,112,P,P: polynomial parts support factoring,6,keep
+5,119,98,P,P: isolation underlies two-step solving,7,keep
+5,120,56,P,P: positive exponents use exponent rules,7,keep
+6,109,103,P,P: slope from pairs enables writing equation,8,keep
+6,109,108,S,S: both compute slope from linear data,7,keep
+6,107,76,P,P: rate concept underlies slope from situation,8,keep
+6,107,104,P,P: slope from situation enables writing equation,7,keep
+6,105,58,P,P: pattern finding underlies recognizing linear pattern,7,keep
+6,105,107,S,S: both concern constant rate of change,7,keep
+6,106,117,P,P: interpreting graphs enables writing equation from graph,8,keep
+6,106,103,S,S: both derive linear equations from data,6,keep
+6,104,71,S,S: both select or derive modeling equations,7,keep
+6,98,114,P,P: equation solving underlies solving systems,8,keep
+6,122,114,P,P: graphing method solves linear systems,9,keep
+6,122,117,P,P: interpreting graphs enables solving by graphing,8,keep
+6,113,58,P,P: pattern finding underlies recognizing quadratic pattern,7,keep
+6,111,109,S,S: both use coordinate pair computations,6,keep
+6,4,117,P,P: scatter plots support interpreting coordinate graphs,7,keep

@@ -1,0 +1,372 @@
+{
+  "nodes": [
+    "K578",
+    "K711",
+    "K71",
+    "K77",
+    "K78",
+    "K79",
+    "K80",
+    "K81",
+    "K82",
+    "K102",
+    "K110",
+    "K154",
+    "K342",
+    "K565",
+    "K669",
+    "K679",
+    "K680",
+    "K696",
+    "K716",
+    "K735",
+    "K736",
+    "K790",
+    "K811",
+    "K812",
+    "K813",
+    "K814",
+    "K815",
+    "K816",
+    "K817",
+    "K818",
+    "K819",
+    "K820",
+    "K821",
+    "K822",
+    "K823",
+    "K52",
+    "K67",
+    "K68",
+    "K69",
+    "K72",
+    "K73",
+    "K74"
+  ],
+  "edges": [
+    [
+      "K578",
+      "K711",
+      {
+        "weight": 1.0,
+        "description": "S: differentiation rules",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K71",
+      "K67",
+      {
+        "weight": 1.0,
+        "description": "P: area basics precede parallelogram area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K71",
+      "K82",
+      {
+        "weight": 1.0,
+        "description": "P: parallelogram area precedes combined areas",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K71",
+      "K72",
+      {
+        "weight": 1.0,
+        "description": "S: both compute quadrilateral areas",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K77",
+      "K716",
+      {
+        "weight": 1.0,
+        "description": "P: square cm unit precedes unit conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K78",
+      "K68",
+      {
+        "weight": 1.0,
+        "description": "P: circle area precedes sector areas",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K78",
+      "K110",
+      {
+        "weight": 1.0,
+        "description": "P: circles and arcs precede sector areas",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K79",
+      "K82",
+      {
+        "weight": 1.0,
+        "description": "P: kite area precedes combined areas",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K80",
+      "K82",
+      {
+        "weight": 1.0,
+        "description": "P: rhombus area precedes combined areas",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K81",
+      "K82",
+      {
+        "weight": 1.0,
+        "description": "P: trapezoid area precedes combined areas",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K102",
+      "K669",
+      {
+        "weight": 1.0,
+        "description": "S: shaded and composite graph areas",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K102",
+      "K790",
+      {
+        "weight": 1.0,
+        "description": "S: graph range and graph areas",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K110",
+      "K52",
+      {
+        "weight": 1.0,
+        "description": "P: angle rotation precedes circles and arcs",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K154",
+      "K680",
+      {
+        "weight": 1.0,
+        "description": "S: surface area computations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K342",
+      "K73",
+      {
+        "weight": 1.0,
+        "description": "P: triangle area precedes Heron formula",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K565",
+      "K696",
+      {
+        "weight": 1.0,
+        "description": "P: solid geometry precedes pyramidal prism",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K679",
+      "K680",
+      {
+        "weight": 1.0,
+        "description": "P: hologram concept precedes hologram surface area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K696",
+      "K821",
+      {
+        "weight": 1.0,
+        "description": "P: prism volume precedes solid geometry",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K696",
+      "K735",
+      {
+        "weight": 1.0,
+        "description": "P: solid geometry precedes cylinder surface area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K696",
+      "K736",
+      {
+        "weight": 1.0,
+        "description": "P: solid geometry precedes box surface area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K735",
+      "K817",
+      {
+        "weight": 1.0,
+        "description": "S: cylinder volume and surface area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K736",
+      "K818",
+      {
+        "weight": 1.0,
+        "description": "S: box surface area and volume",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K811",
+      "K823",
+      {
+        "weight": 1.0,
+        "description": "P: volume units precede volume conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K811",
+      "K822",
+      {
+        "weight": 1.0,
+        "description": "P: volume concept precedes volume measurement",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K812",
+      "K818",
+      {
+        "weight": 1.0,
+        "description": "S: both compute box volume",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K812",
+      "K813",
+      {
+        "weight": 1.0,
+        "description": "S: box volume with cover",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K812",
+      "K814",
+      {
+        "weight": 1.0,
+        "description": "S: box volume without cover",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K815",
+      "K822",
+      {
+        "weight": 1.0,
+        "description": "P: volume concept precedes container volume",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K815",
+      "K816",
+      {
+        "weight": 1.0,
+        "description": "P: container volume precedes height volume",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K818",
+      "K819",
+      {
+        "weight": 1.0,
+        "description": "S: rectangular box volume variants",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K819",
+      "K820",
+      {
+        "weight": 1.0,
+        "description": "S: rectangular box volume variants",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K67",
+      "K72",
+      {
+        "weight": 1.0,
+        "description": "P: area basics precede square rectangle area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K67",
+      "K73",
+      {
+        "weight": 1.0,
+        "description": "P: area basics precede triangle area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K67",
+      "K68",
+      {
+        "weight": 1.0,
+        "description": "P: area basics precede circle area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K68",
+      "K69",
+      {
+        "weight": 1.0,
+        "description": "S: both compute circle area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K73",
+      "K74",
+      {
+        "weight": 1.0,
+        "description": "S: both compute triangle areas",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

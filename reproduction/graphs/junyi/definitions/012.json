@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK599: ratio discount [rates-and-ratios]\nK600: ratio money [rates-and-ratios]\nK601: ratio word problems [rates-and-ratios]\nK642: scale [rates-and-ratios]\nK714: speed applying [rates-and-ratios]\nK715: speed equal to distance divide time [rates-and-ratios]\nK798: unit conversion rate [rates-and-ratios]\nK799: units [rates-and-ratios]\nK831: writing proportions [rates-and-ratios]\nK168: converting decimals to percents [ratio-percentage]\nK171: converting percents to decimals [ratio-percentage]\nK209: discount tax and tip word problems [ratio-percentage]\nK294: finding percentage [ratio-percentage]\nK399: markup and commission word problems [ratio-percentage]\nK530: percentage word problems 1 [ratio-percentage]\nK531: percentage word problems 2 [ratio-percentage]\nK789: understand percentage [ratio-percentage]\nK83: arithmetic means [sequence_and_series]\nK85: arithmetic sequences 3 [sequence_and_series]\nK86: arithmetic series [sequence_and_series]\nK87: arithmetic series 1 [sequence_and_series]\nK626: regular number of columns [sequence_and_series]\nK652: seq-arithmetic-means-1 [sequence_and_series]\nK653: seq-arithmetic-means-2 [sequence_and_series]\nK654: seq-arithmetic-sequences-l1 [sequence_and_series]\nK655: seq-arithmetic-sequences-l2 [sequence_and_series]\nK659: seq sequence exam 1 [sequence_and_series]\nK660: seq sequence exam 2 [sequence_and_series]\nK661: seq sequence exam 3 [sequence_and_series]\nK662: seq sequence pattern 1 [sequence_and_series]\nK663: seq sequence pattern 2 [sequence_and_series]\nK664: seq understanding sequence 1 [sequence_and_series]\nK665: seq understanding sequence 2 [sequence_and_series]\nK666: seq understaning arithmetic sequence 1 [sequence_and_series]\nK667: seq understaning arithmetic sequence 2 [sequence_and_series]\nK668: sequences word problems [sequence_and_series]\nK192: date and weekday [telling-time]\nK437: morning afternoon night [telling-time]\nK748: telling time [telling-time]\nK749: telling time 0.5 [telling-time]\nK750: telling time 2 [telling-time]\nK751: telling time comparing [telling-time]\nK756: time terminology [telling-time]\nK757: time units transformation 1 [telling-time]\nK758: time units transformation 2 [telling-time]"
+      }
+    ]
+  },
+  "response": {
+    "id": "69e773fc-e34e-4eac-b6b1-deaf8c9c6b9b",
+    "created": 1797207351,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 648,
+      "completion_tokens": 470,
+      "total_tokens": 1118,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 648
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K599: Finding reduced price from a given percentage discount.\nK600: Solving money problems using ratio reasoning.\nK601: Solving word problems involving ratios and rates.\nK642: Using scale factors to relate drawings and actual sizes.\nK714: Applying speed formulas in practical contexts.\nK715: Computing speed as distance divided by time.\nK798: Converting between units using rates.\nK799: Understanding and working with measurement units.\nK831: Setting up proportions to represent equivalent ratios.\nK168: Expressing decimals as equivalent percentages.\nK171: Expressing percentages as equivalent decimals.\nK209: Solving discount, tax, and tip word problems.\nK294: Calculating a percentage of a quantity.\nK399: Solving markup and commission word problems.\nK530: Solving basic percentage word problems.\nK531: Solving more complex percentage word problems.\nK789: Understanding percentage as a rate per hundred.\nK83: Finding arithmetic means between given terms.\nK85: Working with arithmetic sequences at level three.\nK86: Summing terms of an arithmetic series.\nK87: Introductory arithmetic series exercises.\nK626: Determining regular number of columns in patterns.\nK652: Practice finding arithmetic means, set one.\nK653: Practice finding arithmetic means, set two.\nK654: Introductory arithmetic sequences practice, level one.\nK655: Arithmetic sequences practice, level two.\nK659: Comprehensive sequence examination, set one.\nK660: Comprehensive sequence examination, set two.\nK661: Comprehensive sequence examination, set three.\nK662: Identifying and extending sequence patterns, set one.\nK663: Identifying and extending sequence patterns, set two.\nK664: Understanding basic sequence concepts, set one.\nK665: Understanding basic sequence concepts, set two.\nK666: Understanding arithmetic sequences, set one.\nK667: Understanding arithmetic sequences, set two.\nK668: Solving word problems involving sequences.\nK192: Relating dates to corresponding weekdays.\nK437: Distinguishing morning, afternoon, and night.\nK748: Reading time on clocks.\nK749: Telling time to half-hour intervals.\nK750: Telling time practice, level two.\nK751: Comparing and ordering times.\nK756: Understanding vocabulary for time concepts.\nK757: Converting between time units, set one.\nK758: Converting between time units, set two."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

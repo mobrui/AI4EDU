@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK57: application add large nums [addition-subtraction]\nK58: application division large nums [addition-subtraction]\nK89: arithmetic word problems 1 [addition-subtraction]\nK134: comparison between numbers within ten [addition-subtraction]\nK135: comparison between numbers within ten 0.5 [addition-subtraction]\nK177: count number to 100 [addition-subtraction]\nK178: count number to 20 [addition-subtraction]\nK179: count number to 20 2 [addition-subtraction]\nK180: count number to 50 [addition-subtraction]\nK181: count numbers [addition-subtraction]\nK182: count one by one 1 [addition-subtraction]\nK261: estimation three-digit add sub [addition-subtraction]\nK419: meaning of equal sign [addition-subtraction]\nK487: number line [addition-subtraction]\nK503: number sequence within ten [addition-subtraction]\nK504: number within fifty [addition-subtraction]\nK506: one more one less [addition-subtraction]\nK616: recognize num less than 10000 [addition-subtraction]\nK628: repeated addition [addition-subtraction]\nK633: representing numbers [addition-subtraction]\nK651: separation and union [addition-subtraction]\nK691: skip counting by 100s [addition-subtraction]\nK692: skip counting by 10s [addition-subtraction]\nK693: skip counting by 5s [addition-subtraction]\nK727: subtraction 1 [addition-subtraction]\nK728: subtraction 2 [addition-subtraction]\nK729: subtraction 3 [addition-subtraction]\nK730: subtraction 4 [addition-subtraction]\nK731: subtraction and addition [addition-subtraction]\nK733: subtraction within 20 [addition-subtraction]\nK752: tenfold and hundred fold [addition-subtraction]\nK785: understand coins [addition-subtraction]\nK7: adding and subtracting centimeter and millimeter [decimals]\nK9: adding and subtracting decimals word problems [decimals]\nK15: adding decimals [decimals]\nK16: adding decimals 0.5 [decimals]\nK17: adding decimals 0.5 new [decimals]\nK18: adding decimals 1 [decimals]\nK19: adding decimals 2 [decimals]\nK20: adding decimals 2 new [decimals]\nK65: approximate number [decimals]\nK124: comparing decimal place value [decimals]\nK125: comparing decimals 1 [decimals]\nK126: comparing decimals 2 [decimals]\nK193: decimal multiplier calculation [decimals]"
+      }
+    ]
+  },
+  "response": {
+    "id": "e30090cb-f4eb-4099-aadd-e868d10d98a3",
+    "created": 1797207349,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 673,
+      "completion_tokens": 486,
+      "total_tokens": 1159,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 673
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K57: Add large multi-digit numbers using column methods.\nK58: Divide large numbers using long division procedures.\nK89: Solve simple addition and subtraction word problems.\nK134: Compare numbers up to ten using symbols.\nK135: Compare numbers within ten at basic level.\nK177: Count forward and backward to one hundred.\nK178: Count objects and numbers up to twenty.\nK179: Count numbers to twenty with practice.\nK180: Count and write numbers up to fifty.\nK181: Count objects using one-to-one correspondence.\nK182: Count objects one by one sequentially.\nK261: Estimate sums and differences of three-digit numbers.\nK419: Interpret equals sign as same value both sides.\nK487: Locate and read numbers on a number line.\nK503: Order and identify numbers within ten sequence.\nK504: Recognize and represent numbers up to fifty.\nK506: Identify number one more or one less.\nK616: Recognize and read numbers below ten thousand.\nK628: Express repeated addition as multiplication concept.\nK633: Represent numbers using objects, pictures, and symbols.\nK651: Model addition as union and subtraction as separation.\nK691: Count forward by hundreds from any number.\nK692: Count forward and backward by tens.\nK693: Count forward and backward by fives.\nK727: Subtract single-digit numbers within ten.\nK728: Subtract numbers within twenty with regrouping.\nK729: Subtract two-digit numbers with borrowing.\nK730: Subtract multi-digit numbers with regrouping.\nK731: Relate subtraction to addition as inverse operations.\nK733: Subtract numbers within twenty fluently.\nK752: Multiply numbers by ten and one hundred.\nK785: Identify coin names and values.\nK7: Add and subtract lengths in centimeters and millimeters.\nK9: Solve word problems involving decimal addition and subtraction.\nK15: Add decimal numbers with same place values.\nK16: Add decimals with one decimal place.\nK17: Add decimals with one decimal place accurately.\nK18: Add decimals with two decimal places.\nK19: Add decimals with mixed decimal places.\nK20: Add decimals with mixed decimal places accurately.\nK65: Round decimals to approximate values.\nK124: Compare decimal digits by place value.\nK125: Compare decimals with one decimal place.\nK126: Compare decimals with multiple decimal places.\nK193: Multiply decimal numbers by whole numbers."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

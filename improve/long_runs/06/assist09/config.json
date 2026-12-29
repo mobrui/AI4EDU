@@ -1,0 +1,23 @@
+{
+  "ds": "assist09",
+  "tag": "06",
+  "rounds": 100,
+  "seed": 2026,
+  "upstream_pop": false,
+  "device": "cpu",
+  "steps": 5,
+  "p_edges": 61,
+  "s_edges": 65,
+  "supported": 108,
+  "torch": "2.4.0+cu121",
+  "sha256": {
+    "reproduction\\kt\\assist09\\final\\trained_model.pt": "afbd516d28a7d907d83d50a5dd85ebc9bb475879fb3363f74d6a6ecda5b1d855",
+    "improve\\expanded\\graphs\\assist09\\prerequisite2.json": "1afb1cd150561ab1d48cb1fb5a15634df28189630494a84de88cb52bf50f5b52",
+    "improve\\expanded\\graphs\\assist09\\similarity.json": "e7ecd6c7ede0a4fe2e2b9f87148ee55fa988db4da041c80154130863f5af7b34",
+    "improve\\assist09.json": "5b3a5e545435c66a00b6262961081eeb6da1b75096d3377ecf8419782cbc01b9",
+    "reproduction\\inputs\\assist09\\concept_difficulty.json": "db7ebbd5cf74e4c42bcc438cab615978a592def7a9e27aff36ca1e218530d499",
+    "reproduction\\inputs\\assist09\\bank.json": "0264d52dc998274f726812e1dd943b1c8b72bc06f5b3d18b96ad46d7b115c33a",
+    "reproduction\\inputs\\assist09\\supported.json": "a927ba4b069180230e8395982bb599315d13eb1638ce6f26809f16991ee6cbb8",
+    "reproduction\\inputs\\assist09\\history.json": "1716b0768a1d9203bccaffcbcbe3a5c3e88dae0d1bc29a5fada61eabcf26e033"
+  }
+}

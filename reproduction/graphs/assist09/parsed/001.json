@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    "K15",
+    "K16",
+    "K17",
+    "K18",
+    "K19",
+    "K20",
+    "K23",
+    "K27",
+    "K28",
+    "K29",
+    "K49",
+    "K50",
+    "K83",
+    "K84",
+    "K85",
+    "K100",
+    "K111",
+    "K117"
+  ],
+  "edges": [
+    [
+      "K15",
+      "K16",
+      {
+        "weight": 1.0,
+        "description": "P: triangle angle sum extends to polygons",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K16",
+      "K20",
+      {
+        "weight": 1.0,
+        "description": "P: triangle angle sum supports right triangles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K18",
+      "K100",
+      {
+        "weight": 1.0,
+        "description": "S: both classify angle measures",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K19",
+      "K100",
+      {
+        "weight": 1.0,
+        "description": "P: angle classification used in transversals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K23",
+      "K50",
+      {
+        "weight": 1.0,
+        "description": "P: scale factor drives dimension changes",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K23",
+      "K27",
+      {
+        "weight": 1.0,
+        "description": "P: perimeter affected by dimension changes",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K27",
+      "K28",
+      {
+        "weight": 1.0,
+        "description": "P: ruler measures polygon side lengths",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K29",
+      "K49",
+      {
+        "weight": 1.0,
+        "description": "P: proportions solve similar figures",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K29",
+      "K50",
+      {
+        "weight": 1.0,
+        "description": "P: scale factor used in similar figures",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K49",
+      "K50",
+      {
+        "weight": 1.0,
+        "description": "S: both compare ratios",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K83",
+      "K85",
+      {
+        "weight": 1.0,
+        "description": "S: both are rigid transformations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K83",
+      "K84",
+      {
+        "weight": 1.0,
+        "description": "S: both are rigid transformations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K84",
+      "K85",
+      {
+        "weight": 1.0,
+        "description": "S: both are rigid transformations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K111",
+      "K117",
+      {
+        "weight": 1.0,
+        "description": "P: midpoint uses coordinate averages",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

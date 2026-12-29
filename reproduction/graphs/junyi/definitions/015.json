@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK188: cube rectangular and regular tetrahedron [basic-geometry]\nK207: difference between solid and plane graphics [basic-geometry]\nK315: geometric construction [basic-geometry]\nK316: geometry 1 [basic-geometry]\nK380: length word problem [basic-geometry]\nK393: lines plane vertical parallel [basic-geometry]\nK422: measuring lengths 1 [basic-geometry]\nK423: measuring lengths 2 [basic-geometry]\nK424: measuring lengths with different units [basic-geometry]\nK477: naming shapes [basic-geometry]\nK478: naming shapes 2 [basic-geometry]\nK523: parallel and perpendicular [basic-geometry]\nK528: parts of circles [basic-geometry]\nK532: perimeter 1 [basic-geometry]\nK533: perimeter deduction [basic-geometry]\nK534: perimeter of combined shapes [basic-geometry]\nK536: perimeter of squares and rectangles [basic-geometry]\nK583: radius and diameter [basic-geometry]\nK586: radius diameter and circumference [basic-geometry]\nK587: radius diameter and circumference 1 [basic-geometry]\nK588: radius diameter and circumference 314 1 [basic-geometry]\nK602: re graphics [basic-geometry]\nK622: recognizing shapes [basic-geometry]\nK673: sides and angles of simple shapes [basic-geometry]\nK784: understand circle [basic-geometry]\nK791: understanding comparing angle [basic-geometry]\nK795: understanding square rectangular [basic-geometry]\nK806: vertical and parallel [basic-geometry]\nK51: angle of osculation [circle-properties]\nK66: arc length and circular sector area [circle-properties]\nK70: area of fans [circle-properties]\nK111: circumferential angle [circle-properties]\nK317: geometry about circle concept [circle-properties]\nK353: inscribed angles 1 [circle-properties]\nK354: inscribed angles 2 [circle-properties]\nK355: inscribed angles 3 [circle-properties]\nK535: perimeter of sector [circle-properties]\nK550: position relation between circle point [circle-properties]\nK584: radius angle [circle-properties]\nK585: radius angle by percentage [circle-properties]\nK648: sectors as fraction of circles 1 [circle-properties]\nK649: sectors as fraction of circles 2 [circle-properties]\nK98: basic concept of congruent triangles [congruent-triangles]\nK155: congruency postulates [congruent-triangles]\nK158: congruent triangles 1 [congruent-triangles]"
+      }
+    ]
+  },
+  "response": {
+    "id": "ea33eca5-e696-4c36-91bd-ab07d1a98723",
+    "created": 1797207352,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 611,
+      "completion_tokens": 563,
+      "total_tokens": 1174,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 611
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K188: Identifies cube, rectangular prism, regular tetrahedron as 3D solids.\nK207: Distinguishes solid figures from plane figures by dimension.\nK315: Constructs geometric figures using compass, straightedge, and tools.\nK316: Introductory geometry covering basic shapes, properties, and measurement.\nK380: Solves word problems involving lengths and measurement.\nK393: Identifies lines, planes, vertical, and parallel relationships.\nK422: Measures lengths using standard units, first level.\nK423: Measures lengths using standard units, second level.\nK424: Measures lengths converting between different units.\nK477: Names common geometric shapes, first level.\nK478: Names geometric shapes, second level.\nK523: Identifies parallel and perpendicular lines.\nK528: Identifies parts of circles: center, radius, diameter, circumference.\nK532: Calculates perimeter of simple shapes, first level.\nK533: Deduces perimeters using given information and reasoning.\nK534: Calculates perimeter of combined composite shapes.\nK536: Calculates perimeter of squares and rectangles.\nK583: Identifies and relates radius and diameter of circles.\nK586: Relates radius, diameter, and circumference of circles.\nK587: Relates radius, diameter, circumference, first level.\nK588: Relates radius, diameter, circumference using pi 3.14.\nK602: Recognizes and interprets geometric graphics and diagrams.\nK622: Recognizes and identifies basic geometric shapes.\nK673: Identifies sides and angles of simple shapes.\nK784: Understands circle concept: center, radius, circumference.\nK791: Compares and orders angles by size.\nK795: Understands properties of squares and rectangles.\nK806: Identifies vertical and parallel lines.\nK51: Angle of osculation between curves at contact point.\nK66: Calculates arc length and circular sector area.\nK70: Calculates area of fan-shaped sectors.\nK111: Identifies and uses circumferential (inscribed) angles.\nK317: Understands fundamental circle concepts and properties.\nK353: Applies inscribed angle theorems, first level.\nK354: Applies inscribed angle theorems, second level.\nK355: Applies inscribed angle theorems, third level.\nK535: Calculates perimeter of circular sectors.\nK550: Determines position relation between point and circle.\nK584: Relates radius to central angle measures.\nK585: Relates radius and angle using percentages.\nK648: Expresses sectors as fractions of circles, first level.\nK649: Expresses sectors as fractions of circles, second level.\nK98: Understands basic concept of congruent triangles.\nK155: Applies congruency postulates for triangles.\nK158: Solves congruent triangle problems, first level."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

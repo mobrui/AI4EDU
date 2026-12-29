@@ -1,0 +1,1081 @@
+﻿kind,src,dst,src_name,dst_name,weight,query_votes,evidence,matching_chunks,state
+P,253,254,equation of a circle 1,equation of a circle 2,9,"{""0"": 9, ""1"": 8}",same,"1,2",keep
+P,524,525,parallel lines 1,parallel lines 2,9,"{""9"": 9, ""10"": 8}",same,"19,20",keep
+P,8,464,adding and subtracting complex numbers,multiplying complex numbers,9,"{""0"": 9, ""1"": 8}",same,1,keep
+P,15,16,adding decimals,adding decimals 0.5,9,"{""4"": 9, ""5"": 8}",same,9,keep
+P,16,18,adding decimals 0.5,adding decimals 1,9,"{""4"": 9, ""5"": 8}",same,9,keep
+P,18,19,adding decimals 1,adding decimals 2,9,"{""4"": 9, ""5"": 8}",same,9,keep
+P,21,10,adding fractions,adding and subtracting fractions,9,"{""5"": 8, ""6"": 9}",same,11,keep
+P,22,21,adding fractions with common denominators,adding fractions,9,"{""5"": 8, ""6"": 9}",same,11,keep
+P,27,28,adding subtracting mixed numbers 0.5,adding subtracting mixed numbers 1,9,"{""5"": 8, ""6"": 9}",same,11,keep
+P,36,88,addition two numbers,arithmetic word problems,9,"{""6"": 8, ""7"": 9}",same,13,keep
+P,42,43,alternate exterior angles,alternate exterior angles 2,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,44,45,alternate interior angles,alternate interior angles 2,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,98,155,basic concept of congruent triangles,congruency postulates,9,"{""9"": 9, ""10"": 9}",same,19,keep
+P,124,125,comparing decimal place value,comparing decimals 1,9,"{""4"": 9, ""5"": 8}",same,9,keep
+P,125,126,comparing decimals 1,comparing decimals 2,9,"{""4"": 9, ""5"": 8}",same,9,keep
+P,127,128,comparing fractions 1,comparing fractions 2,9,"{""5"": 8, ""6"": 9}",same,11,keep
+P,136,137,complementary and supplementary angles,complementary angles,9,"{""3"": 8, ""4"": 9}",same,7,keep
+P,136,734,complementary and supplementary angles,supplementary angles,9,"{""3"": 7, ""4"": 9}",same,7,keep
+P,155,158,congruency postulates,congruent triangles 1,9,"{""9"": 9, ""10"": 9}",same,19,keep
+P,155,773,congruency postulates,triangles congruent nature aas,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,155,774,congruency postulates,triangles congruent nature asa,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,155,775,congruency postulates,triangles congruent nature rhs,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,155,776,congruency postulates,triangles congruent nature sas,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,155,777,congruency postulates,triangles congruent nature sss,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,158,159,congruent triangles 1,congruent triangles 2,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,166,167,converting decimals to fractions 1,converting decimals to fractions 2,9,"{""5"": 8, ""6"": 9}",same,11,keep
+P,175,176,corresponding angles,corresponding angles 2,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,309,310,functions 1,functions 2,9,"{""0"": 9, ""1"": 8}",same,1,keep
+P,310,311,functions 2,functions 3,9,"{""0"": 9, ""1"": 8}",same,1,keep
+P,320,321,geometry proofs 1,geometry proofs 2,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,330,326,graphing points,graphing linear equations,9,"{""1"": 8, ""2"": 9}",same,3,keep
+P,353,354,inscribed angles 1,inscribed angles 2,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,354,355,inscribed angles 2,inscribed angles 3,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,400,401,matrix add sub 2,matrix add sub 3,9,"{""3"": 8, ""4"": 9}",same,7,keep
+P,400,402,matrix add sub 2,matrix add zero negative,9,"{""3"": 7, ""4"": 9}",same,7,keep
+P,406,410,matrix basic product,matrix mul two 2,9,"{""3"": 8, ""4"": 9}",same,7,keep
+P,406,411,matrix basic product,matrix mul zero one,9,"{""3"": 7, ""4"": 9}",same,7,keep
+P,412,407,matrix row echelon,matrix gaussian elimination,9,"{""3"": 8, ""4"": 9}",same,7,keep
+P,413,412,matrix row operation,matrix row echelon,9,"{""3"": 8, ""4"": 9}",same,7,keep
+P,435,433,midpoint of a segment,midpoint coordinates,9,"{""3"": 8, ""4"": 9}",same,7,keep
+P,464,214,multiplying complex numbers,dividing complex numbers,9,"{""0"": 9, ""1"": 8}",same,1,keep
+P,584,585,radius angle,radius angle by percentage,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,648,649,sectors as fraction of circles 1,sectors as fraction of circles 2,9,"{""9"": 9, ""10"": 8}",same,19,keep
+P,727,728,subtraction 1,subtraction 2,9,"{""4"": 9, ""5"": 8}",same,9,keep
+P,728,729,subtraction 2,subtraction 3,9,"{""4"": 9, ""5"": 8}",same,9,keep
+P,729,730,subtraction 3,subtraction 4,9,"{""4"": 9, ""5"": 8}",same,9,keep
+P,807,808,vertical angles,vertical angles 2,9,"{""3"": 8, ""4"": 9}",same,7,keep
+S,16,17,adding decimals 0.5,adding decimals 0.5 new,9,"{""4"": 9, ""5"": 8}",same,9,keep
+S,19,20,adding decimals 2,adding decimals 2 new,9,"{""4"": 9, ""5"": 8}",same,9,keep
+S,30,804,adding vectors,vector add sub two,9,"{""3"": 8, ""4"": 9}",same,7,keep
+S,68,69,area of a circle,area of a circle2,9,"{""8"": 9, ""9"": 9}",same,17,keep
+S,73,74,area of triangles 1,area of triangular shapes,9,"{""8"": 8, ""9"": 9}",same,17,keep
+S,88,90,arithmetic word problems,arithmetic word problems 2,9,"{""6"": 9, ""7"": 9}",same,13,keep
+S,197,198,decimals on the number line 2,decimals on the number line 2 new,9,"{""4"": 9, ""5"": 8}",same,9,keep
+S,235,442,division 0.5,multiplication 0.5,9,"{""6"": 8, ""7"": 9}",same,13,keep
+S,237,443,division 1,multiplication 1,9,"{""6"": 8, ""7"": 9}",same,13,keep
+S,239,444,division 1.5,multiplication 1.5,9,"{""6"": 8, ""7"": 9}",same,13,keep
+S,240,445,division 2,multiplication 2,9,"{""6"": 8, ""7"": 9}",same,13,keep
+S,242,446,division 3,multiplication 3,9,"{""6"": 8, ""7"": 9}",same,13,keep
+S,243,447,division 4,multiplication 4,9,"{""6"": 8, ""7"": 9}",same,13,keep
+S,244,245,division word problems 1,division word problems 2,9,"{""6"": 9, ""7"": 9}",same,13,keep
+S,292,323,find gcd and lcm,get gcd and lcm,9,"{""5"": 8, ""6"": 9}",same,11,keep
+S,323,671,get gcd and lcm,short divide gcf and lcm,9,"{""5"": 8, ""6"": 9}",same,11,keep
+S,442,443,multiplication 0.5,multiplication 1,9,"{""6"": 9, ""7"": 8}",same,13,keep
+S,443,444,multiplication 1,multiplication 1.5,9,"{""6"": 9, ""7"": 8}",same,13,keep
+S,444,445,multiplication 1.5,multiplication 2,9,"{""6"": 9, ""7"": 8}",same,13,keep
+S,445,446,multiplication 2,multiplication 3,9,"{""6"": 9, ""7"": 8}",same,13,keep
+S,446,447,multiplication 3,multiplication 4,9,"{""6"": 9, ""7"": 8}",same,13,keep
+S,490,491,number line 0.7,number line 0.7 new,9,"{""0"": 9, ""1"": 8}",same,1,keep
+S,557,558,properties of numbers 1,properties of numbers 2,9,"{""6"": 9, ""7"": 9}",same,13,keep
+S,728,733,subtraction 2,subtraction within 20,9,"{""4"": 9, ""5"": 7}",same,9,keep
+P,73,74,area of triangles 1,area of triangular shapes,9,"{""8"": 8, ""9"": 9}",reverse,,keep
+P,590,770,range of triangle sides 2,triangle inequality theorem,9,"{""10"": 8, ""11"": 9}",reverse,,keep
+P,767,768,triangle angles 1,triangle angles sum,9,"{""10"": 9, ""11"": 9}",reverse,,keep
+P,0,162,absolute value,constructing and interpreting absolute value,9,"{""0"": 9}",same,0,keep
+P,0,359,absolute value,interpreting absolute value,9,"{""0"": 9}",same,0,keep
+P,14,37,adding and subtracting within 20,addition within 20,9,"{""4"": 9}",same,8,keep
+P,32,31,addition 2,addition 1,9,"{""4"": 9}",same,8,keep
+P,33,32,addition 3,addition 2,9,"{""4"": 9}",same,8,keep
+P,34,33,addition 4,addition 3,9,"{""4"": 9}",same,8,keep
+P,70,66,area of fans,arc length and circular sector area,9,"{""10"": 9}",same,18,keep
+P,94,95,baseline compareline,baseline compareline application,9,"{""7"": 9}",same,14,keep
+P,100,101,basic concepts of probability 1,basic concepts of probability 2,9,"{""10"": 9}",same,21,keep
+P,221,222,dividing fractions,dividing fractions 0.5,9,"{""6"": 9}",same,12,keep
+P,258,259,equivalent fractions,equivalent fractions 2,9,"{""6"": 9}",same,12,keep
+P,303,304,fractions cut and copy 1,fractions cut and copy 2,9,"{""6"": 9}",same,12,keep
+P,305,306,fractions on the number line 1,fractions on the number line 2,9,"{""6"": 9}",same,12,keep
+P,306,307,fractions on the number line 2,fractions on the number line 3,9,"{""6"": 9}",same,12,keep
+P,469,470,multiplying fractions,multiplying fractions 0.5,9,"{""6"": 9}",same,12,keep
+P,562,563,proportions 1,proportions 2,9,"{""7"": 9}",same,14,keep
+P,570,571,quadratic function concept,quadratic function graphing,9,"{""0"": 9}",same,1,keep
+P,571,572,quadratic function graphing,quadratic function maximum and minimum,9,"{""0"": 9}",same,1,keep
+P,619,620,recognizing fractions,recognizing fractions 0.5,9,"{""6"": 9}",same,12,keep
+P,672,190,side length cube and relationship with volume cuboid,cube volume calculation,9,"{""0"": 9}",same,0,keep
+P,672,191,side length cube and relationship with volume cuboid,cuboid volume calculation,9,"{""0"": 9}",same,0,keep
+P,708,709,solving similar triangles 1,solving similar triangles 2,9,"{""10"": 9}",same,20,keep
+P,715,714,speed equal to distance divide time,speed applying,9,"{""7"": 9}",same,14,keep
+P,725,726,subtracting fractions,subtracting fractions with common denominators,9,"{""6"": 9}",same,12,keep
+P,789,294,understand percentage,finding percentage,9,"{""7"": 9}",same,15,keep
+P,797,781,unit circle,trigonometry 1,9,"{""4"": 9}",same,8,keep
+P,815,816,volume container,volume container hight,9,"{""9"": 9}",same,17,keep
+S,134,135,comparison between numbers within ten,comparison between numbers within ten 0.5,9,"{""4"": 9}",same,8,keep
+S,168,171,converting decimals to percents,converting percents to decimals,9,"{""7"": 9}",same,14,keep
+S,178,179,count number to 20,count number to 20 2,9,"{""4"": 9}",same,8,keep
+S,247,589,domain of a function,range of a function,9,"{""0"": 9}",same,1,keep
+S,461,482,multiplying and dividing negative numbers,negative numbers multiply divide,9,"{""0"": 9}",same,0,keep
+S,462,482,multiplying and dividing negative numbers new,negative numbers multiply divide,9,"{""0"": 9}",same,0,keep
+S,488,489,number line 0.5,number line 0.5 new,9,"{""0"": 9}",same,0,keep
+S,499,500,number sense weight L1,number sense weight l1,9,"{""7"": 9}",same,14,keep
+S,720,803,standard deviation,variance,9,"{""11"": 9}",same,22,keep
+P,0,1,absolute value,absolute value add sub,9,"{""0"": 9}",reverse,,keep
+P,0,123,absolute value,comparing absolute values,9,"{""0"": 9}",reverse,,keep
+P,1,2,absolute value add sub,absolute value add sub properties,9,"{""0"": 9}",reverse,,keep
+P,5,0,absolute values meaning,absolute value,9,"{""0"": 9}",query,,keep
+P,68,69,area of a circle,area of a circle2,9,"{""9"": 9}",query,,keep
+P,101,100,basic concepts of probability 2,basic concepts of probability 1,9,"{""11"": 9}",reverse,,cycle
+P,206,205,derivatives 1,derivative intuition,9,"{""8"": 9}",reverse,,keep
+P,294,789,finding percentage,understand percentage,9,"{""8"": 9}",reverse,,cycle
+P,422,423,measuring lengths 1,measuring lengths 2,9,"{""9"": 9}",reverse,,keep
+P,477,478,naming shapes,naming shapes 2,9,"{""9"": 9}",reverse,,keep
+P,513,448,order of operations,multiplication and division order,9,"{""7"": 9}",reverse,,keep
+P,527,151,parallelogram concept and application,concepts related to parallelogram,9,"{""10"": 9}",reverse,,keep
+P,530,294,percentage word problems 1,finding percentage,9,"{""8"": 9}",reverse,,keep
+P,586,587,radius diameter and circumference,radius diameter and circumference 1,9,"{""9"": 9}",reverse,,keep
+P,586,588,radius diameter and circumference,radius diameter and circumference 314 1,9,"{""9"": 9}",reverse,,keep
+P,720,803,standard deviation,variance,9,"{""11"": 9}",reverse,,keep
+P,812,813,volume box,volume box cover,9,"{""9"": 9}",query,,keep
+P,812,814,volume box,volume box nocover,9,"{""9"": 9}",query,,keep
+P,818,819,volume of rectangular boxes,volume of rectangular boxes 2,9,"{""9"": 9}",query,,keep
+P,819,820,volume of rectangular boxes 2,volume of rectangular boxes 3,9,"{""9"": 9}",query,,keep
+S,158,159,congruent triangles 1,congruent triangles 2,9,"{""9"": 9}",query,,keep
+S,524,525,parallel lines 1,parallel lines 2,9,"{""9"": 9}",query,,keep
+S,586,587,radius diameter and circumference,radius diameter and circumference 1,9,"{""9"": 9}",query,,keep
+S,587,588,radius diameter and circumference 1,radius diameter and circumference 314 1,9,"{""9"": 9}",query,,keep
+S,813,814,volume box cover,volume box nocover,9,"{""9"": 9}",query,,keep
+S,448,460,multiplication and division order,multiplying and dividing,8,"{""6"": 8, ""7"": 8}",same,"13,13",keep
+S,623,624,recording life  problem by expressions,recording life problem by expressions,8,"{""2"": 8, ""3"": 8}",same,"5,6",keep
+P,4,143,absolute value of complex numbers,complex number polar form intuition new,8,"{""0"": 8, ""1"": 7}",same,1,keep
+P,12,113,adding and subtracting polynomials,combinations of polynomials,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,39,40,age problems,age problems new,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,40,41,age problems new,age word problems,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,53,421,angle types,measuring angles,8,"{""3"": 7, ""4"": 8}",same,7,keep
+P,60,61,application of linear equations 1,application of linear equations 2,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,88,84,arithmetic word problems,arithmetic reasoning,8,"{""6"": 8, ""7"": 7}",same,13,keep
+P,111,353,circumferential angle,inscribed angles 1,8,"{""9"": 8, ""10"": 8}",same,19,keep
+P,113,224,combinations of polynomials,dividing polynomials,8,"{""1"": 7, ""2"": 8}",same,3,keep
+P,114,115,combining like terms 1,combining like terms 2,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,115,116,combining like terms 2,combining like terms with two variables,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,117,118,common factor,common factor advance,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,117,284,common factor,factoring polynomials 1,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,128,129,comparing fractions 2,comparing improper fractions and mixed numbers,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,143,753,complex number polar form intuition new,the complex plane,8,"{""0"": 8, ""1"": 7}",same,1,keep
+P,169,825,converting fractions to decimals,writing and interpreting decimals,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,170,27,converting mixed numbers and improper fractions,adding subtracting mixed numbers 0.5,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,170,129,converting mixed numbers and improper fractions,comparing improper fractions and mixed numbers,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,172,173,converting repeating decimals to fractions 1,converting repeating decimals to fractions 2,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,193,195,decimal multiplier calculation,decimals distributive law of multiplication,8,"{""4"": 8, ""5"": 8}",same,9,keep
+P,196,197,decimals on the number line 1,decimals on the number line 2,8,"{""4"": 8, ""5"": 8}",same,9,keep
+P,199,142,decomposing fractions,complex fraction,8,"{""5"": 8, ""6"": 7}",same,11,keep
+P,200,309,define one function,functions 1,8,"{""0"": 8, ""1"": 8}",same,1,keep
+P,203,128,denominator comparison,comparing fractions 2,8,"{""5"": 7, ""6"": 8}",same,11,keep
+P,213,114,distributive property with variables,combining like terms 1,8,"{""2"": 8, ""3"": 7}",same,5,keep
+P,224,225,dividing polynomials,dividing polynomials 1,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,225,226,dividing polynomials 1,dividing polynomials 2,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,226,227,dividing polynomials 2,dividing polynomials 3,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,227,228,dividing polynomials 3,dividing polynomials 4,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,228,229,dividing polynomials 4,dividing polynomials 5,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,229,230,dividing polynomials 5,dividing polynomials 6,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,231,145,divisibility,composite numbers,8,"{""5"": 8, ""6"": 7}",same,11,keep
+P,232,231,divisibility 0.5,divisibility,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,234,231,divisibility tests,divisibility,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,268,807,exploring angle pairs 1,vertical angles,8,"{""3"": 7, ""4"": 8}",same,7,keep
+P,282,281,factoring difference of squares 3,factoring difference of squares 2,8,"{""1"": 6, ""2"": 8}",same,3,keep
+P,283,282,factoring difference of squares 4,factoring difference of squares 3,8,"{""1"": 6, ""2"": 8}",same,3,keep
+P,284,285,factoring polynomials 1,factoring polynomials 2,8,"{""1"": 8, ""2"": 8}",same,4,keep
+P,292,59,find gcd and lcm,application of gcd and lcm 1,8,"{""5"": 8, ""6"": 7}",same,11,keep
+P,292,313,find gcd and lcm,gcd and lcm word problems,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,292,379,find gcd and lcm,least common multiple and greatest common divisor word problems,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,311,670,functions 3,shifting and reflecting functions,8,"{""0"": 8, ""1"": 7}",same,1,keep
+P,317,111,geometry about circle concept,circumferential angle,8,"{""9"": 8, ""10"": 8}",same,19,keep
+P,322,320,geometry proofs intro,geometry proofs 1,8,"{""9"": 8, ""10"": 8}",same,19,keep
+P,324,325,graphing inequalities,graphing inequalities 2,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,330,331,graphing points,graphing points 2,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,340,292,greatest common divisor,find gcd and lcm,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,340,314,greatest common divisor,gcd of life,8,"{""5"": 8, ""6"": 7}",same,11,keep
+P,344,345,identifying points 1,identifying points 2,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,348,349,inequalities and expressions,inequalities on a number line,8,"{""2"": 7, ""3"": 8}",same,5,keep
+P,349,350,inequalities on a number line,inequality properties,8,"{""2"": 7, ""3"": 8}",same,5,keep
+P,350,351,inequality properties,inequality symbol word problems,8,"{""2"": 7, ""3"": 8}",same,5,keep
+P,378,292,least common multiple,find gcd and lcm,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,378,377,least common multiple,lcm word problems,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,387,388,linear equations 1,linear equations 2,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,388,389,linear equations 2,linear equations 3,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,389,390,linear equations 3,linear equations 4,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,390,391,linear equations 4,linear equations word problems 2,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,408,406,matrix mul scalar,matrix basic product,8,"{""3"": 7, ""4"": 8}",same,7,keep
+P,413,407,matrix row operation,matrix gaussian elimination,8,"{""3"": 7, ""4"": 8}",same,7,keep
+P,415,416,matrix transpose,matrix triangular and symmetric,8,"{""3"": 7, ""4"": 8}",same,7,keep
+P,418,541,meaning congruent planar graph,planar graph resizing,8,"{""9"": 8, ""10"": 8}",same,19,keep
+P,421,420,measuring angles,measuring and comparing angles,8,"{""3"": 8, ""4"": 8}",same,7,keep
+P,425,157,measuring segments,congruent segments,8,"{""3"": 7, ""4"": 8}",same,7,keep
+P,484,485,new definitions 1,new definitions 2,8,"{""0"": 8, ""1"": 6}",same,1,keep
+P,487,503,number line,number sequence within ten,8,"{""4"": 8, ""5"": 8}",same,8,keep
+P,503,504,number sequence within ten,number within fifty,8,"{""4"": 8, ""5"": 8}",same,9,keep
+P,504,616,number within fifty,recognize num less than 10000,8,"{""4"": 8, ""5"": 8}",same,9,keep
+P,508,509,one step equations,one step equations 0.5,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,510,392,one step inequalities,linear inequalities,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,525,526,parallel lines 2,parallel lines proportion,8,"{""9"": 8, ""10"": 8}",same,19,keep
+P,545,256,point slope form,equation of a line,8,"{""1"": 7, ""2"": 8}",same,3,keep
+P,546,621,points lines and planes,recognizing rays lines and line segments,8,"{""3"": 8, ""4"": 8}",same,7,keep
+P,552,340,prime factorization,greatest common divisor,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,552,378,prime factorization,least common multiple,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,552,755,prime factorization,the fundamental theorem of arithmetic,8,"{""5"": 8, ""6"": 8}",same,11,keep
+P,572,573,quadratic function maximum and minimum,quadratic function word problem,8,"{""0"": 8, ""1"": 6}",same,1,keep
+P,628,752,repeated addition,tenfold and hundred fold,8,"{""4"": 8, ""5"": 8}",same,9,keep
+P,644,30,scaling vectors,adding vectors,8,"{""3"": 7, ""4"": 8}",same,7,keep
+P,644,804,scaling vectors,vector add sub two,8,"{""3"": 7, ""4"": 8}",same,7,keep
+P,695,545,slope of a line,point slope form,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,695,694,slope of a line,slope intercept form,8,"{""1"": 8, ""2"": 8}",same,3,keep
+P,705,706,solving quadratics by factoring,solving quadratics by factoring 2,8,"{""2"": 8, ""3"": 8}",same,5,keep
+P,825,794,writing and interpreting decimals,understanding moving the decimal,8,"{""5"": 8, ""6"": 8}",same,11,keep
+S,21,35,adding fractions,addition of vary denominator fraction,8,"{""5"": 8, ""6"": 8}",same,11,keep
+S,39,41,age problems,age word problems,8,"{""2"": 8, ""3"": 8}",same,5,keep
+S,42,43,alternate exterior angles,alternate exterior angles 2,8,"{""9"": 8, ""10"": 8}",same,19,keep
+S,44,45,alternate interior angles,alternate interior angles 2,8,"{""9"": 8, ""10"": 8}",same,19,keep
+S,49,650,angle addition postulate,segment addition,8,"{""3"": 7, ""4"": 8}",same,7,keep
+S,114,116,combining like terms 1,combining like terms with two variables,8,"{""2"": 8, ""3"": 8}",same,5,keep
+S,126,197,comparing decimals 2,decimals on the number line 2,8,"{""4"": 8, ""5"": 7}",same,9,keep
+S,137,734,complementary angles,supplementary angles,8,"{""3"": 7, ""4"": 8}",same,7,keep
+S,165,694,converting between slope intercept and standard form,slope intercept form,8,"{""1"": 7, ""2"": 8}",same,3,keep
+S,185,603,creating bar charts 1,reading bar charts 1,8,"{""10"": 8, ""11"": 8}",same,21,keep
+S,204,347,dependent probability,independent probability,8,"{""10"": 7, ""11"": 8}",same,21,keep
+S,236,237,division 0.9,division 1,8,"{""6"": 8, ""7"": 8}",same,13,keep
+S,238,239,division 1.4,division 1.5,8,"{""6"": 8, ""7"": 8}",same,13,keep
+S,241,242,division 2.9,division 3,8,"{""6"": 8, ""7"": 8}",same,13,keep
+S,244,449,division word problems 1,multiplication and division word problems,8,"{""6"": 8, ""7"": 8}",same,13,keep
+S,245,449,division word problems 2,multiplication and division word problems,8,"{""6"": 8, ""7"": 8}",same,13,keep
+S,263,264,eval expressions w two var,evaluating expressions 1,8,"{""2"": 8, ""3"": 8}",same,5,keep
+S,292,671,find gcd and lcm,short divide gcf and lcm,8,"{""5"": 8, ""6"": 8}",same,11,keep
+S,326,338,graphing linear equations,graphs of linear equations,8,"{""1"": 8, ""2"": 8}",same,3,keep
+S,449,456,multiplication and division word problems,multiplication word problems,8,"{""6"": 8, ""7"": 8}",same,13,keep
+S,450,456,multiplication association word problems,multiplication word problems,8,"{""6"": 8, ""7"": 8}",same,13,keep
+S,455,459,multiplication with carrying,multiplying 2 digits by 2 digits with area models,8,"{""6"": 8, ""7"": 8}",same,13,keep
+S,458,459,multiply by tens,multiplying 2 digits by 2 digits with area models,8,"{""6"": 8, ""7"": 8}",same,13,keep
+S,489,490,number line 0.5 new,number line 0.7,8,"{""0"": 8, ""1"": 8}",same,0,keep
+S,495,557,number properties terminology 1,properties of numbers 1,8,"{""6"": 8, ""7"": 8}",same,13,keep
+S,507,508,one step equation problems,one step equations,8,"{""2"": 8, ""3"": 8}",same,5,keep
+S,691,692,skip counting by 100s,skip counting by 10s,8,"{""4"": 8, ""5"": 8}",same,9,keep
+S,692,693,skip counting by 10s,skip counting by 5s,8,"{""4"": 8, ""5"": 8}",same,9,keep
+S,699,700,solving for the x-intercept,solving for the y-intercept,8,"{""1"": 8, ""2"": 8}",same,3,keep
+S,706,707,solving quadratics by factoring 2,solving quadratics by taking the square root,8,"{""2"": 8, ""3"": 8}",same,5,keep
+S,735,817,surface area of cylinders,volume of cylinders,8,"{""8"": 8, ""9"": 8}",same,17,keep
+S,773,774,triangles congruent nature aas,triangles congruent nature asa,8,"{""9"": 8, ""10"": 8}",same,19,keep
+S,776,777,triangles congruent nature sas,triangles congruent nature sss,8,"{""9"": 8, ""10"": 8}",same,19,keep
+S,812,818,volume box,volume of rectangular boxes,8,"{""8"": 8, ""9"": 8}",same,17,keep
+S,818,819,volume of rectangular boxes,volume of rectangular boxes 2,8,"{""8"": 8, ""9"": 8}",same,17,keep
+S,819,820,volume of rectangular boxes 2,volume of rectangular boxes 3,8,"{""8"": 8, ""9"": 8}",same,17,keep
+P,55,54,angles 2,angles 1,8,"{""10"": 8, ""11"": 8}",reverse,,keep
+P,72,73,area of squares and rectangles,area of triangles 1,8,"{""8"": 8, ""9"": 8}",reverse,,keep
+P,247,246,domain of a function,domain and range 0.5,8,"{""0"": 8, ""1"": 7}",reverse,,keep
+P,309,266,functions 1,even and odd functions,8,"{""0"": 8, ""1"": 7}",reverse,,keep
+P,311,364,functions 3,inverses of functions,8,"{""0"": 8, ""1"": 7}",reverse,,keep
+P,326,338,graphing linear equations,graphs of linear equations,8,"{""1"": 7, ""2"": 8}",query,,keep
+P,330,344,graphing points,identifying points 1,8,"{""1"": 7, ""2"": 8}",query,,keep
+P,493,492,number line 3,number line 2,8,"{""0"": 8, ""1"": 7}",reverse,,keep
+P,494,493,number line 4,number line 3,8,"{""0"": 8, ""1"": 7}",reverse,,keep
+P,680,679,simple hologram surface area,simple hologram concept,8,"{""8"": 8, ""9"": 7}",reverse,,keep
+P,696,821,solid geometry,volume of triangular prisms,8,"{""8"": 8, ""9"": 8}",reverse,,keep
+P,811,822,volume and cc,volume space,8,"{""8"": 8, ""9"": 7}",reverse,,keep
+S,12,113,adding and subtracting polynomials,combinations of polynomials,8,"{""1"": 8, ""2"": 7}",query,,keep
+S,40,41,age problems new,age word problems,8,"{""2"": 8, ""3"": 7}",query,,keep
+S,60,61,application of linear equations 1,application of linear equations 2,8,"{""2"": 8, ""3"": 7}",query,,keep
+S,115,116,combining like terms 2,combining like terms with two variables,8,"{""2"": 8, ""3"": 7}",query,,keep
+S,117,118,common factor,common factor advance,8,"{""1"": 8, ""2"": 8}",query,,keep
+S,172,173,converting repeating decimals to fractions 1,converting repeating decimals to fractions 2,8,"{""2"": 8, ""3"": 8}",query,,keep
+S,175,176,corresponding angles,corresponding angles 2,8,"{""9"": 8, ""10"": 8}",query,,keep
+S,264,265,evaluating expressions 1,evaluating expressions 2,8,"{""2"": 8, ""3"": 8}",query,,keep
+S,324,325,graphing inequalities,graphing inequalities 2,8,"{""1"": 8, ""2"": 8}",query,,keep
+S,344,345,identifying points 1,identifying points 2,8,"{""1"": 8, ""2"": 8}",query,,keep
+S,348,349,inequalities and expressions,inequalities on a number line,8,"{""2"": 7, ""3"": 8}",query,,keep
+S,705,706,solving quadratics by factoring,solving quadratics by factoring 2,8,"{""2"": 8, ""3"": 8}",query,,keep
+P,294,209,finding percentage,discount tax and tip word problems,8,"{""7"": 8}",same,"14,15",keep
+P,603,604,reading bar charts 1,reading bar charts 2,8,"{""10"": 8}",same,"21,22",keep
+P,604,605,reading bar charts 2,reading bar charts 3,8,"{""10"": 8}",same,"21,22",keep
+P,761,762,time word problem 2,time word problem 3,8,"{""7"": 8}",same,"15,16",keep
+P,762,763,time word problem 3,time word problem 4,8,"{""7"": 8}",same,"15,16",keep
+P,9,15,adding and subtracting decimals word problems,adding decimals,8,"{""4"": 8}",same,9,keep
+P,11,6,adding and subtracting negative numbers,add subtract negative fractions,8,"{""0"": 8}",same,0,keep
+P,24,32,adding subtracting carry 2,addition 2,8,"{""4"": 8}",same,8,keep
+P,25,24,adding subtracting carry 3,adding subtracting carry 2,8,"{""4"": 8}",same,8,keep
+P,29,33,adding subtracting no carry 3,addition 3,8,"{""4"": 8}",same,8,keep
+P,47,48,angle types,angle-types,8,"{""0"": 8}",same,0,keep
+P,57,34,application add large nums,addition 4,8,"{""4"": 8}",same,8,keep
+P,62,63,application of scientific notation,application of scientific notation 2,8,"{""1"": 8}",same,2,keep
+P,66,70,arc length and circular sector area,area of fans,8,"{""9"": 8}",same,19,cycle
+P,66,535,arc length and circular sector area,perimeter of sector,8,"{""9"": 8}",same,19,keep
+P,66,648,arc length and circular sector area,sectors as fraction of circles 1,8,"{""9"": 8}",same,19,keep
+P,67,68,area 1,area of a circle,8,"{""9"": 8}",same,17,keep
+P,67,71,area 1,area of parallelograms,8,"{""9"": 8}",same,17,keep
+P,67,72,area 1,area of squares and rectangles,8,"{""9"": 8}",same,17,keep
+P,68,78,area of a circle,areas of circles and sectors,8,"{""9"": 8}",same,17,keep
+P,73,342,area of triangles 1,herons formula,8,"{""9"": 8}",same,17,keep
+P,77,716,area unit cm square,square cm square m unit transform,8,"{""9"": 8}",same,17,keep
+P,81,82,areas of trapezoids,areas of trapezoids rhombi and kites,8,"{""9"": 8}",same,17,keep
+P,83,652,arithmetic means,seq-arithmetic-means-1,8,"{""7"": 8}",same,15,keep
+P,85,86,arithmetic sequences 3,arithmetic series,8,"{""7"": 8}",same,15,keep
+P,86,668,arithmetic series,sequences word problems,8,"{""7"": 8}",same,15,keep
+P,87,86,arithmetic series 1,arithmetic series,8,"{""7"": 8}",same,15,keep
+P,89,14,arithmetic word problems 1,adding and subtracting within 20,8,"{""4"": 8}",same,8,keep
+P,92,103,average word problems,calculating averages advanced,8,"{""10"": 8}",same,21,keep
+P,94,96,baseline compareline,basic compared with the reference quantity,8,"{""7"": 8}",same,14,keep
+P,101,204,basic concepts of probability 2,dependent probability,8,"{""10"": 8}",same,21,keep
+P,101,347,basic concepts of probability 2,independent probability,8,"{""10"": 8}",same,21,keep
+P,101,554,basic concepts of probability 2,probability 1,8,"{""10"": 8}",same,21,keep
+P,119,120,common factors of a polynomial 1,common factors of a polynomial 2,8,"{""2"": 8}",same,4,keep
+P,119,689,common factors of a polynomial 1,simplifying rational expressions 1,8,"{""2"": 8}",same,4,keep
+P,151,577,concepts related to parallelogram,quadrilateral types,8,"{""10"": 8}",same,20,keep
+P,152,153,conditional statements 2,conditional statements and truth value,8,"{""10"": 8}",same,21,keep
+P,153,163,conditional statements and truth value,converse inverse and contrapositive,8,"{""10"": 8}",same,21,keep
+P,161,200,constant function and a fuction,define one function,8,"{""0"": 8}",same,1,keep
+P,164,165,converting between point slope and slope intercept,converting between slope intercept and standard form,8,"{""1"": 8}",same,2,keep
+P,170,516,converting mixed numbers and improper fractions,ordering improper fractions and mixed numbers,8,"{""6"": 8}",same,12,keep
+P,177,180,count number to 100,count number to 50,8,"{""4"": 8}",same,8,keep
+P,178,181,count number to 20,count numbers,8,"{""4"": 8}",same,8,keep
+P,180,178,count number to 50,count number to 20,8,"{""4"": 8}",same,8,keep
+P,183,184,counting 1,counting 2,8,"{""10"": 8}",same,21,keep
+P,184,537,counting 2,permutations 1,8,"{""10"": 8}",same,21,keep
+P,186,591,creating box and whisker plots,range quarter case chart,8,"{""10"": 8}",same,21,keep
+P,194,193,decimal two steps,decimal multiplier calculation,8,"{""4"": 8}",same,9,keep
+P,199,258,decomposing fractions,equivalent fractions,8,"{""6"": 8}",same,12,keep
+P,203,515,denominator comparison,ordering fractions,8,"{""6"": 8}",same,12,keep
+P,215,218,dividing decimals,dividing decimals 2,8,"{""5"": 8}",same,10,keep
+P,221,223,dividing fractions,dividing fractions word problems,8,"{""6"": 8}",same,12,keep
+P,221,300,dividing fractions,fractional division life problem,8,"{""6"": 8}",same,12,keep
+P,252,619,equal parts of circles and rectangles,recognizing fractions,8,"{""6"": 8}",same,12,keep
+P,256,164,equation of a line,converting between point slope and slope intercept,8,"{""1"": 8}",same,2,keep
+P,258,260,equivalent fractions,equivalent fractions conversion,8,"{""6"": 8}",same,12,keep
+P,259,260,equivalent fractions 2,equivalent fractions conversion,8,"{""6"": 8}",same,12,keep
+P,264,265,evaluating expressions 1,evaluating expressions 2,8,"{""3"": 8}",same,5,keep
+P,270,250,exploring standard deviation 1,empirical rule,8,"{""10"": 8}",same,21,keep
+P,271,686,exponent rules,simplifying expressions with exponents,8,"{""1"": 8}",same,2,keep
+P,277,278,expressions with unknown variables,expressions with unknown variables 2,8,"{""2"": 8}",same,4,keep
+P,284,287,factoring polynomials 1,factoring polynomials by grouping 1,8,"{""2"": 8}",same,4,keep
+P,285,286,factoring polynomials 2,factoring polynomials 3,8,"{""2"": 8}",same,4,keep
+P,285,288,factoring polynomials 2,factoring polynomials with two variables,8,"{""2"": 8}",same,4,keep
+P,286,289,factoring polynomials 3,factorization by add sub square,8,"{""2"": 8}",same,4,keep
+P,290,569,factorization quadratic polynomial,quadratic equation,8,"{""2"": 8}",same,4,keep
+P,290,705,factorization quadratic polynomial,solving quadratics by factoring,8,"{""2"": 8}",same,4,keep
+P,294,399,finding percentage,markup and commission word problems,8,"{""7"": 8}",same,15,keep
+P,294,530,finding percentage,percentage word problems 1,8,"{""7"": 8}",same,15,cycle
+P,296,302,fraction and per swap divide,fractions cut and copy,8,"{""0"": 8}",same,0,keep
+P,327,328,graphing parabolas 0.5,graphing parabolas 1,8,"{""2"": 8}",same,4,keep
+P,328,329,graphing parabolas 1,graphing parabolas 2,8,"{""2"": 8}",same,4,keep
+P,331,333,graphing points 2,graphing points fraction 2,8,"{""1"": 8}",same,3,keep
+P,336,337,graphing systems of inequalities,graphing systems of inequalities 2,8,"{""3"": 8}",same,6,keep
+P,339,783,graphs of sine and cosine,trigonometry 2,8,"{""4"": 8}",same,8,keep
+P,341,252,halves and fourths,equal parts of circles and rectangles,8,"{""6"": 8}",same,12,keep
+P,346,464,imaginary unit powers,multiplying complex numbers,8,"{""0"": 8}",same,1,keep
+P,363,781,inverse trig functions,trigonometry 1,8,"{""4"": 8}",same,8,keep
+P,417,269,mean median and mode,exploring mean and median,8,"{""10"": 8}",same,21,keep
+P,417,270,mean median and mode,exploring standard deviation 1,8,"{""10"": 8}",same,21,keep
+P,436,441,millimeter and centimeter,multiple unit transate,8,"{""5"": 8}",same,10,keep
+P,448,513,multiplication and division order,order of operations,8,"{""6"": 8}",same,13,cycle
+P,465,466,multiplying decimal integer,multiplying decimals,8,"{""5"": 8}",same,10,keep
+P,468,475,multiplying expressions 1,multiplying polynomials,8,"{""2"": 8}",same,4,keep
+P,469,472,multiplying fractions,multiplying fractions by integers,8,"{""6"": 8}",same,12,keep
+P,469,473,multiplying fractions,multiplying fractions word problems,8,"{""6"": 8}",same,12,keep
+P,471,473,multiplying fractions and whole numbers word problems,multiplying fractions word problems,8,"{""6"": 8}",same,12,keep
+P,472,474,multiplying fractions by integers,multiplying mixed numbers 1,8,"{""6"": 8}",same,12,keep
+P,476,582,multiplying radicals,radical multiplication and division,8,"{""1"": 8}",same,2,keep
+P,503,134,number sequence within ten,comparison between numbers within ten,8,"{""4"": 8}",same,8,keep
+P,515,516,ordering fractions,ordering improper fractions and mixed numbers,8,"{""6"": 8}",same,12,keep
+P,529,248,percentage concept,draw a pie chart,8,"{""10"": 8}",same,21,keep
+P,530,531,percentage word problems 1,percentage word problems 2,8,"{""7"": 8}",same,15,keep
+P,538,514,place value,ordering decimals new,8,"{""5"": 8}",same,10,keep
+P,538,540,place value,place value concept,8,"{""5"": 8}",same,10,keep
+P,538,625,place value,regrouping decimals,8,"{""5"": 8}",same,10,keep
+P,539,787,place value big number,understand large numbers and conversion,8,"{""5"": 8}",same,10,keep
+P,540,636,place value concept,rounding numbers,8,"{""5"": 8}",same,10,keep
+P,540,792,place value concept,understanding decimals place value,8,"{""5"": 8}",same,10,keep
+P,553,145,prime numbers,composite numbers,8,"{""5"": 8}",same,11,keep
+P,557,558,properties of numbers 1,properties of numbers 2,8,"{""6"": 8}",same,14,keep
+P,559,560,proportional calculation,proportional life problems,8,"{""7"": 8}",same,14,keep
+P,562,104,proportions 1,calculation of proportions,8,"{""7"": 8}",same,14,keep
+P,562,564,proportions 1,proportions inner outer product,8,"{""7"": 8}",same,14,keep
+P,567,712,pythagorean theorem 1,special right triangles,8,"{""2"": 8}",same,4,keep
+P,568,782,pythagorean theorem 2,trigonometry 1.5,8,"{""4"": 8}",same,8,keep
+P,569,574,quadratic equation,quadratic polynomial word problem,8,"{""2"": 8}",same,4,keep
+P,577,576,quadrilateral types,quadrilateral angles,8,"{""10"": 8}",same,20,keep
+P,592,593,rate problems 0.5,rate problems 1,8,"{""7"": 8}",same,14,keep
+P,593,594,rate problems 1,rate problems 2,8,"{""7"": 8}",same,14,keep
+P,596,601,rates and ratios,ratio word problems,8,"{""7"": 8}",same,14,keep
+P,597,276,ratio,expressing ratios as fractions,8,"{""7"": 8}",same,14,keep
+P,597,596,ratio,rates and ratios,8,"{""7"": 8}",same,14,keep
+P,597,598,ratio,ratio and the ratio of,8,"{""7"": 8}",same,14,keep
+P,622,477,recognizing shapes,naming shapes,8,"{""9"": 8}",same,18,keep
+P,625,723,regrouping decimals,subtracting decimals,8,"{""5"": 8}",same,10,keep
+P,638,639,same side exterior angles,same side exterior angles 2,8,"{""10"": 8}",same,20,keep
+P,640,641,same side interior angles,same side interior angles 2,8,"{""10"": 8}",same,20,keep
+P,645,463,scientific notation,multiplying and dividing scientific notation,8,"{""1"": 8}",same,2,keep
+P,652,653,seq-arithmetic-means-1,seq-arithmetic-means-2,8,"{""7"": 8}",same,15,keep
+P,654,655,seq-arithmetic-sequences-l1,seq-arithmetic-sequences-l2,8,"{""7"": 8}",same,15,keep
+P,655,85,seq-arithmetic-sequences-l2,arithmetic sequences 3,8,"{""7"": 8}",same,15,keep
+P,656,657,seq-understaning-arithmetic-sequence,seq-understaning-arithmetic-sequence-1,8,"{""0"": 8}",same,0,keep
+P,657,658,seq-understaning-arithmetic-sequence-1,seq-understaning-arithmetic-sequence-2,8,"{""0"": 8}",same,0,keep
+P,659,660,seq sequence exam 1,seq sequence exam 2,8,"{""7"": 8}",same,15,keep
+P,660,661,seq sequence exam 2,seq sequence exam 3,8,"{""7"": 8}",same,15,keep
+P,662,663,seq sequence pattern 1,seq sequence pattern 2,8,"{""7"": 8}",same,15,keep
+P,664,665,seq understanding sequence 1,seq understanding sequence 2,8,"{""7"": 8}",same,15,keep
+P,664,666,seq understanding sequence 1,seq understaning arithmetic sequence 1,8,"{""7"": 8}",same,15,keep
+P,665,667,seq understanding sequence 2,seq understaning arithmetic sequence 2,8,"{""7"": 8}",same,15,keep
+P,666,83,seq understaning arithmetic sequence 1,arithmetic means,8,"{""7"": 8}",same,15,keep
+P,666,654,seq understaning arithmetic sequence 1,seq-arithmetic-sequences-l1,8,"{""7"": 8}",same,15,keep
+P,666,667,seq understaning arithmetic sequence 1,seq understaning arithmetic sequence 2,8,"{""7"": 8}",same,15,keep
+P,675,708,similar triangles 1,solving similar triangles 1,8,"{""10"": 8}",same,20,keep
+P,676,708,similar triangles 2,solving similar triangles 1,8,"{""10"": 8}",same,20,keep
+P,679,680,simple hologram concept,simple hologram surface area,8,"{""9"": 8}",same,17,cycle
+P,682,683,simplify expressions w two var 1,simplify expressions w two var 2,8,"{""3"": 8}",same,6,keep
+P,683,684,simplify expressions w two var 2,simplify expressions w two var 3,8,"{""3"": 8}",same,6,keep
+P,685,688,simplify the root type,simplifying radicals,8,"{""1"": 8}",same,2,keep
+P,688,581,simplifying radicals,radical equations,8,"{""1"": 8}",same,2,keep
+P,689,690,simplifying rational expressions 1,simplifying rational expressions 2,8,"{""2"": 8}",same,4,keep
+P,694,256,slope intercept form,equation of a line,8,"{""2"": 8}",same,3,keep
+P,696,565,solid geometry,pyramidal prism,8,"{""9"": 8}",same,17,keep
+P,696,735,solid geometry,surface area of cylinders,8,"{""9"": 8}",same,17,keep
+P,696,736,solid geometry,surface area of rectangular boxes,8,"{""9"": 8}",same,17,keep
+P,698,701,solving for a variable,solving linear equations,8,"{""3"": 8}",same,6,keep
+P,726,732,subtracting fractions with common denominators,subtraction of vary denominator fraction,8,"{""6"": 8}",same,12,keep
+P,731,727,subtraction and addition,subtraction 1,8,"{""4"": 8}",same,9,keep
+P,732,810,subtraction of vary denominator fraction,visualizing equivalent fraction,8,"{""6"": 8}",same,13,keep
+P,738,744,systems of equ elimination 1,systems of equations with elimination 2,8,"{""3"": 8}",same,6,keep
+P,739,740,systems of equ substitution 1,systems of equ substitution 2,8,"{""3"": 8}",same,6,keep
+P,744,745,systems of equations with elimination 2,systems of equations with elimination 3,8,"{""3"": 8}",same,6,keep
+P,748,749,telling time,telling time 0.5,8,"{""7"": 8}",same,15,keep
+P,749,750,telling time 0.5,telling time 2,8,"{""7"": 8}",same,15,keep
+P,750,751,telling time 2,telling time comparing,8,"{""7"": 8}",same,15,keep
+P,756,748,time terminology,telling time,8,"{""7"": 8}",same,15,keep
+P,757,758,time units transformation 1,time units transformation 2,8,"{""7"": 8}",same,15,keep
+P,758,759,time units transformation 2,time units transformation 3,8,"{""7"": 8}",same,15,keep
+P,759,760,time units transformation 3,time word problem 1,8,"{""7"": 8}",same,15,keep
+P,760,761,time word problem 1,time word problem 2,8,"{""7"": 8}",same,15,keep
+P,768,767,triangle angles sum,triangle angles 1,8,"{""11"": 8}",same,21,cycle
+P,769,771,triangle central core concept,triangle length of side,8,"{""10"": 8}",same,21,keep
+P,769,772,triangle central core concept,triangle types,8,"{""10"": 8}",same,21,keep
+P,770,590,triangle inequality theorem,range of triangle sides 2,8,"{""11"": 8}",same,21,cycle
+P,778,675,triangles similar nature,similar triangles 1,8,"{""10"": 8}",same,20,keep
+P,778,676,triangles similar nature,similar triangles 2,8,"{""10"": 8}",same,20,keep
+P,781,780,trigonometry 1,trigonometry 0.5,8,"{""4"": 8}",same,8,keep
+P,782,781,trigonometry 1.5,trigonometry 1,8,"{""4"": 8}",same,8,keep
+P,783,782,trigonometry 2,trigonometry 1.5,8,"{""4"": 8}",same,8,keep
+P,784,528,understand circle,parts of circles,8,"{""9"": 8}",same,18,keep
+P,788,426,understand length unit,meters and centimeters,8,"{""5"": 8}",same,10,keep
+P,792,614,understanding decimals place value,recognize decimal percentile position,8,"{""5"": 8}",same,10,keep
+P,794,215,understanding moving the decimal,dividing decimals,8,"{""5"": 8}",same,10,keep
+P,794,466,understanding moving the decimal,multiplying decimals,8,"{""5"": 8}",same,10,keep
+P,799,798,units,unit conversion rate,8,"{""7"": 8}",same,14,keep
+P,801,802,variables word problems 1,variables word problems 2,8,"{""3"": 8}",same,6,keep
+P,811,823,volume and cc,volume unit conversion,8,"{""9"": 8}",same,17,keep
+P,822,811,volume space,volume and cc,8,"{""9"": 8}",same,17,cycle
+P,822,815,volume space,volume container,8,"{""9"": 8}",same,17,keep
+P,825,198,writing and interpreting decimals,decimals on the number line 2 new,8,"{""5"": 8}",same,10,keep
+P,826,827,writing expressions 1,writing expressions 2,8,"{""3"": 8}",same,6,keep
+P,827,828,writing expressions 2,writing expressions 3,8,"{""3"": 8}",same,6,keep
+P,831,562,writing proportions,proportions 1,8,"{""7"": 8}",same,14,keep
+S,0,5,absolute value,absolute values meaning,8,"{""0"": 8}",same,0,keep
+S,4,753,absolute value of complex numbers,the complex plane,8,"{""1"": 8}",same,1,keep
+S,5,123,absolute values meaning,comparing absolute values,8,"{""0"": 8}",same,0,keep
+S,10,35,adding and subtracting fractions,addition of vary denominator fraction,8,"{""5"": 8}",same,11,keep
+S,31,37,addition 1,addition within 20,8,"{""4"": 8}",same,8,keep
+S,47,48,angle types,angle-types,8,"{""0"": 8}",same,0,keep
+S,75,76,area relationship larger narrow graph,area relationship larger narrow num,8,"{""10"": 8}",same,20,keep
+S,104,559,calculation of proportions,proportional calculation,8,"{""7"": 8}",same,14,keep
+S,138,139,completing the square 1,completing the square 1 new,8,"{""2"": 8}",same,4,keep
+S,140,141,completing the square 2,completing the square 2 new,8,"{""2"": 8}",same,4,keep
+S,166,169,converting decimals to fractions 1,converting fractions to decimals,8,"{""5"": 8}",same,11,keep
+S,181,182,count numbers,count one by one 1,8,"{""4"": 8}",same,8,keep
+S,211,434,distance formula,midpoint formula,8,"{""2"": 8}",same,4,keep
+S,219,220,dividing decimals int to int 0.5,dividing decimals int to int 0.7,8,"{""5"": 8}",same,10,keep
+S,249,251,ecology bctest cap,environment bctest cap,8,"{""8"": 8}",same,16,keep
+S,293,365,finding axis of symmetry,judging axis of symmetry,8,"{""10"": 8}",same,20,keep
+S,299,308,fraction word problems 1,fractions word problem,8,"{""6"": 8}",same,12,keep
+S,330,344,graphing points,identifying points 1,8,"{""1"": 8}",same,3,keep
+S,334,615,graphing scaling,recognize graph zoom effect,8,"{""10"": 8}",same,20,keep
+S,357,358,integers multiply decimals,integers multiply decimals2,8,"{""5"": 8}",same,10,keep
+S,392,510,linear inequalities,one step inequalities,8,"{""3"": 8}",same,5,keep
+S,426,436,meters and centimeters,millimeter and centimeter,8,"{""5"": 8}",same,10,keep
+S,452,453,multiplication formula add,multiplication formula minus,8,"{""2"": 8}",same,4,keep
+S,453,454,multiplication formula minus,multiplication formula sub,8,"{""2"": 8}",same,4,keep
+S,488,490,number line 0.5,number line 0.7,8,"{""0"": 8}",same,0,keep
+S,574,575,quadratic polynomial word problem,quadratics word problems,8,"{""2"": 8}",same,4,keep
+S,595,798,rate unit transform,unit conversion rate,8,"{""7"": 8}",same,14,keep
+S,600,601,ratio money,ratio word problems,8,"{""7"": 8}",same,14,keep
+S,636,637,rounding numbers,rounding whole numbers,8,"{""5"": 8}",same,10,keep
+S,701,702,solving linear equations,solving linear inequalities,8,"{""3"": 8}",same,6,keep
+S,723,724,subtracting decimals,subtracting decimals 0.5,8,"{""5"": 8}",same,10,keep
+S,739,746,systems of equ substitution 1,systems of equations with substitution,8,"{""3"": 8}",same,6,keep
+S,810,830,visualizing equivalent fraction,writing fractions 1,8,"{""6"": 8}",same,13,keep
+P,10,35,adding and subtracting fractions,addition of vary denominator fraction,8,"{""6"": 8}",query,,keep
+P,11,26,adding and subtracting negative numbers,adding subtracting dicimals fractions and percentage,8,"{""0"": 8}",reverse,,keep
+P,11,461,adding and subtracting negative numbers,multiplying and dividing negative numbers,8,"{""0"": 8}",reverse,,keep
+P,15,9,adding decimals,adding and subtracting decimals word problems,8,"{""5"": 8}",reverse,,cycle
+P,23,11,adding negative numbers,adding and subtracting negative numbers,8,"{""0"": 8}",reverse,,keep
+P,30,804,adding vectors,vector add sub two,8,"{""3"": 8}",query,,keep
+P,44,42,alternate interior angles,alternate exterior angles,8,"{""9"": 8}",query,,keep
+P,68,67,area of a circle,area 1,8,"{""8"": 8}",reverse,,cycle
+P,71,67,area of parallelograms,area 1,8,"{""8"": 8}",reverse,,cycle
+P,72,67,area of squares and rectangles,area 1,8,"{""8"": 8}",reverse,,cycle
+P,73,67,area of triangles 1,area 1,8,"{""8"": 8}",reverse,,cycle
+P,78,68,areas of circles and sectors,area of a circle,8,"{""8"": 8}",reverse,,cycle
+P,78,110,areas of circles and sectors,circles and arcs,8,"{""8"": 8}",reverse,,keep
+P,83,666,arithmetic means,seq understaning arithmetic sequence 1,8,"{""8"": 8}",reverse,,cycle
+P,84,88,arithmetic reasoning,arithmetic word problems,8,"{""7"": 8}",reverse,,cycle
+P,85,655,arithmetic sequences 3,seq-arithmetic-sequences-l2,8,"{""8"": 8}",reverse,,cycle
+P,86,85,arithmetic series,arithmetic sequences 3,8,"{""8"": 8}",reverse,,cycle
+P,88,90,arithmetic word problems,arithmetic word problems 2,8,"{""7"": 8}",query,,keep
+P,91,122,attributs of shapes,compare shapes,8,"{""9"": 8}",reverse,,keep
+P,91,673,attributs of shapes,sides and angles of simple shapes,8,"{""9"": 8}",reverse,,keep
+P,102,669,basic graph and composite graph area,shaded areas,8,"{""9"": 8}",query,,keep
+P,103,92,calculating averages advanced,average word problems,8,"{""11"": 8}",reverse,,cycle
+P,105,99,calculations using similar shapes,basic concept of similar shapes,8,"{""10"": 8}",reverse,,keep
+P,108,551,chain rule 1,power rule,8,"{""8"": 8}",reverse,,keep
+P,108,555,chain rule 1,product rule,8,"{""8"": 8}",reverse,,keep
+P,113,12,combinations of polynomials,adding and subtracting polynomials,8,"{""1"": 8}",reverse,,cycle
+P,114,12,combining like terms 1,adding and subtracting polynomials,8,"{""2"": 8}",query,,keep
+P,114,213,combining like terms 1,distributive property with variables,8,"{""2"": 8}",reverse,,cycle
+P,117,119,common factor,common factors of a polynomial 1,8,"{""2"": 8}",query,,keep
+P,130,131,comparing lengths,comparing objects,8,"{""9"": 8}",reverse,,keep
+P,131,132,comparing objects,comparing size,8,"{""9"": 8}",reverse,,keep
+P,138,139,completing the square 1,completing the square 1 new,8,"{""2"": 8}",query,,keep
+P,140,141,completing the square 2,completing the square 2 new,8,"{""2"": 8}",query,,keep
+P,153,152,conditional statements and truth value,conditional statements 2,8,"{""11"": 8}",reverse,,cycle
+P,155,98,congruency postulates,basic concept of congruent triangles,8,"{""9"": 8}",reverse,,cycle
+P,163,153,converse inverse and contrapositive,conditional statements and truth value,8,"{""11"": 8}",reverse,,cycle
+P,166,169,converting decimals to fractions 1,converting fractions to decimals,8,"{""6"": 8}",query,,keep
+P,184,183,counting 2,counting 1,8,"{""11"": 8}",reverse,,cycle
+P,190,678,cube volume calculation,simple calculation of composite volume,8,"{""0"": 8}",reverse,,keep
+P,191,678,cuboid volume calculation,simple calculation of composite volume,8,"{""0"": 8}",reverse,,keep
+P,193,194,decimal multiplier calculation,decimal two steps,8,"{""5"": 8}",reverse,,cycle
+P,202,579,degrees to radians,radians and degrees,8,"{""4"": 8}",query,,keep
+P,204,101,dependent probability,basic concepts of probability 2,8,"{""11"": 8}",reverse,,cycle
+P,209,294,discount tax and tip word problems,finding percentage,8,"{""8"": 8}",reverse,,cycle
+P,212,558,distributive property,properties of numbers 2,8,"{""7"": 8}",reverse,,keep
+P,215,216,dividing decimals,dividing decimals 0.5,8,"{""5"": 8}",reverse,,keep
+P,215,217,dividing decimals,dividing decimals 1,8,"{""5"": 8}",reverse,,keep
+P,215,219,dividing decimals,dividing decimals int to int 0.5,8,"{""5"": 8}",reverse,,keep
+P,248,529,draw a pie chart,percentage concept,8,"{""11"": 8}",reverse,,cycle
+P,250,270,empirical rule,exploring standard deviation 1,8,"{""11"": 8}",reverse,,cycle
+P,265,264,evaluating expressions 2,evaluating expressions 1,8,"{""2"": 8}",reverse,,cycle
+P,269,417,exploring mean and median,mean median and mode,8,"{""11"": 8}",reverse,,cycle
+P,272,271,exponents 1,exponent rules,8,"{""1"": 8}",query,,keep
+P,282,283,factoring difference of squares 3,factoring difference of squares 4,8,"{""2"": 8}",reverse,,cycle
+P,293,93,finding axis of symmetry,axis of symmetry,8,"{""10"": 8}",reverse,,keep
+P,301,26,fractions and percentage of exchange,adding subtracting dicimals fractions and percentage,8,"{""0"": 8}",reverse,,keep
+P,316,315,geometry 1,geometric construction,8,"{""9"": 8}",reverse,,keep
+P,328,327,graphing parabolas 1,graphing parabolas 0.5,8,"{""2"": 8}",reverse,,cycle
+P,329,328,graphing parabolas 2,graphing parabolas 1,8,"{""2"": 8}",reverse,,cycle
+P,331,330,graphing points 2,graphing points,8,"{""2"": 8}",reverse,,cycle
+P,331,332,graphing points 2,graphing points fraction 1,8,"{""2"": 8}",query,,keep
+P,332,333,graphing points fraction 1,graphing points fraction 2,8,"{""2"": 8}",query,,keep
+P,333,331,graphing points fraction 2,graphing points 2,8,"{""2"": 8}",reverse,,cycle
+P,342,73,herons formula,area of triangles 1,8,"{""8"": 8}",reverse,,cycle
+P,345,344,identifying points 2,identifying points 1,8,"{""2"": 8}",reverse,,cycle
+P,347,101,independent probability,basic concepts of probability 2,8,"{""11"": 8}",reverse,,cycle
+P,349,324,inequalities on a number line,graphing inequalities,8,"{""2"": 8}",query,,keep
+P,356,36,integer arithmetic,addition two numbers,8,"{""7"": 8}",query,,keep
+P,361,481,interpreting negative numbers,negative number word problems,8,"{""0"": 8}",reverse,,keep
+P,362,561,inverse proportional calculation,proportional or inverse proportional,8,"{""7"": 8}",reverse,,keep
+P,365,93,judging axis of symmetry,axis of symmetry,8,"{""10"": 8}",reverse,,keep
+P,367,368,kg g time div,kg g unit transform,8,"{""8"": 8}",reverse,,keep
+P,368,366,kg g unit transform,kg g arithmatic,8,"{""8"": 8}",reverse,,keep
+P,373,374,l ml time div,l ml transform,8,"{""8"": 8}",reverse,,keep
+P,374,372,l ml transform,l ml arithmatic,8,"{""8"": 8}",reverse,,keep
+P,375,374,l ml word problem,l ml transform,8,"{""8"": 8}",reverse,,keep
+P,381,384,lhopitals rule,limits 2,8,"{""8"": 8}",reverse,,keep
+P,384,383,limits 2,limits 1,8,"{""8"": 8}",reverse,,keep
+P,392,510,linear inequalities,one step inequalities,8,"{""2"": 8}",reverse,,cycle
+P,396,153,logical arguments deductive reasoning,conditional statements and truth value,8,"{""11"": 8}",reverse,,keep
+P,399,294,markup and commission word problems,finding percentage,8,"{""8"": 8}",reverse,,cycle
+P,422,380,measuring lengths 1,length word problem,8,"{""9"": 8}",reverse,,keep
+P,423,424,measuring lengths 2,measuring lengths with different units,8,"{""9"": 8}",reverse,,keep
+P,429,428,metric area unit conversion,metric area unit comparison,8,"{""8"": 8}",reverse,,keep
+P,431,430,metric weight unit selection,metric weight unit conversion,8,"{""8"": 8}",reverse,,keep
+P,432,431,metric weight unit word problem,metric weight unit selection,8,"{""8"": 8}",reverse,,keep
+P,445,133,multiplication 2,comparing with multiplication,8,"{""7"": 8}",reverse,,keep
+P,455,459,multiplication with carrying,multiplying 2 digits by 2 digits with area models,8,"{""7"": 8}",reverse,,keep
+P,458,455,multiply by tens,multiplication with carrying,8,"{""7"": 8}",reverse,,keep
+P,461,481,multiplying and dividing negative numbers,negative number word problems,8,"{""0"": 8}",reverse,,keep
+P,468,467,multiplying expressions 1,multiplying expressions 0.5,8,"{""2"": 8}",reverse,,keep
+P,475,468,multiplying polynomials,multiplying expressions 1,8,"{""2"": 8}",reverse,,cycle
+P,483,23,negative nums on num line without reference to zero,adding negative numbers,8,"{""0"": 8}",query,,keep
+P,483,361,negative nums on num line without reference to zero,interpreting negative numbers,8,"{""0"": 8}",reverse,,keep
+P,497,496,number sense length l2,number sense length l1,8,"{""7"": 8}",reverse,,keep
+P,498,497,number sense length l3,number sense length l2,8,"{""7"": 8}",reverse,,keep
+P,501,499,number sense weight l2,number sense weight L1,8,"{""7"": 8}",reverse,,keep
+P,502,501,number sense weight l3,number sense weight l2,8,"{""7"": 8}",reverse,,keep
+P,508,387,one step equations,linear equations 1,8,"{""2"": 8}",query,,keep
+P,508,507,one step equations,one step equation problems,8,"{""2"": 8}",query,,keep
+P,509,508,one step equations 0.5,one step equations,8,"{""2"": 8}",reverse,,cycle
+P,513,486,order of operations,notation calculation type,8,"{""7"": 8}",reverse,,keep
+P,523,524,parallel and perpendicular,parallel lines 1,8,"{""9"": 8}",query,,keep
+P,523,806,parallel and perpendicular,vertical and parallel,8,"{""9"": 8}",reverse,,keep
+P,528,583,parts of circles,radius and diameter,8,"{""9"": 8}",reverse,,keep
+P,528,784,parts of circles,understand circle,8,"{""9"": 8}",reverse,,cycle
+P,531,530,percentage word problems 2,percentage word problems 1,8,"{""8"": 8}",reverse,,cycle
+P,532,533,perimeter 1,perimeter deduction,8,"{""9"": 8}",reverse,,keep
+P,532,534,perimeter 1,perimeter of combined shapes,8,"{""9"": 8}",reverse,,keep
+P,535,66,perimeter of sector,arc length and circular sector area,8,"{""10"": 8}",reverse,,cycle
+P,537,184,permutations 1,counting 2,8,"{""11"": 8}",reverse,,cycle
+P,542,184,planting problems,counting 2,8,"{""11"": 8}",reverse,,keep
+P,548,99,polygon similarity,basic concept of similar shapes,8,"{""10"": 8}",reverse,,keep
+P,551,206,power rule,derivatives 1,8,"{""8"": 8}",reverse,,keep
+P,554,101,probability 1,basic concepts of probability 2,8,"{""11"": 8}",reverse,,cycle
+P,555,206,product rule,derivatives 1,8,"{""8"": 8}",reverse,,keep
+P,557,212,properties of numbers 1,distributive property,8,"{""7"": 8}",query,,keep
+P,565,696,pyramidal prism,solid geometry,8,"{""8"": 8}",reverse,,cycle
+P,567,566,pythagorean theorem 1,pythagorean thaorem application,8,"{""2"": 8}",reverse,,keep
+P,574,575,quadratic polynomial word problem,quadratics word problems,8,"{""2"": 8}",query,,keep
+P,576,56,quadrilateral angles,angles of a polygon,8,"{""10"": 8}",reverse,,keep
+P,578,206,quotient rule,derivatives 1,8,"{""8"": 8}",reverse,,keep
+P,583,584,radius and diameter,radius angle,8,"{""9"": 8}",query,,keep
+P,583,586,radius and diameter,radius diameter and circumference,8,"{""9"": 8}",reverse,,keep
+P,591,186,range quarter case chart,creating box and whisker plots,8,"{""11"": 8}",reverse,,cycle
+P,604,603,reading bar charts 2,reading bar charts 1,8,"{""11"": 8}",reverse,,cycle
+P,605,604,reading bar charts 3,reading bar charts 2,8,"{""11"": 8}",reverse,,cycle
+P,609,608,reading pictographs 2,reading pictographs 1,8,"{""11"": 8}",reverse,,keep
+P,612,611,reading tables 2,reading tables 1,8,"{""11"": 8}",reverse,,keep
+P,645,62,scientific notation,application of scientific notation,8,"{""1"": 8}",query,,keep
+P,648,66,sectors as fraction of circles 1,arc length and circular sector area,8,"{""10"": 8}",reverse,,cycle
+P,652,83,seq-arithmetic-means-1,arithmetic means,8,"{""8"": 8}",reverse,,cycle
+P,653,652,seq-arithmetic-means-2,seq-arithmetic-means-1,8,"{""8"": 8}",reverse,,cycle
+P,654,666,seq-arithmetic-sequences-l1,seq understaning arithmetic sequence 1,8,"{""8"": 8}",reverse,,cycle
+P,655,654,seq-arithmetic-sequences-l2,seq-arithmetic-sequences-l1,8,"{""8"": 8}",reverse,,cycle
+P,660,659,seq sequence exam 2,seq sequence exam 1,8,"{""8"": 8}",reverse,,cycle
+P,661,660,seq sequence exam 3,seq sequence exam 2,8,"{""8"": 8}",reverse,,cycle
+P,663,662,seq sequence pattern 2,seq sequence pattern 1,8,"{""8"": 8}",reverse,,cycle
+P,665,664,seq understanding sequence 2,seq understanding sequence 1,8,"{""8"": 8}",reverse,,cycle
+P,666,664,seq understaning arithmetic sequence 1,seq understanding sequence 1,8,"{""8"": 8}",reverse,,cycle
+P,667,665,seq understaning arithmetic sequence 2,seq understanding sequence 2,8,"{""8"": 8}",reverse,,cycle
+P,667,666,seq understaning arithmetic sequence 2,seq understaning arithmetic sequence 1,8,"{""8"": 8}",reverse,,cycle
+P,668,86,sequences word problems,arithmetic series,8,"{""8"": 8}",reverse,,cycle
+P,673,791,sides and angles of simple shapes,understanding comparing angle,8,"{""9"": 8}",reverse,,keep
+P,676,675,similar triangles 2,similar triangles 1,8,"{""10"": 8}",reverse,,keep
+P,677,676,similar triangles review,similar triangles 2,8,"{""10"": 8}",reverse,,keep
+P,696,817,solid geometry,volume of cylinders,8,"{""9"": 8}",query,,keep
+P,704,608,solving problems with picture graphs 1,reading pictographs 1,8,"{""11"": 8}",reverse,,keep
+P,704,609,solving problems with picture graphs 1,reading pictographs 2,8,"{""11"": 8}",reverse,,keep
+P,705,290,solving quadratics by factoring,factorization quadratic polynomial,8,"{""2"": 8}",reverse,,cycle
+P,707,705,solving quadratics by taking the square root,solving quadratics by factoring,8,"{""3"": 8}",query,,keep
+P,711,206,special derivatives,derivatives 1,8,"{""8"": 8}",reverse,,keep
+P,712,567,special right triangles,pythagorean theorem 1,8,"{""2"": 8}",reverse,,cycle
+P,716,77,square cm square m unit transform,area unit cm square,8,"{""8"": 8}",reverse,,cycle
+P,721,611,statistical table and chart,reading tables 1,8,"{""11"": 8}",reverse,,keep
+P,721,612,statistical table and chart,reading tables 2,8,"{""11"": 8}",reverse,,keep
+P,735,696,surface area of cylinders,solid geometry,8,"{""8"": 8}",reverse,,cycle
+P,736,696,surface area of rectangular boxes,solid geometry,8,"{""8"": 8}",reverse,,cycle
+P,737,93,symmetry concept and application,axis of symmetry,8,"{""10"": 8}",reverse,,keep
+P,747,746,systems of equations word problems,systems of equations with substitution,8,"{""4"": 8}",reverse,,keep
+P,748,756,telling time,time terminology,8,"{""8"": 8}",reverse,,cycle
+P,749,748,telling time 0.5,telling time,8,"{""8"": 8}",reverse,,cycle
+P,750,749,telling time 2,telling time 0.5,8,"{""8"": 8}",reverse,,cycle
+P,751,750,telling time comparing,telling time 2,8,"{""8"": 8}",reverse,,cycle
+P,753,4,the complex plane,absolute value of complex numbers,8,"{""1"": 8}",query,,cycle
+P,758,757,time units transformation 2,time units transformation 1,8,"{""8"": 8}",reverse,,cycle
+P,759,758,time units transformation 3,time units transformation 2,8,"{""8"": 8}",reverse,,cycle
+P,760,759,time word problem 1,time units transformation 3,8,"{""8"": 8}",reverse,,cycle
+P,761,760,time word problem 2,time word problem 1,8,"{""8"": 8}",reverse,,cycle
+P,762,761,time word problem 3,time word problem 2,8,"{""8"": 8}",reverse,,cycle
+P,763,762,time word problem 4,time word problem 3,8,"{""8"": 8}",reverse,,cycle
+P,764,763,time word problem 5,time word problem 4,8,"{""8"": 8}",reverse,,keep
+P,771,769,triangle length of side,triangle central core concept,8,"{""11"": 8}",reverse,,cycle
+P,772,480,triangle types,nature of isosceles triangle,8,"{""11"": 8}",reverse,,keep
+P,772,769,triangle types,triangle central core concept,8,"{""11"": 8}",reverse,,cycle
+P,784,66,understand circle,arc length and circular sector area,8,"{""9"": 8}",reverse,,keep
+P,784,110,understand circle,circles and arcs,8,"{""9"": 8}",query,,keep
+P,784,317,understand circle,geometry about circle concept,8,"{""9"": 8}",query,,keep
+P,811,812,volume and cc,volume box,8,"{""9"": 8}",query,,keep
+P,812,818,volume box,volume of rectangular boxes,8,"{""9"": 8}",query,,keep
+P,815,822,volume container,volume space,8,"{""8"": 8}",reverse,,cycle
+P,816,815,volume container hight,volume container,8,"{""8"": 8}",reverse,,cycle
+P,823,811,volume unit conversion,volume and cc,8,"{""8"": 8}",reverse,,cycle
+P,832,720,z scores 1,standard deviation,8,"{""11"": 8}",reverse,,keep
+P,833,832,z scores 2,z scores 1,8,"{""11"": 8}",reverse,,keep
+P,834,833,z scores 3,z scores 2,8,"{""11"": 8}",reverse,,keep
+S,43,45,alternate exterior angles 2,alternate interior angles 2,8,"{""9"": 8}",query,,keep
+S,54,55,angles 1,angles 2,8,"{""11"": 8}",query,,keep
+S,62,63,application of scientific notation,application of scientific notation 2,8,"{""1"": 8}",query,,keep
+S,79,80,areas of kites,areas of rhombi,8,"{""9"": 8}",query,,keep
+S,81,82,areas of trapezoids,areas of trapezoids rhombi and kites,8,"{""9"": 8}",query,,keep
+S,84,90,arithmetic reasoning,arithmetic word problems 2,8,"{""7"": 8}",query,,keep
+S,119,120,common factors of a polynomial 1,common factors of a polynomial 2,8,"{""2"": 8}",query,,keep
+S,143,753,complex number polar form intuition new,the complex plane,8,"{""1"": 8}",query,,keep
+S,145,553,composite numbers,prime numbers,8,"{""6"": 8}",query,,keep
+S,164,165,converting between point slope and slope intercept,converting between slope intercept and standard form,8,"{""1"": 8}",query,,keep
+S,246,589,domain and range 0.5,range of a function,8,"{""1"": 8}",query,,keep
+S,253,254,equation of a circle 1,equation of a circle 2,8,"{""1"": 8}",query,,keep
+S,269,417,exploring mean and median,mean median and mode,8,"{""11"": 8}",query,,keep
+S,277,278,expressions with unknown variables,expressions with unknown variables 2,8,"{""2"": 8}",query,,keep
+S,309,310,functions 1,functions 2,8,"{""1"": 8}",query,,keep
+S,310,311,functions 2,functions 3,8,"{""1"": 8}",query,,keep
+S,330,331,graphing points,graphing points 2,8,"{""2"": 8}",query,,keep
+S,332,333,graphing points fraction 1,graphing points fraction 2,8,"{""2"": 8}",query,,keep
+S,353,354,inscribed angles 1,inscribed angles 2,8,"{""9"": 8}",query,,keep
+S,354,355,inscribed angles 2,inscribed angles 3,8,"{""9"": 8}",query,,keep
+S,394,395,logarithms 1,logarithms 2,8,"{""1"": 8}",query,,keep
+S,400,401,matrix add sub 2,matrix add sub 3,8,"{""3"": 8}",query,,keep
+S,422,423,measuring lengths 1,measuring lengths 2,8,"{""9"": 8}",query,,keep
+S,477,478,naming shapes,naming shapes 2,8,"{""9"": 8}",query,,keep
+S,508,509,one step equations,one step equations 0.5,8,"{""2"": 8}",query,,keep
+S,525,526,parallel lines 2,parallel lines proportion,8,"{""9"": 8}",query,,keep
+S,579,580,radians and degrees,radians to degrees,8,"{""4"": 8}",query,,keep
+S,590,770,range of triangle sides 2,triangle inequality theorem,8,"{""11"": 8}",query,,keep
+S,603,604,reading bar charts 1,reading bar charts 2,8,"{""11"": 8}",query,,keep
+S,604,605,reading bar charts 2,reading bar charts 3,8,"{""11"": 8}",query,,keep
+S,608,609,reading pictographs 1,reading pictographs 2,8,"{""11"": 8}",query,,keep
+S,611,612,reading tables 1,reading tables 2,8,"{""11"": 8}",query,,keep
+S,645,646,scientific notation,scientific notation decimals,8,"{""1"": 8}",query,,keep
+S,648,649,sectors as fraction of circles 1,sectors as fraction of circles 2,8,"{""9"": 8}",query,,keep
+S,679,680,simple hologram concept,simple hologram surface area,8,"{""9"": 8}",query,,keep
+S,682,683,simplify expressions w two var 1,simplify expressions w two var 2,8,"{""3"": 8}",query,,keep
+S,683,684,simplify expressions w two var 2,simplify expressions w two var 3,8,"{""3"": 8}",query,,keep
+S,689,690,simplifying rational expressions 1,simplifying rational expressions 2,8,"{""2"": 8}",query,,keep
+S,718,719,square roots,square roots 2,8,"{""1"": 8}",query,,keep
+S,767,768,triangle angles 1,triangle angles sum,8,"{""11"": 8}",query,,keep
+S,807,808,vertical angles,vertical angles 2,8,"{""3"": 8}",query,,keep
+S,826,827,writing expressions 1,writing expressions 2,8,"{""3"": 8}",query,,keep
+S,827,828,writing expressions 2,writing expressions 3,8,"{""3"": 8}",query,,keep
+S,832,833,z scores 1,z scores 2,8,"{""11"": 8}",query,,keep
+S,833,834,z scores 2,z scores 3,8,"{""11"": 8}",query,,keep
+P,202,421,degrees to radians,measuring angles,7,"{""3"": 7, ""4"": 7}",same,7,keep
+P,233,231,divisibility intuition,divisibility,7,"{""5"": 7, ""6"": 7}",same,11,keep
+P,256,324,equation of a line,graphing inequalities,7,"{""1"": 7, ""2"": 7}",same,2,keep
+P,268,136,exploring angle pairs 1,complementary and supplementary angles,7,"{""3"": 7, ""4"": 7}",same,7,keep
+P,281,280,factoring difference of squares 2,factoring difference of squares 1,7,"{""1"": 6, ""2"": 7}",same,3,keep
+P,324,398,graphing inequalities,marking inequalities range on a number line,7,"{""1"": 7, ""2"": 7}",same,3,keep
+P,326,385,graphing linear equations,line graph intuition,7,"{""1"": 7, ""2"": 7}",same,3,keep
+P,330,438,graphing points,moving points,7,"{""1"": 7, ""2"": 7}",same,3,keep
+P,387,439,linear equations 1,multiple brackets,7,"{""2"": 7, ""3"": 7}",same,5,keep
+P,400,403,matrix add sub 2,matrix app fruit oil,7,"{""3"": 7, ""4"": 7}",same,7,keep
+P,400,404,matrix add sub 2,matrix basic distance,7,"{""3"": 7, ""4"": 7}",same,7,keep
+P,400,405,matrix add sub 2,matrix basic percentage,7,"{""3"": 7, ""4"": 7}",same,7,keep
+P,621,397,recognizing rays lines and line segments,make a line by ruler and compasses,7,"{""3"": 7, ""4"": 7}",same,7,keep
+P,694,699,slope intercept form,solving for the x-intercept,7,"{""1"": 7, ""2"": 7}",same,3,keep
+P,694,700,slope intercept form,solving for the y-intercept,7,"{""1"": 7, ""2"": 7}",same,3,keep
+S,59,279,application of gcd and lcm 1,factor word problems,7,"{""5"": 7, ""6"": 7}",same,11,keep
+S,65,126,approximate number,comparing decimals 2,7,"{""4"": 7, ""5"": 7}",same,9,keep
+S,121,543,common form for life,plotting the line of best fit,7,"{""10"": 7, ""11"": 7}",same,21,keep
+S,163,479,converse inverse and contrapositive,narrative and opposite narrative,7,"{""10"": 7, ""11"": 7}",same,21,keep
+S,171,789,converting percents to decimals,understand percentage,7,"{""7"": 7, ""8"": 7}",same,15,keep
+S,192,437,date and weekday,morning afternoon night,7,"{""7"": 7, ""8"": 7}",same,15,keep
+S,193,215,decimal multiplier calculation,dividing decimals,7,"{""4"": 7, ""5"": 7}",same,9,keep
+S,295,356,four operations and decimal fraction,integer arithmetic,7,"{""6"": 7, ""7"": 7}",same,13,keep
+S,376,767,large angle long edge,triangle angles 1,7,"{""10"": 7, ""11"": 6}",same,21,keep
+S,626,662,regular number of columns,seq sequence pattern 1,7,"{""7"": 7, ""8"": 6}",same,15,keep
+S,651,731,separation and union,subtraction and addition,7,"{""4"": 7, ""5"": 7}",same,9,keep
+S,736,818,surface area of rectangular boxes,volume of rectangular boxes,7,"{""8"": 7, ""9"": 7}",same,17,keep
+P,256,544,equation of a line,plugging in values,7,"{""1"": 6, ""2"": 7}",reverse,,keep
+P,256,627,equation of a line,relationships linear equations,7,"{""1"": 7, ""2"": 7}",query,,keep
+P,344,330,identifying points 1,graphing points,7,"{""1"": 7, ""2"": 7}",query,,cycle
+P,695,360,slope of a line,interpreting linear equations,7,"{""1"": 7, ""2"": 7}",reverse,,keep
+P,695,386,slope of a line,line relationships,7,"{""1"": 7, ""2"": 7}",reverse,,keep
+P,705,707,solving quadratics by factoring,solving quadratics by taking the square root,7,"{""2"": 7, ""3"": 7}",query,,cycle
+S,224,225,dividing polynomials,dividing polynomials 1,7,"{""1"": 7, ""2"": 7}",query,,keep
+S,280,281,factoring difference of squares 1,factoring difference of squares 2,7,"{""1"": 7, ""2"": 7}",query,,keep
+S,284,285,factoring polynomials 1,factoring polynomials 2,7,"{""1"": 7, ""2"": 7}",query,,keep
+S,387,388,linear equations 1,linear equations 2,7,"{""2"": 7, ""3"": 7}",query,,keep
+S,388,389,linear equations 2,linear equations 3,7,"{""2"": 7, ""3"": 7}",query,,keep
+S,389,390,linear equations 3,linear equations 4,7,"{""2"": 7, ""3"": 7}",query,,keep
+S,390,391,linear equations 4,linear equations word problems 2,7,"{""2"": 7, ""3"": 7}",query,,keep
+S,512,519,order by length,ordering objects,7,"{""0"": 7}",same,"0,0",keep
+P,79,82,areas of kites,areas of trapezoids rhombi and kites,7,"{""9"": 7}",same,17,keep
+P,84,109,arithmetic reasoning,chickens and rabbits questions,7,"{""6"": 7}",same,13,keep
+P,90,84,arithmetic word problems 2,arithmetic reasoning,7,"{""6"": 7}",same,13,keep
+P,110,78,circles and arcs,areas of circles and sectors,7,"{""9"": 7}",same,17,cycle
+P,133,445,comparing with multiplication,multiplication 2,7,"{""6"": 7}",same,13,cycle
+P,148,754,computing law with power,the four arithmetic exponentially,7,"{""1"": 7}",same,2,keep
+P,149,577,concepts related to diamond,quadrilateral types,7,"{""10"": 7}",same,20,keep
+P,150,577,concepts related to kite,quadrilateral types,7,"{""10"": 7}",same,20,keep
+P,153,396,conditional statements and truth value,logical arguments deductive reasoning,7,"{""10"": 7}",same,21,cycle
+P,184,542,counting 2,planting problems,7,"{""10"": 7}",same,21,cycle
+P,189,685,cube roots,simplify the root type,7,"{""1"": 7}",same,2,keep
+P,207,188,difference between solid and plane graphics,cube rectangular and regular tetrahedron,7,"{""9"": 7}",same,18,keep
+P,208,309,direct and inverse variation,functions 1,7,"{""0"": 7}",same,1,keep
+P,261,25,estimation three-digit add sub,adding subtracting carry 3,7,"{""4"": 7}",same,8,keep
+P,275,148,exponents 4,computing law with power,7,"{""1"": 7}",same,2,keep
+P,297,170,fraction integer,converting mixed numbers and improper fractions,7,"{""6"": 7}",same,12,keep
+P,298,299,fraction of one step to unknow formula,fraction word problems 1,7,"{""6"": 7}",same,12,keep
+P,319,320,geometry identification concept,geometry proofs 1,7,"{""10"": 7}",same,19,keep
+P,335,741,graphing systems of equations,systems of equations,7,"{""3"": 7}",same,6,keep
+P,386,695,line relationships,slope of a line,7,"{""2"": 7}",same,3,cycle
+P,419,89,meaning of equal sign,arithmetic word problems 1,7,"{""4"": 7}",same,8,keep
+P,437,748,morning afternoon night,telling time,7,"{""7"": 7}",same,15,keep
+P,455,458,multiplication with carrying,multiply by tens,7,"{""6"": 7}",same,13,cycle
+P,457,469,multiplicative problems,multiplying fractions,7,"{""6"": 7}",same,12,keep
+P,459,455,multiplying 2 digits by 2 digits with area models,multiplication with carrying,7,"{""6"": 7}",same,13,cycle
+P,480,772,nature of isosceles triangle,triangle types,7,"{""10"": 7}",same,21,cycle
+P,486,513,notation calculation type,order of operations,7,"{""6"": 7}",same,13,cycle
+P,506,503,one more one less,number sequence within ten,7,"{""4"": 7}",same,9,keep
+P,511,517,operations with negative numbers,ordering negative numbers,7,"{""1"": 7}",same,1,keep
+P,515,518,ordering fractions,ordering numbers,7,"{""6"": 7}",same,12,keep
+P,524,526,parallel lines 1,parallel lines proportion,7,"{""10"": 7}",same,20,keep
+P,536,532,perimeter of squares and rectangles,perimeter 1,7,"{""9"": 7}",same,18,keep
+P,548,675,polygon similarity,similar triangles 1,7,"{""10"": 7}",same,20,keep
+P,549,618,polynomial concept and proper noun,recognizing factoring,7,"{""2"": 7}",same,4,keep
+P,558,212,properties of numbers 2,distributive property,7,"{""6"": 7}",same,13,cycle
+P,599,209,ratio discount,discount tax and tip word problems,7,"{""7"": 7}",same,14,keep
+P,642,831,scale,writing proportions,7,"{""7"": 7}",same,14,keep
+P,645,647,scientific notation,scientific notation intuition,7,"{""1"": 7}",same,2,keep
+P,656,658,seq-understaning-arithmetic-sequence,seq-understaning-arithmetic-sequence-2,7,"{""0"": 7}",same,0,keep
+P,677,709,similar triangles review,solving similar triangles 2,7,"{""10"": 7}",same,20,keep
+P,687,258,simplifying fractions,equivalent fractions,7,"{""6"": 7}",same,12,keep
+P,697,741,solutions to systems of equations,systems of equations,7,"{""3"": 7}",same,6,keep
+P,718,717,square roots,square root calculation 3,7,"{""1"": 7}",same,2,keep
+P,722,725,subtract of positive negative fraction,subtracting fractions,7,"{""6"": 7}",same,12,keep
+P,732,830,subtraction of vary denominator fraction,writing fractions 1,7,"{""6"": 7}",same,13,keep
+P,741,742,systems of equations,systems of equations with elimination,7,"{""3"": 7}",same,6,keep
+P,741,746,systems of equations,systems of equations with substitution,7,"{""3"": 7}",same,6,keep
+P,746,747,systems of equations with substitution,systems of equations word problems,7,"{""3"": 7}",same,7,cycle
+P,747,741,systems of equations word problems,systems of equations,7,"{""3"": 7}",same,6,keep
+P,766,577,trapezoid concept and application,quadrilateral types,7,"{""10"": 7}",same,20,keep
+P,779,782,trig identities 1,trigonometry 1.5,7,"{""4"": 7}",same,8,keep
+P,786,701,understand equivalent axiom,solving linear equations,7,"{""3"": 7}",same,6,keep
+P,800,221,using fractions to divide pizzas pies and cakes,dividing fractions,7,"{""6"": 7}",same,12,keep
+P,800,830,using fractions to divide pizzas pies and cakes,writing fractions 1,7,"{""6"": 7}",same,13,keep
+P,806,523,vertical and parallel,parallel and perpendicular,7,"{""9"": 7}",same,18,cycle
+P,826,829,writing expressions 1,writing expressions w two var,7,"{""3"": 7}",same,6,keep
+S,0,201,absolute value,definition opposite number,7,"{""0"": 7}",same,0,keep
+S,13,476,adding and subtracting radicals,multiplying radicals,7,"{""1"": 7}",same,2,keep
+S,46,97,altitude and hypotenuse,basic concept of circumcenter,7,"{""10"": 7}",same,20,keep
+S,50,556,angle bisector theorem,properties of incenters,7,"{""10"": 7}",same,20,keep
+S,71,72,area of parallelograms,area of squares and rectangles,7,"{""8"": 7}",same,17,keep
+S,102,669,basic graph and composite graph area,shaded areas,7,"{""8"": 7}",same,17,keep
+S,106,190,cc and cubic meter conversion,cube volume calculation,7,"{""0"": 7}",same,0,keep
+S,107,112,cell bctest cap,classification bctest cap,7,"{""8"": 7}",same,16,keep
+S,146,392,compound inequalities,linear inequalities,7,"{""2"": 7}",same,5,keep
+S,149,151,concepts related to diamond,concepts related to parallelogram,7,"{""10"": 7}",same,20,keep
+S,150,151,concepts related to kite,concepts related to parallelogram,7,"{""10"": 7}",same,20,keep
+S,154,680,cone surface arc,simple hologram surface area,7,"{""8"": 7}",same,17,keep
+S,198,514,decimals on the number line 2 new,ordering decimals new,7,"{""5"": 7}",same,10,keep
+S,212,557,distributive property,properties of numbers 1,7,"{""6"": 7}",same,13,keep
+S,244,800,division word problems 1,using fractions to divide pizzas pies and cakes,7,"{""6"": 7}",same,13,keep
+S,256,627,equation of a line,relationships linear equations,7,"{""1"": 7}",same,3,keep
+S,262,723,estimation with decimals,subtracting decimals,7,"{""5"": 7}",same,10,keep
+S,301,302,fractions and percentage of exchange,fractions cut and copy,7,"{""0"": 7}",same,0,keep
+S,338,360,graphs of linear equations,interpreting linear equations,7,"{""1"": 7}",same,3,keep
+S,352,635,inheritance bctest cap,reproduction bctest cap,7,"{""8"": 7}",same,16,keep
+S,357,465,integers multiply decimals,multiplying decimal integer,7,"{""5"": 7}",same,10,keep
+S,368,430,kg g unit transform,metric weight unit conversion,7,"{""8"": 7}",same,16,keep
+S,369,441,kg g unit transform2,multiple unit transate,7,"{""5"": 7}",same,10,keep
+S,371,427,km m unit transform,meters and centimeters conversion,7,"{""8"": 7}",same,16,keep
+S,414,415,matrix submatrix,matrix transpose,7,"{""3"": 7}",same,7,keep
+S,483,488,negative nums on num line without reference to zero,number line 0.5,7,"{""0"": 7}",same,0,keep
+S,538,614,place value,recognize decimal percentile position,7,"{""5"": 7}",same,10,keep
+S,539,540,place value big number,place value concept,7,"{""5"": 7}",same,10,keep
+S,578,711,quotient rule,special derivatives,7,"{""8"": 7}",same,17,keep
+S,629,632,represent by symbol addend,represent by symbol subtrahend,7,"{""3"": 7}",same,6,keep
+S,630,631,represent by symbol dividend,represent by symbol multiplier,7,"{""3"": 7}",same,6,keep
+S,638,640,same side exterior angles,same side interior angles,7,"{""10"": 7}",same,20,keep
+S,639,641,same side exterior angles 2,same side interior angles 2,7,"{""10"": 7}",same,20,keep
+S,738,743,systems of equ elimination 1,systems of equations with elimination 0.5,7,"{""3"": 7}",same,6,keep
+S,740,746,systems of equ substitution 2,systems of equations with substitution,7,"{""3"": 7}",same,6,keep
+S,788,793,understand length unit,understanding km,7,"{""5"": 7}",same,10,keep
+S,812,813,volume box,volume box cover,7,"{""8"": 7}",same,17,keep
+S,812,814,volume box,volume box nocover,7,"{""8"": 7}",same,17,keep
+P,13,476,adding and subtracting radicals,multiplying radicals,7,"{""1"": 7}",query,,keep
+P,44,175,alternate interior angles,corresponding angles,7,"{""9"": 7}",query,,keep
+P,49,650,angle addition postulate,segment addition,7,"{""3"": 7}",query,,keep
+P,60,39,application of linear equations 1,age problems,7,"{""2"": 7}",query,,keep
+P,67,79,area 1,areas of kites,7,"{""9"": 7}",query,,keep
+P,67,102,area 1,basic graph and composite graph area,7,"{""9"": 7}",query,,keep
+P,68,66,area of a circle,arc length and circular sector area,7,"{""9"": 7}",query,,keep
+P,71,80,area of parallelograms,areas of rhombi,7,"{""9"": 7}",query,,keep
+P,71,81,area of parallelograms,areas of trapezoids,7,"{""9"": 7}",query,,keep
+P,72,536,area of squares and rectangles,perimeter of squares and rectangles,7,"{""9"": 7}",query,,keep
+P,72,795,area of squares and rectangles,understanding square rectangular,7,"{""9"": 7}",reverse,,keep
+P,75,99,area relationship larger narrow graph,basic concept of similar shapes,7,"{""10"": 7}",reverse,,keep
+P,76,99,area relationship larger narrow num,basic concept of similar shapes,7,"{""10"": 7}",reverse,,keep
+P,77,67,area unit cm square,area 1,7,"{""9"": 7}",query,,keep
+P,82,71,areas of trapezoids rhombi and kites,area of parallelograms,7,"{""8"": 7}",reverse,,cycle
+P,82,79,areas of trapezoids rhombi and kites,areas of kites,7,"{""8"": 7}",reverse,,cycle
+P,82,80,areas of trapezoids rhombi and kites,areas of rhombi,7,"{""8"": 7}",reverse,,keep
+P,82,81,areas of trapezoids rhombi and kites,areas of trapezoids,7,"{""8"": 7}",reverse,,cycle
+P,86,87,arithmetic series,arithmetic series 1,7,"{""8"": 7}",reverse,,cycle
+P,91,547,attributs of shapes,polygon geometry characteristic,7,"{""9"": 7}",query,,keep
+P,98,319,basic concept of congruent triangles,geometry identification concept,7,"{""9"": 7}",query,,keep
+P,98,418,basic concept of congruent triangles,meaning congruent planar graph,7,"{""9"": 7}",query,,keep
+P,102,790,basic graph and composite graph area,understand range of graphie,7,"{""9"": 7}",query,,keep
+P,107,382,cell bctest cap,life 1,7,"{""8"": 7}",reverse,,keep
+P,109,84,chickens and rabbits questions,arithmetic reasoning,7,"{""7"": 7}",reverse,,cycle
+P,110,52,circles and arcs,angle rotation,7,"{""8"": 7}",reverse,,keep
+P,112,382,classification bctest cap,life 1,7,"{""8"": 7}",reverse,,keep
+P,114,117,combining like terms 1,common factor,7,"{""2"": 7}",query,,keep
+P,130,422,comparing lengths,measuring lengths 1,7,"{""9"": 7}",query,,keep
+P,140,138,completing the square 2,completing the square 1,7,"{""2"": 7}",reverse,,keep
+P,141,140,completing the square 2 new,completing the square 2,7,"{""2"": 7}",query,,cycle
+P,146,392,compound inequalities,linear inequalities,7,"{""2"": 7}",query,,keep
+P,148,275,computing law with power,exponents 4,7,"{""1"": 7}",reverse,,cycle
+P,165,694,converting between slope intercept and standard form,slope intercept form,7,"{""2"": 7}",query,,cycle
+P,173,172,converting repeating decimals to fractions 2,converting repeating decimals to fractions 1,7,"{""2"": 7}",reverse,,cycle
+P,207,696,difference between solid and plane graphics,solid geometry,7,"{""9"": 7}",query,,keep
+P,211,434,distance formula,midpoint formula,7,"{""2"": 7}",query,,keep
+P,247,589,domain of a function,range of a function,7,"{""1"": 7}",query,,keep
+P,249,382,ecology bctest cap,life 1,7,"{""8"": 7}",reverse,,keep
+P,263,265,eval expressions w two var,evaluating expressions 2,7,"{""2"": 7}",query,,keep
+P,264,263,evaluating expressions 1,eval expressions w two var,7,"{""2"": 7}",query,,keep
+P,267,382,evolution bctest cap,life 1,7,"{""8"": 7}",reverse,,keep
+P,270,417,exploring standard deviation 1,mean median and mode,7,"{""11"": 7}",reverse,,cycle
+P,271,64,exponent rules,applications of index,7,"{""1"": 7}",reverse,,keep
+P,273,272,exponents 2,exponents 1,7,"{""1"": 7}",reverse,,keep
+P,274,273,exponents 3,exponents 2,7,"{""1"": 7}",reverse,,keep
+P,275,274,exponents 4,exponents 3,7,"{""1"": 7}",query,,keep
+P,278,277,expressions with unknown variables 2,expressions with unknown variables,7,"{""2"": 7}",reverse,,cycle
+P,284,117,factoring polynomials 1,common factor,7,"{""1"": 7}",reverse,,cycle
+P,326,695,graphing linear equations,slope of a line,7,"{""1"": 7}",query,,keep
+P,328,805,graphing parabolas 1,vertex of a parabola,7,"{""2"": 7}",query,,keep
+P,334,99,graphing scaling,basic concept of similar shapes,7,"{""10"": 7}",reverse,,keep
+P,338,326,graphs of linear equations,graphing linear equations,7,"{""2"": 7}",query,,cycle
+P,338,360,graphs of linear equations,interpreting linear equations,7,"{""2"": 7}",query,,keep
+P,348,613,inequalities and expressions,realizing inequalities,7,"{""2"": 7}",query,,keep
+P,349,348,inequalities on a number line,inequalities and expressions,7,"{""2"": 7}",reverse,,cycle
+P,349,398,inequalities on a number line,marking inequalities range on a number line,7,"{""2"": 7}",query,,keep
+P,350,324,inequality properties,graphing inequalities,7,"{""2"": 7}",query,,keep
+P,350,349,inequality properties,inequalities on a number line,7,"{""2"": 7}",reverse,,cycle
+P,351,350,inequality symbol word problems,inequality properties,7,"{""2"": 7}",reverse,,cycle
+P,352,382,inheritance bctest cap,life 1,7,"{""8"": 7}",reverse,,keep
+P,381,206,lhopitals rule,derivatives 1,7,"{""8"": 7}",reverse,,keep
+P,387,3,linear equations 1,absolute value equations,7,"{""2"": 7}",query,,keep
+P,387,60,linear equations 1,application of linear equations 1,7,"{""2"": 7}",query,,keep
+P,392,146,linear inequalities,compound inequalities,7,"{""2"": 7}",query,,cycle
+P,395,394,logarithms 2,logarithms 1,7,"{""1"": 7}",reverse,,keep
+P,422,130,measuring lengths 1,comparing lengths,7,"{""9"": 7}",query,,cycle
+P,434,211,midpoint formula,distance formula,7,"{""2"": 7}",query,,cycle
+P,439,387,multiple brackets,linear equations 1,7,"{""2"": 7}",reverse,,cycle
+P,452,451,multiplication formula add,multiplication formula 1,7,"{""2"": 7}",reverse,,keep
+P,453,452,multiplication formula minus,multiplication formula add,7,"{""2"": 7}",query,,keep
+P,454,453,multiplication formula sub,multiplication formula minus,7,"{""2"": 7}",query,,keep
+P,464,8,multiplying complex numbers,adding and subtracting complex numbers,7,"{""1"": 7}",reverse,,cycle
+P,464,346,multiplying complex numbers,imaginary unit powers,7,"{""1"": 7}",reverse,,cycle
+P,477,622,naming shapes,recognizing shapes,7,"{""9"": 7}",reverse,,cycle
+P,490,489,number line 0.7,number line 0.5 new,7,"{""1"": 7}",reverse,,keep
+P,491,490,number line 0.7 new,number line 0.7,7,"{""1"": 7}",query,,keep
+P,503,506,number sequence within ten,one more one less,7,"{""5"": 7}",reverse,,cycle
+P,505,382,nutrition bctest cap,life 1,7,"{""8"": 7}",reverse,,keep
+P,517,511,ordering negative numbers,operations with negative numbers,7,"{""1"": 7}",reverse,,cycle
+P,519,512,ordering objects,order by length,7,"{""0"": 7}",query,,keep
+P,521,520,parabola intuition 2,parabola intuition 1,7,"{""1"": 7}",reverse,,keep
+P,522,521,parabola intuition 3,parabola intuition 2,7,"{""1"": 7}",reverse,,keep
+P,558,557,properties of numbers 2,properties of numbers 1,7,"{""7"": 7}",reverse,,cycle
+P,571,570,quadratic function graphing,quadratic function concept,7,"{""1"": 7}",reverse,,cycle
+P,572,571,quadratic function maximum and minimum,quadratic function graphing,7,"{""1"": 7}",reverse,,cycle
+P,573,572,quadratic function word problem,quadratic function maximum and minimum,7,"{""1"": 7}",reverse,,cycle
+P,578,711,quotient rule,special derivatives,7,"{""9"": 7}",query,,keep
+P,584,52,radius angle,angle rotation,7,"{""9"": 7}",query,,keep
+P,613,348,realizing inequalities,inequalities and expressions,7,"{""2"": 7}",query,,cycle
+P,615,99,recognize graph zoom effect,basic concept of similar shapes,7,"{""10"": 7}",reverse,,keep
+P,618,549,recognizing factoring,polynomial concept and proper noun,7,"{""2"": 7}",reverse,,cycle
+P,622,91,recognizing shapes,attributs of shapes,7,"{""9"": 7}",query,,keep
+P,622,144,recognizing shapes,composing shapes,7,"{""9"": 7}",reverse,,keep
+P,622,602,recognizing shapes,re graphics,7,"{""9"": 7}",reverse,,keep
+P,623,624,recording life  problem by expressions,recording life problem by expressions,7,"{""2"": 7}",query,,keep
+P,624,623,recording life problem by expressions,recording life  problem by expressions,7,"{""2"": 7}",query,,cycle
+P,635,382,reproduction bctest cap,life 1,7,"{""8"": 7}",reverse,,keep
+P,638,55,same side exterior angles,angles 2,7,"{""10"": 7}",reverse,,keep
+P,640,55,same side interior angles,angles 2,7,"{""10"": 7}",reverse,,keep
+P,646,645,scientific notation decimals,scientific notation,7,"{""1"": 7}",reverse,,keep
+P,680,154,simple hologram surface area,cone surface arc,7,"{""9"": 7}",query,,keep
+P,688,13,simplifying radicals,adding and subtracting radicals,7,"{""1"": 7}",reverse,,keep
+P,694,165,slope intercept form,converting between slope intercept and standard form,7,"{""2"": 7}",query,,keep
+P,695,256,slope of a line,equation of a line,7,"{""2"": 7}",query,,keep
+P,696,207,solid geometry,difference between solid and plane graphics,7,"{""9"": 7}",query,,cycle
+P,701,702,solving linear equations,solving linear inequalities,7,"{""3"": 7}",query,,keep
+P,718,189,square roots,cube roots,7,"{""1"": 7}",query,,keep
+P,719,718,square roots 2,square roots,7,"{""1"": 7}",reverse,,keep
+P,720,796,standard deviation,ungroup median,7,"{""11"": 7}",reverse,,keep
+P,739,746,systems of equ substitution 1,systems of equations with substitution,7,"{""3"": 7}",query,,keep
+P,748,437,telling time,morning afternoon night,7,"{""8"": 7}",reverse,,cycle
+P,784,550,understand circle,position relation between circle point,7,"{""9"": 7}",query,,keep
+P,809,54,vertical concepts,angles 1,7,"{""10"": 7}",reverse,,keep
+P,809,55,vertical concepts,angles 2,7,"{""10"": 7}",reverse,,keep
+P,832,803,z scores 1,variance,7,"{""11"": 7}",reverse,,keep
+S,3,387,absolute value equations,linear equations 1,7,"{""2"": 7}",query,,keep
+S,8,464,adding and subtracting complex numbers,multiplying complex numbers,7,"{""1"": 7}",query,,keep
+S,39,40,age problems,age problems new,7,"{""3"": 7}",query,,keep
+S,42,44,alternate exterior angles,alternate interior angles,7,"{""9"": 7}",query,,keep
+S,53,421,angle types,measuring angles,7,"{""3"": 7}",query,,keep
+S,92,103,average word problems,calculating averages advanced,7,"{""11"": 7}",query,,keep
+S,100,554,basic concepts of probability 1,probability 1,7,"{""11"": 7}",query,,keep
+S,113,475,combinations of polynomials,multiplying polynomials,7,"{""2"": 7}",query,,keep
+S,114,115,combining like terms 1,combining like terms 2,7,"{""3"": 7}",query,,keep
+S,133,456,comparing with multiplication,multiplication word problems,7,"{""7"": 7}",query,,keep
+S,136,268,complementary and supplementary angles,exploring angle pairs 1,7,"{""3"": 7}",query,,keep
+S,136,734,complementary and supplementary angles,supplementary angles,7,"{""3"": 7}",query,,keep
+S,153,396,conditional statements and truth value,logical arguments deductive reasoning,7,"{""11"": 7}",query,,keep
+S,157,425,congruent segments,measuring segments,7,"{""3"": 7}",query,,keep
+S,184,537,counting 2,permutations 1,7,"{""11"": 7}",query,,keep
+S,184,542,counting 2,planting problems,7,"{""11"": 7}",query,,keep
+S,186,591,creating box and whisker plots,range quarter case chart,7,"{""11"": 7}",query,,keep
+S,189,685,cube roots,simplify the root type,7,"{""1"": 7}",query,,keep
+S,202,421,degrees to radians,measuring angles,7,"{""3"": 7}",query,,keep
+S,225,226,dividing polynomials 1,dividing polynomials 2,7,"{""2"": 7}",query,,keep
+S,226,227,dividing polynomials 2,dividing polynomials 3,7,"{""2"": 7}",query,,keep
+S,227,228,dividing polynomials 3,dividing polynomials 4,7,"{""2"": 7}",query,,keep
+S,228,229,dividing polynomials 4,dividing polynomials 5,7,"{""2"": 7}",query,,keep
+S,229,230,dividing polynomials 5,dividing polynomials 6,7,"{""2"": 7}",query,,keep
+S,248,529,draw a pie chart,percentage concept,7,"{""11"": 7}",query,,keep
+S,250,270,empirical rule,exploring standard deviation 1,7,"{""11"": 7}",query,,keep
+S,255,257,equation of a hyperbola,equation of an ellipse,7,"{""1"": 7}",query,,keep
+S,268,807,exploring angle pairs 1,vertical angles,7,"{""3"": 7}",query,,keep
+S,271,686,exponent rules,simplifying expressions with exponents,7,"{""1"": 7}",query,,keep
+S,272,273,exponents 1,exponents 2,7,"{""1"": 7}",query,,keep
+S,281,282,factoring difference of squares 2,factoring difference of squares 3,7,"{""2"": 7}",query,,keep
+S,282,283,factoring difference of squares 3,factoring difference of squares 4,7,"{""2"": 7}",query,,keep
+S,285,286,factoring polynomials 2,factoring polynomials 3,7,"{""2"": 7}",query,,keep
+S,287,288,factoring polynomials by grouping 1,factoring polynomials with two variables,7,"{""2"": 7}",query,,keep
+S,327,328,graphing parabolas 0.5,graphing parabolas 1,7,"{""2"": 7}",query,,keep
+S,328,329,graphing parabolas 1,graphing parabolas 2,7,"{""2"": 7}",query,,keep
+S,331,332,graphing points 2,graphing points fraction 1,7,"{""2"": 7}",query,,keep
+S,331,333,graphing points 2,graphing points fraction 2,7,"{""1"": 7}",query,,keep
+S,335,336,graphing systems of equations,graphing systems of inequalities,7,"{""3"": 7}",query,,keep
+S,336,337,graphing systems of inequalities,graphing systems of inequalities 2,7,"{""3"": 7}",query,,keep
+S,349,350,inequalities on a number line,inequality properties,7,"{""2"": 7}",query,,keep
+S,350,351,inequality properties,inequality symbol word problems,7,"{""2"": 7}",query,,keep
+S,397,621,make a line by ruler and compasses,recognizing rays lines and line segments,7,"{""3"": 7}",query,,keep
+S,400,402,matrix add sub 2,matrix add zero negative,7,"{""3"": 7}",query,,keep
+S,406,410,matrix basic product,matrix mul two 2,7,"{""3"": 7}",query,,keep
+S,406,411,matrix basic product,matrix mul zero one,7,"{""3"": 7}",query,,keep
+S,407,412,matrix gaussian elimination,matrix row echelon,7,"{""3"": 7}",query,,keep
+S,415,416,matrix transpose,matrix triangular and symmetric,7,"{""3"": 7}",query,,keep
+S,420,421,measuring and comparing angles,measuring angles,7,"{""3"": 7}",query,,keep
+S,433,435,midpoint coordinates,midpoint of a segment,7,"{""3"": 7}",query,,keep
+S,451,452,multiplication formula 1,multiplication formula add,7,"{""2"": 7}",query,,keep
+S,467,468,multiplying expressions 0.5,multiplying expressions 1,7,"{""2"": 7}",query,,keep
+S,480,772,nature of isosceles triangle,triangle types,7,"{""11"": 7}",query,,keep
+S,492,493,number line 2,number line 3,7,"{""1"": 7}",query,,keep
+S,493,494,number line 3,number line 4,7,"{""1"": 7}",query,,keep
+S,511,517,operations with negative numbers,ordering negative numbers,7,"{""1"": 7}",query,,keep
+S,520,521,parabola intuition 1,parabola intuition 2,7,"{""1"": 7}",query,,keep
+S,521,522,parabola intuition 2,parabola intuition 3,7,"{""1"": 7}",query,,keep
+S,532,533,perimeter 1,perimeter deduction,7,"{""9"": 7}",query,,keep
+S,545,694,point slope form,slope intercept form,7,"{""1"": 7}",query,,keep
+S,545,695,point slope form,slope of a line,7,"{""1"": 7}",query,,keep
+S,546,621,points lines and planes,recognizing rays lines and line segments,7,"{""3"": 7}",query,,keep
+S,569,574,quadratic equation,quadratic polynomial word problem,7,"{""2"": 7}",query,,keep
+S,570,571,quadratic function concept,quadratic function graphing,7,"{""1"": 7}",query,,keep
+S,571,572,quadratic function graphing,quadratic function maximum and minimum,7,"{""1"": 7}",query,,keep
+S,608,704,reading pictographs 1,solving problems with picture graphs 1,7,"{""11"": 7}",query,,keep
+S,609,704,reading pictographs 2,solving problems with picture graphs 1,7,"{""11"": 7}",query,,keep
+S,611,721,reading tables 1,statistical table and chart,7,"{""11"": 7}",query,,keep
+S,612,721,reading tables 2,statistical table and chart,7,"{""11"": 7}",query,,keep
+S,644,804,scaling vectors,vector add sub two,7,"{""3"": 7}",query,,keep
+S,645,647,scientific notation,scientific notation intuition,7,"{""1"": 7}",query,,keep
+S,685,688,simplify the root type,simplifying radicals,7,"{""1"": 7}",query,,keep
+S,738,744,systems of equ elimination 1,systems of equations with elimination 2,7,"{""3"": 7}",query,,keep
+S,739,740,systems of equ substitution 1,systems of equ substitution 2,7,"{""3"": 7}",query,,keep
+S,741,742,systems of equations,systems of equations with elimination,7,"{""3"": 7}",query,,keep
+S,741,746,systems of equations,systems of equations with substitution,7,"{""3"": 7}",query,,keep
+S,744,745,systems of equations with elimination 2,systems of equations with elimination 3,7,"{""3"": 7}",query,,keep
+S,769,771,triangle central core concept,triangle length of side,7,"{""11"": 7}",query,,keep
+S,769,772,triangle central core concept,triangle types,7,"{""11"": 7}",query,,keep
+P,246,247,domain and range 0.5,domain of a function,6,"{""1"": 6}",same,1,cycle
+P,253,617,equation of a circle 1,recognizing conic sections,6,"{""1"": 6}",same,2,keep
+P,394,395,logarithms 1,logarithms 2,6,"{""1"": 6}",same,2,cycle
+P,493,494,number line 3,number line 4,6,"{""1"": 6}",same,1,cycle
+P,645,646,scientific notation,scientific notation decimals,6,"{""1"": 6}",same,2,cycle
+P,718,719,square roots,square roots 2,6,"{""1"": 6}",same,2,cycle
+S,102,790,basic graph and composite graph area,understand range of graphie,6,"{""8"": 6}",same,17,keep
+P,200,161,define one function,constant function and a fuction,6,"{""1"": 6}",reverse,,cycle
+P,280,283,factoring difference of squares 1,factoring difference of squares 4,6,"{""1"": 6}",query,,cycle
+P,309,200,functions 1,define one function,6,"{""1"": 6}",reverse,,cycle
+P,309,208,functions 1,direct and inverse variation,6,"{""1"": 6}",reverse,,cycle
+P,330,703,graphing points,solving problems with line plots 1,6,"{""1"": 6}",query,,keep
+P,485,484,new definitions 2,new definitions 1,6,"{""1"": 6}",reverse,,cycle
+P,490,491,number line 0.7,number line 0.7 new,6,"{""1"": 6}",query,,cycle
+P,520,522,parabola intuition 1,parabola intuition 3,6,"{""1"": 6}",query,,cycle
+P,617,253,recognizing conic sections,equation of a circle 1,6,"{""1"": 6}",reverse,,cycle
+P,617,255,recognizing conic sections,equation of a hyperbola,6,"{""1"": 6}",reverse,,keep
+P,617,257,recognizing conic sections,equation of an ellipse,6,"{""1"": 6}",reverse,,keep
+P,645,674,scientific notation,significant figures 1,6,"{""1"": 6}",query,,keep
+S,54,767,angles 1,triangle angles 1,6,"{""11"": 6}",query,,keep
+S,55,768,angles 2,triangle angles sum,6,"{""11"": 6}",query,,keep
+S,266,309,even and odd functions,functions 1,6,"{""1"": 6}",query,,keep

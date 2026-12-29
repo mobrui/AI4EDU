@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK449: multiplication and division word problems [multiplication-division]\nK455: multiplication with carrying [multiplication-division]\nK456: multiplication word problems [multiplication-division]\nK458: multiply by tens [multiplication-division]\nK459: multiplying 2 digits by 2 digits with area models [multiplication-division]\nK460: multiplying and dividing [multiplication-division]\nK84: arithmetic reasoning [order-of-operations]\nK109: chickens and rabbits questions [order-of-operations]\nK212: distributive property [order-of-operations]\nK295: four operations and decimal fraction [order-of-operations]\nK356: integer arithmetic [order-of-operations]\nK450: multiplication association word problems [order-of-operations]\nK486: notation calculation type [order-of-operations]\nK495: number properties terminology 1 [order-of-operations]\nK513: order of operations [order-of-operations]\nK557: properties of numbers 1 [order-of-operations]\nK558: properties of numbers 2 [order-of-operations]\nK824: word problem formula translate [order-of-operations]\nK496: number sense length l1 [quantity-sense]\nK497: number sense length l2 [quantity-sense]\nK498: number sense length l3 [quantity-sense]\nK499: number sense weight L1 [quantity-sense]\nK500: number sense weight l1 [quantity-sense]\nK501: number sense weight l2 [quantity-sense]\nK502: number sense weight l3 [quantity-sense]\nK94: baseline compareline [rates-and-ratios]\nK95: baseline compareline application [rates-and-ratios]\nK96: basic compared with the reference quantity [rates-and-ratios]\nK104: calculation of proportions [rates-and-ratios]\nK276: expressing ratios as fractions [rates-and-ratios]\nK362: inverse proportional calculation [rates-and-ratios]\nK440: multiple proportions reasoning [rates-and-ratios]\nK559: proportional calculation [rates-and-ratios]\nK560: proportional life problems [rates-and-ratios]\nK561: proportional or inverse proportional [rates-and-ratios]\nK562: proportions 1 [rates-and-ratios]\nK563: proportions 2 [rates-and-ratios]\nK564: proportions inner outer product [rates-and-ratios]\nK592: rate problems 0.5 [rates-and-ratios]\nK593: rate problems 1 [rates-and-ratios]\nK594: rate problems 2 [rates-and-ratios]\nK595: rate unit transform [rates-and-ratios]\nK596: rates and ratios [rates-and-ratios]\nK597: ratio [rates-and-ratios]\nK598: ratio and the ratio of [rates-and-ratios]"
+      }
+    ]
+  },
+  "response": {
+    "id": "7958b4e5-d122-4eee-b912-d5ec8e4f243e",
+    "created": 1797207351,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 664,
+      "completion_tokens": 446,
+      "total_tokens": 1110,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 664
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K449: Solve word problems using multiplication or division.\nK455: Multiply multi-digit numbers regrouping carried values.\nK456: Solve contextual problems requiring multiplication operations.\nK458: Multiply numbers by multiples of ten.\nK459: Use area models for two-digit multiplication.\nK460: Perform multiplication and division operations together.\nK84: Solve problems using numerical reasoning.\nK109: Solve classic chicken-rabbit counting puzzles.\nK212: Expand products over sums: a(b+c)=ab+ac.\nK295: Compute with four operations and decimals.\nK356: Compute with positive and negative integers.\nK450: Solve word problems using multiplication grouping structures.\nK486: Evaluate expressions written in mathematical notation.\nK495: Identify and name basic number properties.\nK513: Evaluate expressions using conventional operation precedence.\nK557: Recognize and apply basic number properties.\nK558: Recognize and apply further number properties.\nK824: Translate word problems into formulas.\nK496: Estimate and compare lengths at level one.\nK497: Estimate and compare lengths at level two.\nK498: Estimate and compare lengths at level three.\nK499: Estimate and compare weights at level one.\nK500: Estimate and compare weights at level one.\nK501: Estimate and compare weights at level two.\nK502: Estimate and compare weights at level three.\nK94: Compare quantities using baseline comparison lines.\nK95: Apply baseline comparison lines to problems.\nK96: Compare a quantity against a reference amount.\nK104: Compute unknown values in proportions.\nK276: Write ratios in fraction form.\nK362: Solve inverse proportional relationships.\nK440: Reason through multiple proportional relationships.\nK559: Solve proportional calculation problems.\nK560: Apply proportions to everyday situations.\nK561: Distinguish proportional from inverse proportional relationships.\nK562: Solve basic proportion problems.\nK563: Solve more advanced proportion problems.\nK564: Use cross-products to solve proportions.\nK592: Solve introductory rate problems.\nK593: Solve basic rate problems.\nK594: Solve intermediate rate problems.\nK595: Convert between rate units.\nK596: Work with rates and ratios.\nK597: Express and interpret ratios.\nK598: Express ratio relationships between quantities."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

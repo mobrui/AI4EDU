@@ -1,0 +1,127 @@
+﻿kind,src,dst,src_name,dst_name,weight,query_votes,evidence,matching_chunks,state
+P,30,75,Conversion of Fraction Decimals Percents,Percents,9,"{""0"": 9, ""1"": 9}",same,0,keep
+P,31,30,Equivalent Fractions,Conversion of Fraction Decimals Percents,9,"{""0"": 9, ""1"": 9}",same,3,keep
+P,75,44,Percents,Percent Of,9,"{""0"": 9, ""1"": 9}",same,0,keep
+P,75,48,Percents,Finding Percents,9,"{""0"": 9, ""1"": 9}",same,0,keep
+S,44,48,Percent Of,Finding Percents,9,"{""0"": 8, ""1"": 9}",same,0,keep
+P,31,33,Equivalent Fractions,Ordering Fractions,9,"{""0"": 9, ""1"": 9}",reverse,,keep
+P,44,74,Percent Of,Percent Discount,9,"{""0"": 9, ""1"": 9}",reverse,,keep
+P,76,51,Rate,Unit Rate,9,"{""0"": 9, ""1"": 9}",reverse,,keep
+P,117,4,Interpreting Coordinate Graphs,Scatter Plot,9,"{""0"": 9, ""1"": 9}",reverse,,keep
+P,56,120,Exponents,Simplifying Expressions positive exponents,9,"{""1"": 9}",same,"4,5",keep
+P,96,97,"Order of Operations +,-,/,* () positive reals",Order of Operations All,9,"{""1"": 9}",same,"4,5",keep
+P,14,13,Probability of a Single Event,Probability of Two Distinct Events,9,"{""0"": 9}",same,0,keep
+P,16,15,Interior Angles Triangle,Interior Angles Figures with More than 3 Sides,9,"{""0"": 9}",same,1,keep
+P,25,91,Area Circle,Surface Area Cylinder,9,"{""0"": 9}",same,2,keep
+P,25,93,Area Circle,Volume Cylinder,9,"{""0"": 9}",same,2,keep
+P,50,29,Scale Factor,Calculations with Similar Figures,9,"{""0"": 9}",same,2,keep
+P,67,14,D.4.8-understanding-concept-of-probabilities,Probability of a Single Event,9,"{""0"": 9}",same,0,keep
+P,88,87,Area Rectangle,Area Parallelogram,9,"{""0"": 9}",same,2,keep
+P,88,90,Area Rectangle,Area Triangle,9,"{""0"": 9}",same,2,keep
+P,88,92,Area Rectangle,Surface Area Rectangular Prism,9,"{""0"": 9}",same,2,keep
+P,88,94,Area Rectangle,Volume Rectangular Prism,9,"{""0"": 9}",same,2,keep
+P,90,89,Area Triangle,Area Trapezoid,9,"{""0"": 9}",same,2,keep
+P,98,99,Equation Solving Two or Fewer Steps,Equation Solving More Than Two Steps,9,"{""1"": 9}",same,5,keep
+P,98,114,Equation Solving Two or Fewer Steps,Solving Systems of Linear Equations,9,"{""1"": 9}",same,6,keep
+P,110,69,Distributive Property,Algebraic Simplification,9,"{""1"": 9}",same,5,keep
+S,25,26,Area Circle,Circumference,9,"{""0"": 9}",same,2,keep
+S,55,68,Absolute Value,Absolute Value,9,"{""1"": 9}",same,4,keep
+P,9,0,Median,Box and Whisker,9,"{""0"": 9}",reverse,,keep
+P,11,0,Range,Box and Whisker,9,"{""0"": 9}",reverse,,keep
+P,49,29,Proportion,Calculations with Similar Figures,9,"{""0"": 9}",reverse,,keep
+P,50,23,Scale Factor,Effect of Changing Dimensions of a Shape Prportionally,9,"{""0"": 9}",reverse,,keep
+P,98,70,Equation Solving Two or Fewer Steps,Algebraic Solving,9,"{""1"": 9}",reverse,,keep
+P,114,122,Solving Systems of Linear Equations,Solving Systems of Linear Equations by Graphing,9,"{""1"": 9}",reverse,,keep
+S,8,9,Mean,Median,9,"{""0"": 9}",query,,keep
+P,51,76,Unit Rate,Rate,8,"{""0"": 8, ""1"": 8}",same,3,cycle
+S,38,42,Division Fractions,Multiplication Fractions,8,"{""0"": 8, ""1"": 8}",same,3,keep
+S,42,82,Multiplication Fractions,Addition and Subtraction Fractions,8,"{""0"": 8, ""1"": 8}",same,3,keep
+S,49,76,Proportion,Rate,8,"{""0"": 8, ""1"": 8}",same,3,keep
+S,78,80,Multiplication and Division Positive Decimals,Addition and Subtraction Positive Decimals,8,"{""0"": 8, ""1"": 8}",same,3,keep
+P,36,32,Rounding,Ordering Positive Decimals,8,"{""0"": 8, ""1"": 7}",reverse,,keep
+P,36,39,Rounding,Estimation,8,"{""0"": 8, ""1"": 8}",reverse,,keep
+P,117,111,Interpreting Coordinate Graphs,Midpoint,8,"{""0"": 8, ""1"": 7}",reverse,,keep
+P,4,117,Scatter Plot,Interpreting Coordinate Graphs,8,"{""1"": 8}",same,"0,6",cycle
+P,3,34,Number Line,Ordering Integers,8,"{""1"": 8}",same,4,keep
+P,3,55,Number Line,Absolute Value,8,"{""1"": 8}",same,4,keep
+P,12,13,Counting Methods,Probability of Two Distinct Events,8,"{""0"": 8}",same,0,keep
+P,21,91,Nets of 3D Figures,Surface Area Cylinder,8,"{""0"": 8}",same,2,keep
+P,21,92,Nets of 3D Figures,Surface Area Rectangular Prism,8,"{""0"": 8}",same,2,keep
+P,26,91,Circumference,Surface Area Cylinder,8,"{""0"": 8}",same,2,keep
+P,37,79,Addition Whole Numbers,Addition and Subtraction Integers,8,"{""1"": 8}",same,4,keep
+P,37,96,Addition Whole Numbers,"Order of Operations +,-,/,* () positive reals",8,"{""1"": 8}",same,4,keep
+P,41,82,Least Common Multiple,Addition and Subtraction Fractions,8,"{""1"": 8}",same,3,keep
+P,45,79,Subtraction Whole Numbers,Addition and Subtraction Integers,8,"{""1"": 8}",same,4,keep
+P,45,96,Subtraction Whole Numbers,"Order of Operations +,-,/,* () positive reals",8,"{""1"": 8}",same,4,keep
+P,54,101,Prime Number,Greatest Common Factor,8,"{""1"": 8}",same,4,keep
+P,56,52,Exponents,Scientific Notation,8,"{""1"": 8}",same,4,keep
+P,56,116,Exponents,"Parts of a Polyomial, Terms, Coefficient, Monomial, Exponent, Variable",8,"{""1"": 8}",same,5,keep
+P,58,113,Pattern Finding,Recognize Quadratic Pattern,8,"{""1"": 8}",same,5,keep
+P,69,110,Algebraic Simplification,Distributive Property,8,"{""1"": 8}",same,5,cycle
+P,75,30,Percents,Conversion of Fraction Decimals Percents,8,"{""0"": 8}",same,3,cycle
+P,88,86,Area Rectangle,Area Irregular Figure,8,"{""0"": 8}",same,2,keep
+P,107,104,Finding Slope From Situation,Write Linear Equation from Situation,8,"{""1"": 8}",same,6,keep
+P,109,103,Finding Slope from Ordered Pairs,Write Linear Equation from Ordered Pairs,8,"{""1"": 8}",same,6,keep
+P,113,115,Recognize Quadratic Pattern,Quadratic Formula to Solve Quadratic Equation,8,"{""1"": 8}",same,5,keep
+P,116,112,"Parts of a Polyomial, Terms, Coefficient, Monomial, Exponent, Variable",Polynomial Factors,8,"{""1"": 8}",same,5,keep
+P,119,98,Solving for a variable,Equation Solving Two or Fewer Steps,8,"{""1"": 8}",same,5,keep
+S,9,11,Median,Range,8,"{""0"": 8}",same,0,keep
+S,18,100,Complementary and Supplementary Angles,"Angles - Obtuse, Acute, and Right",8,"{""0"": 8}",same,1,keep
+S,23,29,Effect of Changing Dimensions of a Shape Prportionally,Calculations with Similar Figures,8,"{""0"": 8}",same,2,keep
+S,37,45,Addition Whole Numbers,Subtraction Whole Numbers,8,"{""1"": 8}",same,4,keep
+S,41,101,Least Common Multiple,Greatest Common Factor,8,"{""1"": 8}",same,4,keep
+S,46,56,Square Root,Exponents,8,"{""1"": 8}",same,4,keep
+S,49,50,Proportion,Scale Factor,8,"{""0"": 8}",same,1,keep
+S,69,120,Algebraic Simplification,Simplifying Expressions positive exponents,8,"{""1"": 8}",same,5,keep
+S,70,119,Algebraic Solving,Solving for a variable,8,"{""1"": 8}",same,5,keep
+S,71,104,Choose an Equation from Given Information,Write Linear Equation from Situation,8,"{""1"": 8}",same,6,keep
+S,79,81,Addition and Subtraction Integers,Multiplication and Division Integers,8,"{""1"": 8}",same,4,keep
+S,83,84,Reflection,Rotations,8,"{""0"": 8}",same,1,keep
+S,83,85,Reflection,Translations,8,"{""0"": 8}",same,1,keep
+S,84,85,Rotations,Translations,8,"{""0"": 8}",same,1,keep
+S,87,89,Area Parallelogram,Area Trapezoid,8,"{""0"": 8}",same,2,keep
+S,103,106,Write Linear Equation from Ordered Pairs,Write Linear Equation from Graph,8,"{""1"": 8}",same,6,keep
+S,105,107,Recognize Linear Pattern,Finding Slope From Situation,8,"{""1"": 8}",same,6,keep
+S,108,109,Finding Slope From Equation,Finding Slope from Ordered Pairs,8,"{""1"": 8}",same,6,keep
+P,9,5,Median,Stem and Leaf Plot,8,"{""0"": 8}",reverse,,keep
+P,11,5,Range,Stem and Leaf Plot,8,"{""0"": 8}",reverse,,keep
+P,14,12,Probability of a Single Event,Counting Methods,8,"{""0"": 8}",reverse,,keep
+P,16,20,Interior Angles Triangle,Pythagorean Theorem,8,"{""0"": 8}",reverse,,keep
+P,28,27,Reading a Ruler or Scale,Perimeter of a Polygon,8,"{""0"": 8}",reverse,,keep
+P,31,41,Equivalent Fractions,Least Common Multiple,8,"{""0"": 8}",query,,keep
+P,34,3,Ordering Integers,Number Line,8,"{""1"": 8}",reverse,,cycle
+P,49,50,Proportion,Scale Factor,8,"{""0"": 8}",query,,keep
+P,54,41,Prime Number,Least Common Multiple,8,"{""1"": 8}",query,,keep
+P,54,53,Prime Number,Divisibility Rules,8,"{""1"": 8}",reverse,,keep
+P,55,3,Absolute Value,Number Line,8,"{""1"": 8}",reverse,,cycle
+P,58,105,Pattern Finding,Recognize Linear Pattern,8,"{""1"": 8}",reverse,,keep
+P,70,71,Algebraic Solving,Choose an Equation from Given Information,8,"{""1"": 8}",reverse,,keep
+P,70,119,Algebraic Solving,Solving for a variable,8,"{""1"": 8}",query,,cycle
+P,76,49,Rate,Proportion,8,"{""1"": 8}",reverse,,keep
+P,76,107,Rate,Finding Slope From Situation,8,"{""1"": 8}",reverse,,keep
+P,100,16,"Angles - Obtuse, Acute, and Right",Interior Angles Triangle,8,"{""0"": 8}",query,,keep
+P,100,19,"Angles - Obtuse, Acute, and Right",Angles on Parallel Lines Cut by a Transversal,8,"{""0"": 8}",reverse,,keep
+P,117,106,Interpreting Coordinate Graphs,Write Linear Equation from Graph,8,"{""1"": 8}",reverse,,keep
+P,117,122,Interpreting Coordinate Graphs,Solving Systems of Linear Equations by Graphing,8,"{""1"": 8}",reverse,,keep
+S,31,33,Equivalent Fractions,Ordering Fractions,8,"{""1"": 8}",query,,keep
+P,32,36,Ordering Positive Decimals,Rounding,7,"{""0"": 7, ""1"": 7}",same,3,cycle
+P,53,54,Divisibility Rules,Prime Number,7,"{""1"": 7}",same,4,cycle
+P,90,86,Area Triangle,Area Irregular Figure,7,"{""0"": 7}",same,2,keep
+P,105,58,Recognize Linear Pattern,Pattern Finding,7,"{""1"": 7}",same,6,cycle
+P,111,117,Midpoint,Interpreting Coordinate Graphs,7,"{""0"": 7}",same,1,cycle
+P,113,58,Recognize Quadratic Pattern,Pattern Finding,7,"{""1"": 7}",same,6,cycle
+S,8,11,Mean,Range,7,"{""0"": 7}",same,0,keep
+S,22,28,Unit Conversion Within a System,Reading a Ruler or Scale,7,"{""0"": 7}",same,2,keep
+S,109,111,Finding Slope from Ordered Pairs,Midpoint,7,"{""1"": 7}",same,6,keep
+P,6,2,Table,Histogram as Table or Graph,7,"{""0"": 7}",query,,keep
+P,12,67,Counting Methods,D.4.8-understanding-concept-of-probabilities,7,"{""0"": 7}",query,,cycle
+P,25,26,Area Circle,Circumference,7,"{""0"": 7}",query,,keep
+P,27,88,Perimeter of a Polygon,Area Rectangle,7,"{""0"": 7}",query,,keep
+P,37,56,Addition Whole Numbers,Exponents,7,"{""1"": 7}",query,,keep
+P,41,31,Least Common Multiple,Equivalent Fractions,7,"{""0"": 7}",query,,cycle
+P,88,21,Area Rectangle,Nets of 3D Figures,7,"{""0"": 7}",query,,keep
+P,88,27,Area Rectangle,Perimeter of a Polygon,7,"{""0"": 7}",query,,cycle
+P,108,109,Finding Slope From Equation,Finding Slope from Ordered Pairs,7,"{""1"": 7}",query,,keep
+P,113,112,Recognize Quadratic Pattern,Polynomial Factors,7,"{""1"": 7}",reverse,,keep
+P,37,45,Addition Whole Numbers,Subtraction Whole Numbers,6,"{""1"": 6}",query,,keep
+P,45,37,Subtraction Whole Numbers,Addition Whole Numbers,6,"{""1"": 6}",query,,cycle

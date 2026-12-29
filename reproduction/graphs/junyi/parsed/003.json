@@ -1,0 +1,397 @@
+{
+  "nodes": [
+    "K165",
+    "K256",
+    "K324",
+    "K325",
+    "K326",
+    "K330",
+    "K331",
+    "K333",
+    "K338",
+    "K344",
+    "K345",
+    "K360",
+    "K385",
+    "K386",
+    "K398",
+    "K438",
+    "K544",
+    "K545",
+    "K627",
+    "K694",
+    "K695",
+    "K699",
+    "K700",
+    "K12",
+    "K113",
+    "K117",
+    "K118",
+    "K224",
+    "K225",
+    "K226",
+    "K227",
+    "K228",
+    "K229",
+    "K230",
+    "K280",
+    "K281",
+    "K282",
+    "K283",
+    "K284",
+    "K285"
+  ],
+  "edges": [
+    [
+      "K165",
+      "K694",
+      {
+        "weight": 1.0,
+        "description": "S: slope-intercept and standard form conversions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K256",
+      "K545",
+      {
+        "weight": 1.0,
+        "description": "P: point-slope form supports writing line equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K256",
+      "K694",
+      {
+        "weight": 1.0,
+        "description": "P: slope-intercept form supports writing line equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K256",
+      "K627",
+      {
+        "weight": 1.0,
+        "description": "S: writing and recognizing linear relationships",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K256",
+      "K544",
+      {
+        "weight": 1.0,
+        "description": "P: substitution supports writing line equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K324",
+      "K398",
+      {
+        "weight": 1.0,
+        "description": "P: two-variable inequalities support number line ranges",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K324",
+      "K325",
+      {
+        "weight": 1.0,
+        "description": "P: single inequalities support systems of inequalities",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K326",
+      "K330",
+      {
+        "weight": 1.0,
+        "description": "P: plotting points is prerequisite for graphing lines",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K326",
+      "K338",
+      {
+        "weight": 1.0,
+        "description": "S: graphing and interpreting linear graphs are linked",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K326",
+      "K385",
+      {
+        "weight": 1.0,
+        "description": "P: graphing linear equations supports line graph intuition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K330",
+      "K331",
+      {
+        "weight": 1.0,
+        "description": "P: plotting integer points builds on plotting ordered pairs",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K330",
+      "K344",
+      {
+        "weight": 1.0,
+        "description": "S: plotting and identifying points are inverse skills",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K330",
+      "K438",
+      {
+        "weight": 1.0,
+        "description": "P: plotting points supports repositioning points",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K331",
+      "K333",
+      {
+        "weight": 1.0,
+        "description": "P: fractional coordinates extend integer point plotting",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K338",
+      "K360",
+      {
+        "weight": 1.0,
+        "description": "S: interpreting equations and graphs are linked",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K344",
+      "K345",
+      {
+        "weight": 1.0,
+        "description": "P: identifying coordinates supports identifying from descriptions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K360",
+      "K695",
+      {
+        "weight": 1.0,
+        "description": "P: slope computation supports interpreting slope",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K386",
+      "K695",
+      {
+        "weight": 1.0,
+        "description": "P: slope computation supports parallel perpendicular analysis",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K545",
+      "K695",
+      {
+        "weight": 1.0,
+        "description": "P: slope computation supports point-slope form",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K694",
+      "K695",
+      {
+        "weight": 1.0,
+        "description": "P: computing slope supports slope-intercept form",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K694",
+      "K699",
+      {
+        "weight": 1.0,
+        "description": "P: slope-intercept form supports finding x-intercept",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K694",
+      "K700",
+      {
+        "weight": 1.0,
+        "description": "P: slope-intercept form supports finding y-intercept",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K699",
+      "K700",
+      {
+        "weight": 1.0,
+        "description": "S: finding x and y intercepts are parallel skills",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K12",
+      "K113",
+      {
+        "weight": 1.0,
+        "description": "P: adding polynomials supports combined operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K113",
+      "K224",
+      {
+        "weight": 1.0,
+        "description": "P: polynomial operations support polynomial division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K117",
+      "K118",
+      {
+        "weight": 1.0,
+        "description": "P: basic common factor supports advanced factoring",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K117",
+      "K284",
+      {
+        "weight": 1.0,
+        "description": "P: common factor supports factoring polynomials",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K118",
+      "K284",
+      {
+        "weight": 1.0,
+        "description": "P: advanced common factor supports factoring polynomials",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K224",
+      "K225",
+      {
+        "weight": 1.0,
+        "description": "P: general division supports level one practice",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K225",
+      "K226",
+      {
+        "weight": 1.0,
+        "description": "P: level two builds on level one",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K226",
+      "K227",
+      {
+        "weight": 1.0,
+        "description": "P: level three builds on level two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K227",
+      "K228",
+      {
+        "weight": 1.0,
+        "description": "P: level four builds on level three",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K228",
+      "K229",
+      {
+        "weight": 1.0,
+        "description": "P: level five builds on level four",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K229",
+      "K230",
+      {
+        "weight": 1.0,
+        "description": "P: level six builds on level five",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K280",
+      "K284",
+      {
+        "weight": 1.0,
+        "description": "P: difference of squares supports factoring polynomials",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K280",
+      "K281",
+      {
+        "weight": 1.0,
+        "description": "P: level two builds on level one",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K281",
+      "K282",
+      {
+        "weight": 1.0,
+        "description": "P: level three builds on level two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K282",
+      "K283",
+      {
+        "weight": 1.0,
+        "description": "P: level four builds on level three",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K284",
+      "K285",
+      {
+        "weight": 1.0,
+        "description": "P: level two builds on level one",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

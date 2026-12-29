@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 4500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Audit the following educational knowledge graph. The index may contain reversed, missing or weak relationships. Use mathematical reasoning to build a corrected graph connecting only the supplied concepts. Consider ALL nodes, including those lacking any edges. Add high confidence direct links even when omitted. Return ONLY lines in these two formats with integer IDs and strength (1-10).\nA requires B ; 9\nA similar B ; 8\nMeaning: B needs to be learned BEFORE A. For example if 9005 is percent discount and 9008 is percentage of a number, output '9005 requires 9008 ; 9'. If 9002 is basic linear equations and 9003 is systems, '9003 requires 9002 ; 9'. Check every direction. No cycles. Prefer one or two DIRECT requirements per dependent skill (unless foundational). Skip implausible links. Also give one or two distinct close similarity links per node when justified by content, not necessarily at identical levels. Avoid generic topic-only links and duplicate lines. Do not force unrelated matches.\nNodes:\n0 Box and Whisker\n1 Circle Graph\n2 Histogram as Table or Graph\n3 Number Line\n4 Scatter Plot\n5 Stem and Leaf Plot\n6 Table\n7 Venn Diagram\n8 Mean\n9 Median\n11 Range\n12 Counting Methods\n13 Probability of Two Distinct Events\n14 Probability of a Single Event\n15 Interior Angles Figures with More than 3 Sides\n16 Interior Angles Triangle\n17 Congruence\n18 Complementary and Supplementary Angles\n19 Angles on Parallel Lines Cut by a Transversal\n20 Pythagorean Theorem\n21 Nets of 3D Figures\n22 Unit Conversion Within a System\n23 Effect of Changing Dimensions of a Shape Prportionally\n25 Area Circle\n26 Circumference\n27 Perimeter of a Polygon\n28 Reading a Ruler or Scale\n29 Calculations with Similar Figures\n30 Conversion of Fraction Decimals Percents\n31 Equivalent Fractions\n32 Ordering Positive Decimals\n33 Ordering Fractions\n36 Rounding\n38 Division Fractions\n39 Estimation\n41 Least Common Multiple\n42 Multiplication Fractions\n44 Percent Of\n48 Finding Percents\n49 Proportion\n50 Scale Factor\n51 Unit Rate\n67 D.4.8-understanding-concept-of-probabilities\n74 Percent Discount\n75 Percents\n76 Rate\n78 Multiplication and Division Positive Decimals\n80 Addition and Subtraction Positive Decimals\n82 Addition and Subtraction Fractions\n83 Reflection\n84 Rotations\n85 Translations\n86 Area Irregular Figure\n87 Area Parallelogram\n88 Area Rectangle\n89 Area Trapezoid\n90 Area Triangle\n91 Surface Area Cylinder\n92 Surface Area Rectangular Prism\n93 Volume Cylinder\n94 Volume Rectangular Prism\n95 Volume Sphere\n100 Angles - Obtuse, Acute, and Right\n111 Midpoint\n117 Interpreting Coordinate Graphs\nGraphRAG undirected index candidates (pair, relation description; infer the right direction yourself):\n8 - 9 P: Mean and median both measure central tendency\n8 - 11 S: Mean and range both summarize data sets\n9 - 11 S: Median and range both describe data spread and center\n0 - 9 P: Median needed to construct box and whisker plot\n0 - 11 P: Range needed to construct box and whisker plot\n2 - 6 S: Histogram and table both organize data\n5 - 9 P: Median found by ordering stem and leaf data\n5 - 11 P: Range found from stem and leaf extremes\n4 - 117 P: Scatter plot requires interpreting coordinate graphs\n12 - 14 P: Counting methods compute single event probability\n12 - 13 P: Counting methods compute two event probability\n14 - 13 P: Single event probability precedes two event probability\n67 - 14 P: Probability concept underlies single event probability\n67 - 13 P: Probability concept underlies two event probability\n30 - 75 P: Converting fractions decimals percents precedes percents\n75 - 44 P: Percents concept underlies percent of\n75 - 48 P: Percents concept underlies finding percents\n44 - 48 S: Percent of and finding percents both compute percentages\n16 - 15 P: triangle angle sum extends to polygons\n18 - 100 S: both classify angle measures\n19 - 100 P: angle classification used in transversals\n20 - 16 P: triangle angle sum supports right triangles\n23 - 50 P: scale factor drives dimension changes\n23 - 27 P: perimeter affected by dimension changes\n27 - 28 P: ruler measures polygon side lengths\n29 - 49 P: proportions solve similar figures\n29 - 50 P: scale factor used in similar figures\n49 - 50 S: both compare ratios\n83 - 85 S: both are rigid transformations\n84 - 85 S: both are rigid transformations\n83 - 84 S: both are rigid transformations\n111 - 117 P: midpoint uses coordinate averages\n50 - 29 P: scale factor enables similar figure calculations\n29 - 50 S: both involve similar figure proportions\n88 - 87 P: rectangle area underlies parallelogram area\n88 - 90 P: rectangle area underlies triangle area\n90 - 89 P: triangle area underlies trapezoid area\n87 - 89 S: both use base and height for area\n88 - 92 P: rectangle area underlies prism surface area\n88 - 94 P: rectangle area underlies prism volume\n25 - 91 P: circle area underlies cylinder surface area\n25 - 93 P: circle area underlies cylinder volume\n26 - 91 P: circumference underlies cylinder curved surface\n25 - 26 S: both describe circle measurements\n27 - 28 P: measuring lengths supports perimeter\n27 - 86 P: perimeter supports irregular figure area\n88 - 86 P: rectangle area supports irregular figure area\n90 - 86 P: triangle area supports irregular figure area\n21 - 92 P: nets underlies prism surface area\n21 - 91 P: nets underlies cylinder surface area\n23 - 50 P: scale factor underlies dimension change effects\n23 - 29 S: both involve proportional reasoning\n22 - 28 S: both involve measurement units\n31 - 30 P: equivalent fractions support conversion\n33 - 31 P: equivalent fractions enable ordering fractions\n32 - 36 P: rounding helps order decimals\n38 - 42 S: inverse fraction operations\n39 - 36 P: rounding supports estimation\n41 - 82 P: LCM needed for fraction addition\n44 - 75 P: percent of uses percents\n48 - 75 P: finding percents uses percents\n49 - 76 P: proportion relates to rates\n51 - 76 P: unit rate is a rate\n74 - 44 P: discount uses percent of\n75 - 30 P: percents convert with fractions decimals\n76 - 49 S: rate and proportion closely related\n78 - 80 S: decimal operations\n82 - 42 S: fraction operations\n4 - 117 P: scatter plots support interpreting coordinate graphs"
+      }
+    ]
+  },
+  "response": {
+    "id": "0112e692-fda9-4b9f-8550-06135127b1e0",
+    "created": 1797207478,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1473,
+      "completion_tokens": 559,
+      "total_tokens": 2032,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1473
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "0 requires 9 ; 9\n0 requires 11 ; 9\n2 requires 6 ; 7\n4 requires 117 ; 9\n5 requires 9 ; 8\n5 requires 11 ; 8\n8 similar 9 ; 9\n8 similar 11 ; 7\n9 similar 11 ; 8\n12 requires 14 ; 8\n13 requires 12 ; 8\n13 requires 14 ; 9\n14 requires 67 ; 9\n15 requires 16 ; 9\n16 requires 100 ; 8\n18 similar 100 ; 8\n19 requires 100 ; 8\n20 requires 16 ; 8\n21 requires 88 ; 7\n22 similar 28 ; 7\n23 requires 50 ; 9\n23 similar 29 ; 8\n25 similar 26 ; 9\n26 requires 25 ; 7\n27 requires 28 ; 8\n27 requires 88 ; 7\n29 requires 49 ; 9\n29 requires 50 ; 9\n30 requires 31 ; 9\n30 requires 75 ; 8\n31 requires 41 ; 7\n32 requires 36 ; 8\n33 requires 31 ; 9\n36 requires 32 ; 7\n38 similar 42 ; 8\n39 requires 36 ; 8\n41 requires 31 ; 8\n42 similar 82 ; 8\n44 requires 75 ; 9\n48 requires 75 ; 9\n48 similar 44 ; 8\n49 similar 50 ; 8\n49 similar 76 ; 8\n50 requires 49 ; 8\n51 requires 76 ; 9\n67 requires 12 ; 7\n74 requires 44 ; 9\n75 requires 30 ; 9\n76 requires 51 ; 8\n78 similar 80 ; 8\n82 similar 42 ; 8\n83 similar 84 ; 8\n83 similar 85 ; 8\n84 similar 85 ; 8\n86 requires 88 ; 8\n86 requires 90 ; 7\n87 requires 88 ; 9\n87 similar 89 ; 8\n88 requires 27 ; 7\n89 requires 90 ; 9\n90 requires 88 ; 9\n91 requires 21 ; 8\n91 requires 25 ; 9\n91 requires 26 ; 8\n92 requires 21 ; 8\n92 requires 88 ; 9\n93 requires 25 ; 9\n94 requires 88 ; 9\n111 requires 117 ; 8\n117 requires 111 ; 7"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

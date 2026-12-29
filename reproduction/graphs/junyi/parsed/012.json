@@ -1,0 +1,335 @@
+{
+  "nodes": [
+    "K170",
+    "K199",
+    "K203",
+    "K221",
+    "K222",
+    "K223",
+    "K252",
+    "K258",
+    "K259",
+    "K260",
+    "K291",
+    "K297",
+    "K298",
+    "K299",
+    "K300",
+    "K303",
+    "K304",
+    "K305",
+    "K306",
+    "K307",
+    "K308",
+    "K341",
+    "K457",
+    "K469",
+    "K470",
+    "K471",
+    "K472",
+    "K473",
+    "K474",
+    "K515",
+    "K516",
+    "K518",
+    "K606",
+    "K619",
+    "K620",
+    "K687",
+    "K722",
+    "K725",
+    "K726",
+    "K732",
+    "K800"
+  ],
+  "edges": [
+    [
+      "K170",
+      "K516",
+      {
+        "weight": 1.0,
+        "description": "P: mixed numbers needed for ordering",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K170",
+      "K297",
+      {
+        "weight": 1.0,
+        "description": "P: whole as fraction supports mixed numbers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K199",
+      "K258",
+      {
+        "weight": 1.0,
+        "description": "P: decomposition supports equivalence understanding",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K203",
+      "K515",
+      {
+        "weight": 1.0,
+        "description": "P: denominator comparison enables ordering",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K221",
+      "K222",
+      {
+        "weight": 1.0,
+        "description": "P: general division precedes introductory",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K221",
+      "K223",
+      {
+        "weight": 1.0,
+        "description": "P: division skill applied in word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K221",
+      "K300",
+      {
+        "weight": 1.0,
+        "description": "P: division skill applied to real-life",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K221",
+      "K800",
+      {
+        "weight": 1.0,
+        "description": "P: fraction division applied to dividing objects",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K222",
+      "K223",
+      {
+        "weight": 1.0,
+        "description": "P: introductory division precedes word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K252",
+      "K619",
+      {
+        "weight": 1.0,
+        "description": "P: equal parts support recognizing fractions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K252",
+      "K341",
+      {
+        "weight": 1.0,
+        "description": "P: halves fourths build on equal parts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K258",
+      "K259",
+      {
+        "weight": 1.0,
+        "description": "P: basic equivalence precedes advanced",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K258",
+      "K260",
+      {
+        "weight": 1.0,
+        "description": "P: equivalence recognition enables conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K258",
+      "K687",
+      {
+        "weight": 1.0,
+        "description": "P: simplifying supports equivalence recognition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K259",
+      "K260",
+      {
+        "weight": 1.0,
+        "description": "P: advanced equivalence supports conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K298",
+      "K299",
+      {
+        "weight": 1.0,
+        "description": "P: one-step equations support word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K299",
+      "K308",
+      {
+        "weight": 1.0,
+        "description": "S: both fraction word problem solving",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K303",
+      "K304",
+      {
+        "weight": 1.0,
+        "description": "P: basic cut copy precedes advanced",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K305",
+      "K306",
+      {
+        "weight": 1.0,
+        "description": "P: basic number line precedes intermediate",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K306",
+      "K307",
+      {
+        "weight": 1.0,
+        "description": "P: intermediate precedes advanced number line",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K457",
+      "K469",
+      {
+        "weight": 1.0,
+        "description": "P: multiplicative problems support fraction multiplication",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K469",
+      "K470",
+      {
+        "weight": 1.0,
+        "description": "P: general multiplication precedes factor 0.5",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K469",
+      "K472",
+      {
+        "weight": 1.0,
+        "description": "P: fraction multiplication supports integer multiplication",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K469",
+      "K473",
+      {
+        "weight": 1.0,
+        "description": "P: multiplication skill applied in word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K471",
+      "K473",
+      {
+        "weight": 1.0,
+        "description": "P: whole number problems precede general word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K472",
+      "K474",
+      {
+        "weight": 1.0,
+        "description": "P: integer multiplication supports mixed numbers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K515",
+      "K516",
+      {
+        "weight": 1.0,
+        "description": "P: ordering fractions precedes improper mixed ordering",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K515",
+      "K518",
+      {
+        "weight": 1.0,
+        "description": "P: fraction ordering supports number ordering",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K619",
+      "K620",
+      {
+        "weight": 1.0,
+        "description": "P: recognizing fractions precedes value 0.5",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K722",
+      "K725",
+      {
+        "weight": 1.0,
+        "description": "P: positive negative subtraction supports general",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K725",
+      "K726",
+      {
+        "weight": 1.0,
+        "description": "P: general subtraction precedes common denominators",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K726",
+      "K732",
+      {
+        "weight": 1.0,
+        "description": "P: common denominators precede unlike denominators",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

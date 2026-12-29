@@ -1,0 +1,307 @@
+{
+  "nodes": [
+    "K253",
+    "K254",
+    "K255",
+    "K257",
+    "K520",
+    "K521",
+    "K522",
+    "K617",
+    "K13",
+    "K62",
+    "K63",
+    "K64",
+    "K148",
+    "K189",
+    "K271",
+    "K272",
+    "K273",
+    "K274",
+    "K275",
+    "K394",
+    "K395",
+    "K463",
+    "K476",
+    "K581",
+    "K582",
+    "K645",
+    "K646",
+    "K647",
+    "K674",
+    "K685",
+    "K686",
+    "K688",
+    "K717",
+    "K718",
+    "K719",
+    "K754",
+    "K164",
+    "K165",
+    "K256",
+    "K324"
+  ],
+  "edges": [
+    [
+      "K253",
+      "K254",
+      {
+        "weight": 1.0,
+        "description": "P: circle equation derivation precedes applying circle equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K253",
+      "K617",
+      {
+        "weight": 1.0,
+        "description": "P: circle equations support recognizing conic sections",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K255",
+      "K617",
+      {
+        "weight": 1.0,
+        "description": "P: hyperbola equations support recognizing conic sections",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K257",
+      "K617",
+      {
+        "weight": 1.0,
+        "description": "P: ellipse equations support recognizing conic sections",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K520",
+      "K521",
+      {
+        "weight": 1.0,
+        "description": "P: parabola locus intuition precedes connecting equations to properties",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K521",
+      "K522",
+      {
+        "weight": 1.0,
+        "description": "P: connecting parabola equations precedes analyzing parabola features",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K13",
+      "K688",
+      {
+        "weight": 1.0,
+        "description": "P: adding radicals supports simplifying radicals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K13",
+      "K476",
+      {
+        "weight": 1.0,
+        "description": "S: both involve radical expression operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K62",
+      "K63",
+      {
+        "weight": 1.0,
+        "description": "P: basic applications precede further applications",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K62",
+      "K645",
+      {
+        "weight": 1.0,
+        "description": "S: both involve scientific notation applications",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K64",
+      "K271",
+      {
+        "weight": 1.0,
+        "description": "P: index laws precede exponent rules",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K148",
+      "K275",
+      {
+        "weight": 1.0,
+        "description": "P: evaluating integer powers precedes computing with power laws",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K148",
+      "K754",
+      {
+        "weight": 1.0,
+        "description": "P: power laws enable arithmetic on exponential expressions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K189",
+      "K685",
+      {
+        "weight": 1.0,
+        "description": "P: cube roots support identifying root type",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K271",
+      "K686",
+      {
+        "weight": 1.0,
+        "description": "P: exponent rules enable simplifying expressions with exponents",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K272",
+      "K273",
+      {
+        "weight": 1.0,
+        "description": "P: introductory exponents precede negative and zero exponents",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K273",
+      "K274",
+      {
+        "weight": 1.0,
+        "description": "P: negative and zero exponents precede rational exponents",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K394",
+      "K395",
+      {
+        "weight": 1.0,
+        "description": "P: evaluating logarithms precedes applying logarithm properties",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K463",
+      "K645",
+      {
+        "weight": 1.0,
+        "description": "P: scientific notation form precedes multiplying and dividing",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K476",
+      "K582",
+      {
+        "weight": 1.0,
+        "description": "P: multiplying radicals precedes radical multiplication and division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K581",
+      "K688",
+      {
+        "weight": 1.0,
+        "description": "P: simplifying radicals supports solving radical equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K645",
+      "K646",
+      {
+        "weight": 1.0,
+        "description": "P: scientific notation form precedes converting decimals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K645",
+      "K647",
+      {
+        "weight": 1.0,
+        "description": "P: scientific notation form precedes magnitude estimation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K685",
+      "K688",
+      {
+        "weight": 1.0,
+        "description": "P: identifying root type precedes simplifying radicals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K717",
+      "K718",
+      {
+        "weight": 1.0,
+        "description": "P: basic square roots precede larger number computation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K718",
+      "K719",
+      {
+        "weight": 1.0,
+        "description": "P: finding square roots precedes evaluating with simplification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K164",
+      "K165",
+      {
+        "weight": 1.0,
+        "description": "P: point-slope conversion precedes standard form conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K164",
+      "K256",
+      {
+        "weight": 1.0,
+        "description": "P: writing line equations precedes converting forms",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K256",
+      "K324",
+      {
+        "weight": 1.0,
+        "description": "P: line equations support graphing inequalities",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

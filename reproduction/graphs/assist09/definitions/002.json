@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK109: Finding Slope from Ordered Pairs\nK110: Distributive Property\nK111: Midpoint\nK112: Polynomial Factors\nK113: Recognize Quadratic Pattern\nK114: Solving Systems of Linear Equations\nK115: Quadratic Formula to Solve Quadratic Equation\nK116: Parts of a Polyomial, Terms, Coefficient, Monomial, Exponent, Variable\nK117: Interpreting Coordinate Graphs\nK119: Solving for a variable\nK120: Simplifying Expressions positive exponents\nK122: Solving Systems of Linear Equations by Graphing"
+      }
+    ]
+  },
+  "response": {
+    "id": "523b4206-9a35-41ac-8d47-fe3659bf071f",
+    "created": 1797207345,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 178,
+      "completion_tokens": 156,
+      "total_tokens": 334,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 178
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K109: Compute slope using two ordered pairs via rise over run.\nK110: Multiply a sum by distributing factor to each term.\nK111: Point halfway between two endpoints using average coordinates.\nK112: Expressions that multiply to give a polynomial, often binomials.\nK113: Identify quadratic structure from constant second differences or form.\nK114: Find values satisfying multiple linear equations simultaneously.\nK115: Use formula to find roots of quadratic equations.\nK116: Identify polynomial components: terms, coefficients, monomials, exponents, variables.\nK117: Read and interpret meaning from coordinate plane graphs.\nK119: Isolate a variable using inverse operations.\nK120: Rewrite expressions with positive exponents only.\nK122: Solve linear systems by locating intersection points on graphs."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

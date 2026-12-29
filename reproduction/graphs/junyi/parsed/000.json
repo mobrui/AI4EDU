@@ -1,0 +1,370 @@
+{
+  "nodes": [
+    "K47",
+    "K48",
+    "K106",
+    "K190",
+    "K191",
+    "K296",
+    "K301",
+    "K302",
+    "K312",
+    "K370",
+    "K409",
+    "K512",
+    "K519",
+    "K634",
+    "K656",
+    "K657",
+    "K658",
+    "K672",
+    "K678",
+    "K0",
+    "K1",
+    "K2",
+    "K5",
+    "K6",
+    "K11",
+    "K23",
+    "K26",
+    "K123",
+    "K162",
+    "K201",
+    "K359",
+    "K361",
+    "K461",
+    "K462",
+    "K481",
+    "K482",
+    "K483",
+    "K488",
+    "K489",
+    "K490"
+  ],
+  "edges": [
+    [
+      "K47",
+      "K48",
+      {
+        "weight": 2.0,
+        "description": "S: both concern angle types\nP: angle classification precedes naming by measure",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K106",
+      "K190",
+      {
+        "weight": 1.0,
+        "description": "S: both involve cubic volume units",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K190",
+      "K191",
+      {
+        "weight": 2.0,
+        "description": "S: cuboid generalizes cube volume\nS: cube and cuboid volume formulas",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K190",
+      "K672",
+      {
+        "weight": 1.0,
+        "description": "P: cube side length underlies cube volume",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K190",
+      "K678",
+      {
+        "weight": 1.0,
+        "description": "P: composite volume needs cube volume",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K191",
+      "K672",
+      {
+        "weight": 1.0,
+        "description": "P: relates cube side to cuboid formula",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K191",
+      "K678",
+      {
+        "weight": 1.0,
+        "description": "P: composite volume needs cuboid volume",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K296",
+      "K302",
+      {
+        "weight": 1.0,
+        "description": "P: reciprocal division supports fractional parts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K301",
+      "K302",
+      {
+        "weight": 1.0,
+        "description": "S: both concern fractions of quantities",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K301",
+      "K26",
+      {
+        "weight": 1.0,
+        "description": "P: percentage conversion supports mixed operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K512",
+      "K519",
+      {
+        "weight": 2.0,
+        "description": "S: both order objects by attribute\nS: ordering objects includes ordering lengths",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K656",
+      "K657",
+      {
+        "weight": 1.0,
+        "description": "P: sequence recognition precedes common difference",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K656",
+      "K658",
+      {
+        "weight": 1.0,
+        "description": "P: recognizing sequences precedes extending them",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K657",
+      "K658",
+      {
+        "weight": 1.0,
+        "description": "P: common difference enables extending sequences",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K0",
+      "K5",
+      {
+        "weight": 1.0,
+        "description": "S: absolute value as distance and magnitude",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K0",
+      "K359",
+      {
+        "weight": 1.0,
+        "description": "P: absolute value definition enables context use",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K0",
+      "K162",
+      {
+        "weight": 1.0,
+        "description": "P: definition enables constructing expressions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K0",
+      "K1",
+      {
+        "weight": 1.0,
+        "description": "P: operations require absolute value definition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K0",
+      "K123",
+      {
+        "weight": 1.0,
+        "description": "P: comparing magnitudes needs absolute value",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K0",
+      "K201",
+      {
+        "weight": 1.0,
+        "description": "S: opposites relate to absolute value",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K1",
+      "K2",
+      {
+        "weight": 1.0,
+        "description": "P: properties follow add subtract operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K5",
+      "K123",
+      {
+        "weight": 1.0,
+        "description": "S: both concern magnitude interpretation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K6",
+      "K11",
+      {
+        "weight": 2.0,
+        "description": "S: both add and subtract negatives\nP: signed addition extends to negative fractions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K11",
+      "K23",
+      {
+        "weight": 1.0,
+        "description": "P: signed addition builds on number line addition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K11",
+      "K26",
+      {
+        "weight": 1.0,
+        "description": "P: mixed forms extend signed addition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K11",
+      "K461",
+      {
+        "weight": 1.0,
+        "description": "P: signed multiplication builds on signed addition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K23",
+      "K483",
+      {
+        "weight": 1.0,
+        "description": "S: both use number line for negatives",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K361",
+      "K481",
+      {
+        "weight": 1.0,
+        "description": "P: word problems need negative number interpretation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K361",
+      "K483",
+      {
+        "weight": 1.0,
+        "description": "P: real contexts precede number line location",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K461",
+      "K482",
+      {
+        "weight": 1.0,
+        "description": "S: both multiply divide signed numbers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K461",
+      "K481",
+      {
+        "weight": 1.0,
+        "description": "P: word problems apply signed operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K462",
+      "K482",
+      {
+        "weight": 1.0,
+        "description": "S: same skill different practice",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K483",
+      "K488",
+      {
+        "weight": 1.0,
+        "description": "S: number line placement of numbers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K488",
+      "K489",
+      {
+        "weight": 1.0,
+        "description": "S: same decimal number line skill",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K488",
+      "K490",
+      {
+        "weight": 1.0,
+        "description": "S: decimal number line placement",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K489",
+      "K490",
+      {
+        "weight": 1.0,
+        "description": "S: decimal placement to different limits",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

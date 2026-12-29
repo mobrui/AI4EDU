@@ -1,0 +1,307 @@
+{
+  "nodes": [
+    "K690",
+    "K705",
+    "K706",
+    "K707",
+    "K805",
+    "K3",
+    "K39",
+    "K40",
+    "K41",
+    "K60",
+    "K61",
+    "K114",
+    "K115",
+    "K116",
+    "K146",
+    "K172",
+    "K173",
+    "K213",
+    "K263",
+    "K264",
+    "K265",
+    "K332",
+    "K348",
+    "K349",
+    "K350",
+    "K351",
+    "K387",
+    "K388",
+    "K389",
+    "K390",
+    "K391",
+    "K392",
+    "K439",
+    "K507",
+    "K508",
+    "K509",
+    "K510",
+    "K613",
+    "K623",
+    "K624"
+  ],
+  "edges": [
+    [
+      "K705",
+      "K706",
+      {
+        "weight": 1.0,
+        "description": "P: K705 is prerequisite for K706",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K705",
+      "K707",
+      {
+        "weight": 1.0,
+        "description": "S: Both solve quadratic equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K706",
+      "K707",
+      {
+        "weight": 1.0,
+        "description": "S: Both solve quadratic equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K39",
+      "K40",
+      {
+        "weight": 1.0,
+        "description": "P: K39 is prerequisite for K40",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K39",
+      "K41",
+      {
+        "weight": 1.0,
+        "description": "S: Both solve age word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K40",
+      "K41",
+      {
+        "weight": 1.0,
+        "description": "P: K40 is prerequisite for K41",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K60",
+      "K61",
+      {
+        "weight": 1.0,
+        "description": "P: K60 is prerequisite for K61",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K114",
+      "K115",
+      {
+        "weight": 1.0,
+        "description": "P: K114 is prerequisite for K115",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K114",
+      "K116",
+      {
+        "weight": 1.0,
+        "description": "S: Both combine like terms",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K114",
+      "K213",
+      {
+        "weight": 1.0,
+        "description": "P: K213 is prerequisite for K114",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K115",
+      "K116",
+      {
+        "weight": 1.0,
+        "description": "P: K115 is prerequisite for K116",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K146",
+      "K392",
+      {
+        "weight": 1.0,
+        "description": "S: Both involve compound inequalities",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K172",
+      "K173",
+      {
+        "weight": 1.0,
+        "description": "P: K172 is prerequisite for K173",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K263",
+      "K264",
+      {
+        "weight": 1.0,
+        "description": "S: Both evaluate expressions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K263",
+      "K265",
+      {
+        "weight": 1.0,
+        "description": "S: Both evaluate expressions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K264",
+      "K265",
+      {
+        "weight": 1.0,
+        "description": "P: K264 is prerequisite for K265",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K348",
+      "K349",
+      {
+        "weight": 1.0,
+        "description": "P: K348 is prerequisite for K349",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K348",
+      "K613",
+      {
+        "weight": 1.0,
+        "description": "S: Both interpret inequalities",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K349",
+      "K350",
+      {
+        "weight": 1.0,
+        "description": "P: K349 is prerequisite for K350",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K350",
+      "K351",
+      {
+        "weight": 1.0,
+        "description": "P: K350 is prerequisite for K351",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K387",
+      "K388",
+      {
+        "weight": 1.0,
+        "description": "P: K387 is prerequisite for K388",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K387",
+      "K439",
+      {
+        "weight": 1.0,
+        "description": "P: K387 is prerequisite for K439",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K388",
+      "K389",
+      {
+        "weight": 1.0,
+        "description": "P: K388 is prerequisite for K389",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K389",
+      "K390",
+      {
+        "weight": 1.0,
+        "description": "P: K389 is prerequisite for K390",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K390",
+      "K391",
+      {
+        "weight": 1.0,
+        "description": "P: K390 is prerequisite for K391",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K392",
+      "K510",
+      {
+        "weight": 2.0,
+        "description": "S: Both solve inequalities\nP: K510 is prerequisite for K392",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K507",
+      "K508",
+      {
+        "weight": 1.0,
+        "description": "S: Both involve one-step equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K508",
+      "K509",
+      {
+        "weight": 1.0,
+        "description": "P: K508 is prerequisite for K509",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K623",
+      "K624",
+      {
+        "weight": 1.0,
+        "description": "S: Both write expressions for life problems",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "nodes": [
+    "K513",
+    "K557",
+    "K558",
+    "K824",
+    "K496",
+    "K497",
+    "K498",
+    "K499",
+    "K500",
+    "K501",
+    "K502",
+    "K94",
+    "K95",
+    "K96",
+    "K104",
+    "K276",
+    "K362",
+    "K440",
+    "K559",
+    "K560",
+    "K561",
+    "K562",
+    "K563",
+    "K564",
+    "K592",
+    "K593",
+    "K594",
+    "K595",
+    "K596",
+    "K597",
+    "K598",
+    "K599",
+    "K600",
+    "K601",
+    "K642",
+    "K714",
+    "K715",
+    "K798",
+    "K799",
+    "K831",
+    "K168",
+    "K171",
+    "K209",
+    "K294"
+  ],
+  "edges": [
+    [
+      "K557",
+      "K558",
+      {
+        "weight": 1.0,
+        "description": "P: basic number properties precede further properties",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K496",
+      "K497",
+      {
+        "weight": 1.0,
+        "description": "P: length level 1 precedes level 2",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K497",
+      "K498",
+      {
+        "weight": 1.0,
+        "description": "P: length level 2 precedes level 3",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K499",
+      "K501",
+      {
+        "weight": 1.0,
+        "description": "P: weight level 1 precedes level 2",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K499",
+      "K500",
+      {
+        "weight": 1.0,
+        "description": "S: both estimate and compare weights level 1",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K501",
+      "K502",
+      {
+        "weight": 1.0,
+        "description": "P: weight level 2 precedes level 3",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K94",
+      "K95",
+      {
+        "weight": 1.0,
+        "description": "P: baseline compareline precedes its application",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K94",
+      "K96",
+      {
+        "weight": 1.0,
+        "description": "P: baseline comparison supports reference comparison",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K104",
+      "K562",
+      {
+        "weight": 1.0,
+        "description": "P: basic proportions precede proportion calculation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K104",
+      "K559",
+      {
+        "weight": 1.0,
+        "description": "S: both compute proportional values",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K276",
+      "K597",
+      {
+        "weight": 1.0,
+        "description": "P: ratio precedes ratio as fraction",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K362",
+      "K561",
+      {
+        "weight": 1.0,
+        "description": "P: distinguishing types precedes inverse calculation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K559",
+      "K560",
+      {
+        "weight": 1.0,
+        "description": "P: proportional calculation precedes life problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K562",
+      "K563",
+      {
+        "weight": 1.0,
+        "description": "P: basic proportions precede advanced proportions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K562",
+      "K564",
+      {
+        "weight": 1.0,
+        "description": "P: basic proportions precede cross-products",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K562",
+      "K831",
+      {
+        "weight": 1.0,
+        "description": "P: writing proportions precedes solving proportions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K592",
+      "K593",
+      {
+        "weight": 1.0,
+        "description": "P: introductory rate problems precede basic rate problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K593",
+      "K594",
+      {
+        "weight": 1.0,
+        "description": "P: basic rate problems precede intermediate rate problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K595",
+      "K798",
+      {
+        "weight": 1.0,
+        "description": "S: both convert rate units",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K596",
+      "K597",
+      {
+        "weight": 1.0,
+        "description": "P: ratio precedes rates and ratios",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K596",
+      "K601",
+      {
+        "weight": 1.0,
+        "description": "P: rates and ratios precede ratio word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K597",
+      "K598",
+      {
+        "weight": 1.0,
+        "description": "P: ratio precedes ratio relationships",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K599",
+      "K209",
+      {
+        "weight": 1.0,
+        "description": "P: ratio discount precedes discount word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K600",
+      "K601",
+      {
+        "weight": 1.0,
+        "description": "S: both ratio word problem applications",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K642",
+      "K831",
+      {
+        "weight": 1.0,
+        "description": "P: scale supports writing proportions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K714",
+      "K715",
+      {
+        "weight": 1.0,
+        "description": "P: speed formula precedes applying speed",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K798",
+      "K799",
+      {
+        "weight": 1.0,
+        "description": "P: units precede unit conversion rate",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K168",
+      "K171",
+      {
+        "weight": 1.0,
+        "description": "S: inverse conversions between decimals and percents",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K209",
+      "K294",
+      {
+        "weight": 1.0,
+        "description": "P: finding percentage precedes discount tax tip problems",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

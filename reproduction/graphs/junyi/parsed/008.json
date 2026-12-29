@@ -1,0 +1,323 @@
+{
+  "nodes": [
+    "K807",
+    "K808",
+    "K202",
+    "K339",
+    "K363",
+    "K568",
+    "K579",
+    "K580",
+    "K779",
+    "K780",
+    "K781",
+    "K782",
+    "K783",
+    "K797",
+    "K14",
+    "K24",
+    "K25",
+    "K29",
+    "K31",
+    "K32",
+    "K33",
+    "K34",
+    "K37",
+    "K57",
+    "K58",
+    "K89",
+    "K134",
+    "K135",
+    "K177",
+    "K178",
+    "K179",
+    "K180",
+    "K181",
+    "K182",
+    "K261",
+    "K419",
+    "K487",
+    "K503"
+  ],
+  "edges": [
+    [
+      "K807",
+      "K808",
+      {
+        "weight": 1.0,
+        "description": "P: applies vertical angle equality",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K202",
+      "K579",
+      {
+        "weight": 1.0,
+        "description": "S: both convert angle measures",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K339",
+      "K783",
+      {
+        "weight": 1.0,
+        "description": "P: graphs part of advanced trig",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K363",
+      "K781",
+      {
+        "weight": 1.0,
+        "description": "P: inverse trig builds on ratios",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K568",
+      "K782",
+      {
+        "weight": 1.0,
+        "description": "P: triangle applications use theorem",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K579",
+      "K580",
+      {
+        "weight": 1.0,
+        "description": "P: specific radians to degrees conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K779",
+      "K782",
+      {
+        "weight": 1.0,
+        "description": "P: identities within intermediate trig",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K780",
+      "K781",
+      {
+        "weight": 1.0,
+        "description": "P: builds on introductory ratios",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K781",
+      "K782",
+      {
+        "weight": 1.0,
+        "description": "P: builds on foundational trigonometry",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K781",
+      "K797",
+      {
+        "weight": 1.0,
+        "description": "P: unit circle defines trig functions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K782",
+      "K783",
+      {
+        "weight": 1.0,
+        "description": "P: advances intermediate trigonometry",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K14",
+      "K37",
+      {
+        "weight": 1.0,
+        "description": "P: adding within twenty builds facts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K14",
+      "K89",
+      {
+        "weight": 1.0,
+        "description": "P: word problems use within twenty",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K24",
+      "K32",
+      {
+        "weight": 1.0,
+        "description": "P: carrying builds two-digit addition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K24",
+      "K25",
+      {
+        "weight": 1.0,
+        "description": "P: three-digit carry builds two-digit",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K25",
+      "K261",
+      {
+        "weight": 1.0,
+        "description": "P: estimation uses three-digit add sub",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K29",
+      "K33",
+      {
+        "weight": 1.0,
+        "description": "P: no-carry builds three-digit addition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K31",
+      "K32",
+      {
+        "weight": 1.0,
+        "description": "P: two-digit builds on single-digit",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K31",
+      "K37",
+      {
+        "weight": 1.0,
+        "description": "S: addition facts within twenty",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K32",
+      "K33",
+      {
+        "weight": 1.0,
+        "description": "P: three-digit builds on two-digit",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K33",
+      "K34",
+      {
+        "weight": 1.0,
+        "description": "P: larger multi-digit builds on three-digit",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K34",
+      "K57",
+      {
+        "weight": 1.0,
+        "description": "P: column methods for large numbers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K89",
+      "K419",
+      {
+        "weight": 1.0,
+        "description": "P: equal sign meaning supports equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K134",
+      "K135",
+      {
+        "weight": 1.0,
+        "description": "S: comparing numbers within ten",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K134",
+      "K503",
+      {
+        "weight": 1.0,
+        "description": "P: ordering within ten supports comparison",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K177",
+      "K180",
+      {
+        "weight": 1.0,
+        "description": "P: counting to hundred builds to fifty",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K178",
+      "K181",
+      {
+        "weight": 1.0,
+        "description": "P: counting to twenty uses correspondence",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K178",
+      "K179",
+      {
+        "weight": 1.0,
+        "description": "S: counting to twenty practice",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K178",
+      "K180",
+      {
+        "weight": 1.0,
+        "description": "P: counting to fifty builds to twenty",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K181",
+      "K182",
+      {
+        "weight": 1.0,
+        "description": "S: sequential counting one by one",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K487",
+      "K503",
+      {
+        "weight": 1.0,
+        "description": "P: number line supports ordering",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

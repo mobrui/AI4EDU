@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK0: Box and Whisker\nK1: Circle Graph\nK2: Histogram as Table or Graph\nK3: Number Line\nK4: Scatter Plot\nK5: Stem and Leaf Plot\nK6: Table\nK7: Venn Diagram\nK8: Mean\nK9: Median\nK11: Range\nK12: Counting Methods\nK13: Probability of Two Distinct Events\nK14: Probability of a Single Event\nK15: Interior Angles Figures with More than 3 Sides\nK16: Interior Angles Triangle\nK17: Congruence\nK18: Complementary and Supplementary Angles\nK19: Angles on Parallel Lines Cut by a Transversal\nK20: Pythagorean Theorem\nK21: Nets of 3D Figures\nK22: Unit Conversion Within a System\nK23: Effect of Changing Dimensions of a Shape Prportionally\nK25: Area Circle\nK26: Circumference\nK27: Perimeter of a Polygon\nK28: Reading a Ruler or Scale\nK29: Calculations with Similar Figures\nK30: Conversion of Fraction Decimals Percents\nK31: Equivalent Fractions\nK32: Ordering Positive Decimals\nK33: Ordering Fractions\nK34: Ordering Integers\nK36: Rounding\nK37: Addition Whole Numbers\nK38: Division Fractions\nK39: Estimation\nK41: Least Common Multiple\nK42: Multiplication Fractions\nK44: Percent Of\nK45: Subtraction Whole Numbers\nK46: Square Root\nK48: Finding Percents\nK49: Proportion\nK50: Scale Factor"
+      }
+    ]
+  },
+  "response": {
+    "id": "21464852-3762-4ae4-b4e0-79b16e7794f1",
+    "created": 1797207345,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 401,
+      "completion_tokens": 507,
+      "total_tokens": 908,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 401
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K0: Displays data distribution using median, quartiles, and extremes.\nK1: Pie chart showing categorical data as proportional sectors.\nK2: Bar graph grouping continuous data into intervals.\nK3: Ordered line representing numbers for comparison and operations.\nK4: Graph plotting paired numerical values as coordinate points.\nK5: Organizes data by leading digits and trailing values.\nK6: Grid arranging data in rows and columns.\nK7: Overlapping circles showing set relationships and intersections.\nK8: Arithmetic average of a data set.\nK9: Middle value when data is ordered.\nK11: Difference between maximum and minimum values.\nK12: Techniques for determining number of possible outcomes.\nK13: Chance of two separate events both occurring.\nK14: Chance of one event occurring.\nK15: Sum of interior angles in polygons beyond triangles.\nK16: Angles inside a triangle sum to 180 degrees.\nK17: Figures identical in shape and size.\nK18: Angle pairs summing to 90 or 180 degrees.\nK19: Angle relationships formed by transversal crossing parallel lines.\nK20: Right triangle side relationship: a² + b² = c².\nK21: Flat patterns folding into three-dimensional figures.\nK22: Converting measurements between units of same system.\nK23: How proportional dimension changes affect perimeter, area, volume.\nK25: Space enclosed by circle, computed as πr².\nK26: Distance around a circle, computed as πd.\nK27: Total distance around a polygon's sides.\nK28: Measuring lengths using graduated instruments.\nK29: Using proportions to find unknown similar figure measurements.\nK30: Interconverting fractions, decimals, and percents.\nK31: Fractions representing the same value.\nK32: Arranging decimal numbers by magnitude.\nK33: Arranging fractions by magnitude.\nK34: Arranging integers by magnitude.\nK36: Approximating numbers to specified place value.\nK37: Combining whole numbers to find sums.\nK38: Dividing one fraction by another.\nK39: Approximating values for reasonable calculation.\nK41: Smallest number divisible by given integers.\nK42: Multiplying fractions to find products.\nK44: Finding a specified percentage of a quantity.\nK45: Taking one whole number from another.\nK46: Finding a number whose square equals given value.\nK48: Computing percentages in various contexts.\nK49: Equality of two ratios.\nK50: Ratio comparing corresponding lengths of similar figures."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

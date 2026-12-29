@@ -1,0 +1,309 @@
+{
+  "nodes": [
+    "K54",
+    "K55",
+    "K97",
+    "K376",
+    "K480",
+    "K590",
+    "K767",
+    "K768",
+    "K769",
+    "K770",
+    "K771",
+    "K772",
+    "K152",
+    "K153",
+    "K163",
+    "K396",
+    "K479",
+    "K100",
+    "K101",
+    "K183",
+    "K184",
+    "K204",
+    "K347",
+    "K537",
+    "K542",
+    "K554",
+    "K92",
+    "K103",
+    "K121",
+    "K185",
+    "K186",
+    "K248",
+    "K250",
+    "K269",
+    "K270",
+    "K417",
+    "K529",
+    "K543",
+    "K591",
+    "K603",
+    "K604",
+    "K605"
+  ],
+  "edges": [
+    [
+      "K54",
+      "K55",
+      {
+        "weight": 1.0,
+        "description": "P: angle classification precedes angle relationships",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K376",
+      "K767",
+      {
+        "weight": 1.0,
+        "description": "S: both relate triangle angles and sides",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K480",
+      "K772",
+      {
+        "weight": 1.0,
+        "description": "P: isosceles properties support classification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K590",
+      "K770",
+      {
+        "weight": 1.0,
+        "description": "P: triangle inequality determines possible side lengths",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K767",
+      "K768",
+      {
+        "weight": 1.0,
+        "description": "P: angle sum enables finding missing angles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K769",
+      "K771",
+      {
+        "weight": 1.0,
+        "description": "P: core properties enable side length calculation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K769",
+      "K772",
+      {
+        "weight": 1.0,
+        "description": "P: core properties support triangle classification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K152",
+      "K153",
+      {
+        "weight": 1.0,
+        "description": "P: compound conditionals enable truth values",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K153",
+      "K163",
+      {
+        "weight": 1.0,
+        "description": "P: truth values support converse inverse contrapositive",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K153",
+      "K396",
+      {
+        "weight": 1.0,
+        "description": "P: truth values support deductive arguments",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K163",
+      "K479",
+      {
+        "weight": 1.0,
+        "description": "S: negation relates to contrapositive formation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K100",
+      "K101",
+      {
+        "weight": 1.0,
+        "description": "P: basic probability precedes probability rules",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K101",
+      "K554",
+      {
+        "weight": 1.0,
+        "description": "P: probability rules support favorable over total",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K101",
+      "K204",
+      {
+        "weight": 1.0,
+        "description": "P: probability rules support dependent events",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K101",
+      "K347",
+      {
+        "weight": 1.0,
+        "description": "P: probability rules support independent events",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K183",
+      "K184",
+      {
+        "weight": 1.0,
+        "description": "P: enumeration precedes counting principles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K184",
+      "K537",
+      {
+        "weight": 1.0,
+        "description": "P: counting principles support permutations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K184",
+      "K542",
+      {
+        "weight": 1.0,
+        "description": "P: counting principles support planting problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K204",
+      "K347",
+      {
+        "weight": 1.0,
+        "description": "S: both compute event probabilities",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K92",
+      "K103",
+      {
+        "weight": 1.0,
+        "description": "P: arithmetic mean precedes advanced averages",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K121",
+      "K543",
+      {
+        "weight": 1.0,
+        "description": "S: both interpret statistical forms",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K185",
+      "K603",
+      {
+        "weight": 1.0,
+        "description": "S: creating and reading bar charts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K186",
+      "K591",
+      {
+        "weight": 1.0,
+        "description": "P: box plots support quartile interpretation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K248",
+      "K529",
+      {
+        "weight": 1.0,
+        "description": "P: percentage concept supports pie charts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K250",
+      "K270",
+      {
+        "weight": 1.0,
+        "description": "P: standard deviation supports empirical rule",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K269",
+      "K417",
+      {
+        "weight": 1.0,
+        "description": "P: computing measures enables comparing mean median",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K270",
+      "K417",
+      {
+        "weight": 1.0,
+        "description": "P: central measures support standard deviation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K603",
+      "K604",
+      {
+        "weight": 1.0,
+        "description": "P: simple charts precede grouped charts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K604",
+      "K605",
+      {
+        "weight": 1.0,
+        "description": "P: grouped charts precede complex charts",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

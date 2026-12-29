@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    "K603",
+    "K604",
+    "K605",
+    "K607",
+    "K608",
+    "K609",
+    "K610",
+    "K611",
+    "K612",
+    "K704",
+    "K710",
+    "K720",
+    "K721",
+    "K796",
+    "K803",
+    "K832",
+    "K833",
+    "K834"
+  ],
+  "edges": [
+    [
+      "K603",
+      "K604",
+      {
+        "weight": 1.0,
+        "description": "P: simple bar charts precede grouped bar charts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K604",
+      "K605",
+      {
+        "weight": 1.0,
+        "description": "P: grouped bar charts precede complex scaled charts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K608",
+      "K609",
+      {
+        "weight": 1.0,
+        "description": "P: simple pictographs precede varied symbol values",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K608",
+      "K704",
+      {
+        "weight": 1.0,
+        "description": "P: pictographs support picture graph problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K609",
+      "K704",
+      {
+        "weight": 1.0,
+        "description": "P: pictograph interpretation supports picture graphs",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K611",
+      "K612",
+      {
+        "weight": 1.0,
+        "description": "P: simple tables precede multi-column tables",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K611",
+      "K721",
+      {
+        "weight": 1.0,
+        "description": "P: table reading supports statistical tables",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K612",
+      "K721",
+      {
+        "weight": 1.0,
+        "description": "P: multi-column tables support statistical charts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K720",
+      "K803",
+      {
+        "weight": 2.0,
+        "description": "P: variance underlies standard deviation computation\nS: standard deviation and variance closely related",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K720",
+      "K832",
+      {
+        "weight": 1.0,
+        "description": "P: standard deviation supports z-score calculation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K720",
+      "K796",
+      {
+        "weight": 1.0,
+        "description": "P: median supports interpreting spread",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K803",
+      "K832",
+      {
+        "weight": 1.0,
+        "description": "P: variance supports z-score calculation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K832",
+      "K833",
+      {
+        "weight": 1.0,
+        "description": "P: basic z-scores precede comparing distributions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K833",
+      "K834",
+      {
+        "weight": 1.0,
+        "description": "P: comparing z-scores precedes applying them",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

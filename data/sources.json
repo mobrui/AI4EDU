@@ -1,0 +1,46 @@
+{
+  "junyi": {
+    "records": 25925992,
+    "distinct_users": 247606,
+    "files": {
+      "junyi_Exercise_table.csv": {
+        "bytes": 139957,
+        "sha256": "13292cc2c809985abbacedaba434e39aeb02a7fcb2a32f17b60c4d3f4d769546"
+      },
+      "junyi_ProblemLog_original.csv": {
+        "bytes": 2668566436,
+        "sha256": "a7c99ede1f9b19648fdcd953b6ca0b0282bd31f2f913bd9d26b23aa9fcb36a25"
+      },
+      "README.txt": {
+        "bytes": 5761,
+        "sha256": "a15eddb46c3b3ac9371fd93a03e5d1ca0d07b65792422baea028a935d0605151"
+      },
+      "relationship_annotation_testing.csv": {
+        "bytes": 74431,
+        "sha256": "5dee0a30dfd7a81f1ecd277de705c3db7e86252f7deca8799f7ed0605e4771ea"
+      },
+      "relationship_annotation_training.csv": {
+        "bytes": 146169,
+        "sha256": "f9b10bc10084bf8c65e5ecbb667928ffa9e78c7171217220c836bff2bf3e0576"
+      }
+    },
+    "official_page": "https://pslcdatashop.web.cmu.edu/Files?datasetId=1198",
+    "mirror": "https://huggingface.co/datasets/Lucy9999/junyi2015/tree/33fbc47196bbc0d8aa02818e0618cf1d977fbee0"
+  },
+  "assist09": {
+    "records": 346860,
+    "distinct_users": 4217,
+    "files": {
+      "skill_builder_data_corrected_collapsed.csv": {
+        "bytes": 64065951,
+        "sha256": "c44fdaa78696644316b07708ac1909760ad7f92305078e55ea7a2b0d772c3bcd"
+      },
+      "source-url.txt": {
+        "bytes": 142,
+        "sha256": "4d0861bd4b8726e9c95aed14c9d0beb6d60aa7fef6e74ed5e6fa95e0e205273b"
+      }
+    },
+    "official_page": "https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data/skill-builder-data-2009-2010",
+    "mirror": "https://raw.githubusercontent.com/DaehanKim/rasch_python/40b9b2c6dc459106248fd3eee1c88bde59e0a6a7/skill_builder_data_corrected_collapsed.csv"
+  }
+}

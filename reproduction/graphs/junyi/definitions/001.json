@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK517: ordering negative numbers [absolute-value]\nK161: constant function and a fuction [algebra-functions]\nK200: define one function [algebra-functions]\nK208: direct and inverse variation [algebra-functions]\nK246: domain and range 0.5 [algebra-functions]\nK247: domain of a function [algebra-functions]\nK266: even and odd functions [algebra-functions]\nK309: functions 1 [algebra-functions]\nK310: functions 2 [algebra-functions]\nK311: functions 3 [algebra-functions]\nK364: inverses of functions [algebra-functions]\nK484: new definitions 1 [algebra-functions]\nK485: new definitions 2 [algebra-functions]\nK570: quadratic function concept [algebra-functions]\nK571: quadratic function graphing [algebra-functions]\nK572: quadratic function maximum and minimum [algebra-functions]\nK573: quadratic function word problem [algebra-functions]\nK589: range of a function [algebra-functions]\nK670: shifting and reflecting functions [algebra-functions]\nK4: absolute value of complex numbers [complex-numbers]\nK8: adding and subtracting complex numbers [complex-numbers]\nK143: complex number polar form intuition new [complex-numbers]\nK214: dividing complex numbers [complex-numbers]\nK346: imaginary unit powers [complex-numbers]\nK464: multiplying complex numbers [complex-numbers]\nK703: solving problems with line plots 1 [complex-numbers]\nK753: the complex plane [complex-numbers]\nK253: equation of a circle 1 [conic-sections]\nK254: equation of a circle 2 [conic-sections]\nK255: equation of a hyperbola [conic-sections]\nK257: equation of an ellipse [conic-sections]\nK520: parabola intuition 1 [conic-sections]\nK521: parabola intuition 2 [conic-sections]\nK522: parabola intuition 3 [conic-sections]\nK617: recognizing conic sections [conic-sections]\nK13: adding and subtracting radicals [exponents-radicals]\nK62: application of scientific notation [exponents-radicals]\nK63: application of scientific notation 2 [exponents-radicals]\nK64: applications of index [exponents-radicals]\nK148: computing law with power [exponents-radicals]\nK189: cube roots [exponents-radicals]\nK271: exponent rules [exponents-radicals]\nK272: exponents 1 [exponents-radicals]\nK273: exponents 2 [exponents-radicals]\nK274: exponents 3 [exponents-radicals]"
+      }
+    ]
+  },
+  "response": {
+    "id": "fed1744a-724f-4609-8b1a-ad552bc0a339",
+    "created": 1797207345,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 618,
+      "completion_tokens": 588,
+      "total_tokens": 1206,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 618
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K517: Comparing negative numbers by distance from zero on number line.\nK161: Constant function outputs same value for every input.\nK200: Defining a function by stating its rule or correspondence.\nK208: Direct variation y=kx; inverse variation y=k/x relationships.\nK246: Introductory domain and range identification from graphs or tables.\nK247: Set of all valid input values for a function.\nK266: Even functions symmetric about y-axis; odd about origin.\nK309: Introductory function concepts including notation, evaluation, and representation.\nK310: Intermediate function skills involving multiple representations and operations.\nK311: Advanced function analysis including composition and transformation basics.\nK364: Finding inverse functions by reversing operations and swapping variables.\nK484: Introducing new function definitions and terminology for analysis.\nK485: Extending function definitions to broader classes and representations.\nK570: Recognizing quadratic functions and their standard form properties.\nK571: Graphing parabolas using vertex, intercepts, and symmetry.\nK572: Finding maximum or minimum values of quadratic functions.\nK573: Applying quadratic functions to solve real-world word problems.\nK589: Set of all output values a function produces.\nK670: Transforming graphs via horizontal and vertical shifts and reflections.\nK4: Computing modulus of complex number as distance from origin.\nK8: Combining complex numbers by adding real and imaginary parts.\nK143: Representing complex numbers geometrically with modulus and argument.\nK214: Dividing complex numbers using conjugate multiplication technique.\nK346: Computing powers of i using cyclical pattern.\nK464: Multiplying complex numbers using distributive property and i²=-1.\nK703: Interpreting data using line plots to solve problems.\nK753: Plotting complex numbers as points in coordinate plane.\nK253: Deriving circle equation from center and radius.\nK254: Applying circle equations including completing the square.\nK255: Writing hyperbola equations from geometric features.\nK257: Writing ellipse equations from center, axes, and foci.\nK520: Understanding parabola as locus equidistant from focus and directrix.\nK521: Connecting parabola equations to geometric properties and graphs.\nK522: Analyzing parabola features including vertex, focus, and directrix.\nK617: Identifying conic type from general equation form.\nK13: Combining radical expressions with like radicands.\nK62: Applying scientific notation to real-world measurement contexts.\nK63: Further applications of scientific notation in problem solving.\nK64: Applying index laws to simplify expressions in context.\nK148: Computing with powers using exponent laws.\nK189: Finding cube roots of perfect and non-perfect cubes.\nK271: Applying rules for multiplying, dividing, and powering exponents.\nK272: Introductory exponent concepts including notation and basic laws.\nK273: Intermediate exponent skills with negative and zero exponents.\nK274: Advanced exponent manipulation including rational exponents.\nK703: Interpreting data using line plots to solve problems."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

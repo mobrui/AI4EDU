@@ -1,0 +1,307 @@
+{
+  "nodes": [
+    "K72",
+    "K73",
+    "K74",
+    "K91",
+    "K122",
+    "K130",
+    "K131",
+    "K132",
+    "K144",
+    "K188",
+    "K207",
+    "K315",
+    "K316",
+    "K380",
+    "K393",
+    "K422",
+    "K423",
+    "K424",
+    "K477",
+    "K478",
+    "K523",
+    "K528",
+    "K532",
+    "K533",
+    "K534",
+    "K536",
+    "K583",
+    "K586",
+    "K587",
+    "K588",
+    "K602",
+    "K622",
+    "K673",
+    "K784",
+    "K791",
+    "K795",
+    "K806",
+    "K51",
+    "K66",
+    "K70"
+  ],
+  "edges": [
+    [
+      "K72",
+      "K73",
+      {
+        "weight": 1.0,
+        "description": "P: triangle area builds on rectangle area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K72",
+      "K795",
+      {
+        "weight": 1.0,
+        "description": "P: square rectangle properties support area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K73",
+      "K74",
+      {
+        "weight": 1.0,
+        "description": "P: triangular shapes extend triangle area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K91",
+      "K122",
+      {
+        "weight": 1.0,
+        "description": "P: comparing shapes needs shape attributes",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K91",
+      "K673",
+      {
+        "weight": 1.0,
+        "description": "P: sides and angles are shape attributes",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K130",
+      "K131",
+      {
+        "weight": 1.0,
+        "description": "P: comparing objects needs comparing lengths",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K131",
+      "K132",
+      {
+        "weight": 1.0,
+        "description": "P: comparing size needs measurable attributes",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K144",
+      "K622",
+      {
+        "weight": 1.0,
+        "description": "P: composing shapes needs recognizing shapes",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K188",
+      "K207",
+      {
+        "weight": 1.0,
+        "description": "P: solid vs plane needs 3D solids",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K315",
+      "K316",
+      {
+        "weight": 1.0,
+        "description": "P: construction builds on introductory geometry",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K380",
+      "K422",
+      {
+        "weight": 1.0,
+        "description": "P: length word problems need measuring lengths",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K422",
+      "K423",
+      {
+        "weight": 1.0,
+        "description": "P: measuring lengths 2 builds on level 1",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K423",
+      "K424",
+      {
+        "weight": 1.0,
+        "description": "P: unit conversion builds on measuring lengths",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K477",
+      "K478",
+      {
+        "weight": 1.0,
+        "description": "P: naming shapes 2 builds on level 1",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K477",
+      "K622",
+      {
+        "weight": 1.0,
+        "description": "P: recognizing shapes precedes naming shapes",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K523",
+      "K806",
+      {
+        "weight": 1.0,
+        "description": "P: vertical parallel builds on parallel perpendicular",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K528",
+      "K583",
+      {
+        "weight": 1.0,
+        "description": "P: radius diameter relation needs circle parts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K528",
+      "K784",
+      {
+        "weight": 1.0,
+        "description": "P: understanding circle needs circle parts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K532",
+      "K533",
+      {
+        "weight": 1.0,
+        "description": "P: perimeter deduction builds on perimeter basics",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K532",
+      "K534",
+      {
+        "weight": 1.0,
+        "description": "P: combined shape perimeter builds on basics",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K532",
+      "K536",
+      {
+        "weight": 1.0,
+        "description": "P: square rectangle perimeter builds on basics",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K583",
+      "K586",
+      {
+        "weight": 1.0,
+        "description": "P: circumference relation needs radius diameter",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K586",
+      "K587",
+      {
+        "weight": 1.0,
+        "description": "P: level 1 relation builds on full relation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K586",
+      "K588",
+      {
+        "weight": 1.0,
+        "description": "P: pi 3.14 relation builds on circumference relation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K602",
+      "K622",
+      {
+        "weight": 1.0,
+        "description": "P: interpreting graphics supports recognizing shapes",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K673",
+      "K791",
+      {
+        "weight": 1.0,
+        "description": "P: comparing angles needs identifying angles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K784",
+      "K66",
+      {
+        "weight": 1.0,
+        "description": "P: arc length needs circle understanding",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K51",
+      "K66",
+      {
+        "weight": 1.0,
+        "description": "S: both involve curves and angles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K66",
+      "K70",
+      {
+        "weight": 1.0,
+        "description": "P: fan area builds on sector area",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

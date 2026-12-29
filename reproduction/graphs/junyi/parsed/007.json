@@ -1,0 +1,325 @@
+{
+  "nodes": [
+    "K746",
+    "K747",
+    "K30",
+    "K400",
+    "K401",
+    "K402",
+    "K403",
+    "K404",
+    "K405",
+    "K406",
+    "K407",
+    "K408",
+    "K410",
+    "K411",
+    "K412",
+    "K413",
+    "K414",
+    "K415",
+    "K416",
+    "K644",
+    "K804",
+    "K49",
+    "K53",
+    "K136",
+    "K137",
+    "K157",
+    "K268",
+    "K397",
+    "K420",
+    "K421",
+    "K425",
+    "K433",
+    "K435",
+    "K546",
+    "K621",
+    "K650",
+    "K734",
+    "K807",
+    "K808",
+    "K202"
+  ],
+  "edges": [
+    [
+      "K746",
+      "K747",
+      {
+        "weight": 1.0,
+        "description": "P: substitution solves systems used in word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K30",
+      "K804",
+      {
+        "weight": 1.0,
+        "description": "S: both componentwise vector addition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K30",
+      "K644",
+      {
+        "weight": 1.0,
+        "description": "P: scalar scaling supports vector addition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K400",
+      "K401",
+      {
+        "weight": 1.0,
+        "description": "P: basic matrix addition precedes larger matrices",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K400",
+      "K402",
+      {
+        "weight": 1.0,
+        "description": "P: elementwise addition precedes zero negative matrices",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K400",
+      "K403",
+      {
+        "weight": 1.0,
+        "description": "P: matrix addition applied in contexts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K400",
+      "K404",
+      {
+        "weight": 1.0,
+        "description": "P: matrix operations applied to distance problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K400",
+      "K405",
+      {
+        "weight": 1.0,
+        "description": "P: matrix operations applied to percentage problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K406",
+      "K410",
+      {
+        "weight": 1.0,
+        "description": "P: basic product precedes two-by-two product",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K406",
+      "K411",
+      {
+        "weight": 1.0,
+        "description": "P: product precedes zero identity matrices",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K406",
+      "K408",
+      {
+        "weight": 1.0,
+        "description": "P: scalar multiplication supports matrix product",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K407",
+      "K412",
+      {
+        "weight": 1.0,
+        "description": "P: row echelon precedes Gaussian elimination",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K407",
+      "K413",
+      {
+        "weight": 1.0,
+        "description": "P: row operations used in Gaussian elimination",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K412",
+      "K413",
+      {
+        "weight": 1.0,
+        "description": "P: row operations produce row echelon form",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K414",
+      "K415",
+      {
+        "weight": 1.0,
+        "description": "S: both matrix structural operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K415",
+      "K416",
+      {
+        "weight": 1.0,
+        "description": "P: transpose relates to symmetric matrices",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K644",
+      "K804",
+      {
+        "weight": 1.0,
+        "description": "P: scaling supports vector add sub",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K49",
+      "K650",
+      {
+        "weight": 1.0,
+        "description": "S: additive angle and segment postulates",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K53",
+      "K421",
+      {
+        "weight": 1.0,
+        "description": "P: angle types require measuring angles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K136",
+      "K137",
+      {
+        "weight": 1.0,
+        "description": "P: complementary supplementary precedes complementary",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K136",
+      "K734",
+      {
+        "weight": 1.0,
+        "description": "P: supplementary angle pairs precede supplementary",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K136",
+      "K268",
+      {
+        "weight": 1.0,
+        "description": "P: exploring pairs uses complementary supplementary",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K137",
+      "K734",
+      {
+        "weight": 1.0,
+        "description": "S: complementary and supplementary angle pairs",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K157",
+      "K425",
+      {
+        "weight": 1.0,
+        "description": "P: measuring segments supports congruent segments",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K268",
+      "K807",
+      {
+        "weight": 1.0,
+        "description": "P: exploring pairs includes vertical angles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K397",
+      "K621",
+      {
+        "weight": 1.0,
+        "description": "P: recognizing lines supports constructing lines",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K420",
+      "K421",
+      {
+        "weight": 1.0,
+        "description": "P: measuring angles precedes comparing angles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K421",
+      "K202",
+      {
+        "weight": 1.0,
+        "description": "P: measuring angles supports degree to radian",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K433",
+      "K435",
+      {
+        "weight": 1.0,
+        "description": "P: midpoint of segment precedes midpoint coordinates",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K546",
+      "K621",
+      {
+        "weight": 1.0,
+        "description": "P: points lines planes precede rays lines segments",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K807",
+      "K808",
+      {
+        "weight": 1.0,
+        "description": "P: vertical angles precede vertical angles 2",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

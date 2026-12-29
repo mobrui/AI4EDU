@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK574: quadratic polynomial word problem [quadtratics]\nK575: quadratics word problems [quadtratics]\nK689: simplifying rational expressions 1 [quadtratics]\nK690: simplifying rational expressions 2 [quadtratics]\nK705: solving quadratics by factoring [quadtratics]\nK706: solving quadratics by factoring 2 [quadtratics]\nK707: solving quadratics by taking the square root [quadtratics]\nK805: vertex of a parabola [quadtratics]\nK3: absolute value equations [solving-linear-equations-and-inequalities]\nK39: age problems [solving-linear-equations-and-inequalities]\nK40: age problems new [solving-linear-equations-and-inequalities]\nK41: age word problems [solving-linear-equations-and-inequalities]\nK60: application of linear equations 1 [solving-linear-equations-and-inequalities]\nK61: application of linear equations 2 [solving-linear-equations-and-inequalities]\nK114: combining like terms 1 [solving-linear-equations-and-inequalities]\nK115: combining like terms 2 [solving-linear-equations-and-inequalities]\nK116: combining like terms with two variables [solving-linear-equations-and-inequalities]\nK146: compound inequalities [solving-linear-equations-and-inequalities]\nK172: converting repeating decimals to fractions 1 [solving-linear-equations-and-inequalities]\nK173: converting repeating decimals to fractions 2 [solving-linear-equations-and-inequalities]\nK213: distributive property with variables [solving-linear-equations-and-inequalities]\nK263: eval expressions w two var [solving-linear-equations-and-inequalities]\nK264: evaluating expressions 1 [solving-linear-equations-and-inequalities]\nK265: evaluating expressions 2 [solving-linear-equations-and-inequalities]\nK332: graphing points fraction 1 [solving-linear-equations-and-inequalities]\nK348: inequalities and expressions [solving-linear-equations-and-inequalities]\nK349: inequalities on a number line [solving-linear-equations-and-inequalities]\nK350: inequality properties [solving-linear-equations-and-inequalities]\nK351: inequality symbol word problems [solving-linear-equations-and-inequalities]\nK387: linear equations 1 [solving-linear-equations-and-inequalities]\nK388: linear equations 2 [solving-linear-equations-and-inequalities]\nK389: linear equations 3 [solving-linear-equations-and-inequalities]\nK390: linear equations 4 [solving-linear-equations-and-inequalities]\nK391: linear equations word problems 2 [solving-linear-equations-and-inequalities]\nK392: linear inequalities [solving-linear-equations-and-inequalities]\nK439: multiple brackets [solving-linear-equations-and-inequalities]\nK507: one step equation problems [solving-linear-equations-and-inequalities]\nK508: one step equations [solving-linear-equations-and-inequalities]\nK509: one step equations 0.5 [solving-linear-equations-and-inequalities]\nK510: one step inequalities [solving-linear-equations-and-inequalities]\nK613: realizing inequalities [solving-linear-equations-and-inequalities]\nK623: recording life  problem by expressions [solving-linear-equations-and-inequalities]\nK624: recording life problem by expressions [solving-linear-equations-and-inequalities]\nK629: represent by symbol addend [solving-linear-equations-and-inequalities]\nK630: represent by symbol dividend [solving-linear-equations-and-inequalities]"
+      }
+    ]
+  },
+  "response": {
+    "id": "073d9d17-3f94-4e9a-a9b8-2c5ed74d676e",
+    "created": 1797207348,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 889,
+      "completion_tokens": 460,
+      "total_tokens": 1349,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 889
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K574: Solving word problems modeled by quadratic polynomials.\nK575: Solving applied problems using quadratic equations.\nK689: Reducing rational expressions using common factors.\nK690: Further reducing rational expressions with advanced factoring.\nK705: Finding quadratic solutions by factoring into binomials.\nK706: Solving harder quadratics by factoring techniques.\nK707: Solving quadratics by isolating squared variable.\nK805: Finding maximum or minimum point of parabola.\nK3: Solving equations containing absolute value expressions.\nK39: Solving word problems involving ages.\nK40: Additional age word problem practice.\nK41: Solving age-related word problems algebraically.\nK60: Applying linear equations to basic real contexts.\nK61: Applying linear equations to harder real contexts.\nK114: Combining like terms in simple expressions.\nK115: Combining like terms in complex expressions.\nK116: Combining like terms across two variables.\nK146: Solving inequalities joined by and or or.\nK172: Converting simple repeating decimals into fractions.\nK173: Converting complex repeating decimals into fractions.\nK213: Applying distributive property to variable expressions.\nK263: Evaluating expressions containing two variables.\nK264: Evaluating basic algebraic expressions by substitution.\nK265: Evaluating more complex algebraic expressions.\nK332: Plotting fractional-coordinate points on plane.\nK348: Relating inequalities to algebraic expressions.\nK349: Graphing inequalities on a number line.\nK350: Applying properties of inequalities to solve.\nK351: Translating word problems into inequality symbols.\nK387: Solving basic linear equations in one variable.\nK388: Solving linear equations with moderate complexity.\nK389: Solving linear equations with more steps.\nK390: Solving advanced linear equations in one variable.\nK391: Solving word problems with linear equations.\nK392: Solving and graphing linear inequalities.\nK439: Solving equations containing multiple grouping brackets.\nK507: Solving one-step equation word problems.\nK508: Solving basic one-step equations.\nK509: Solving one-step equations with decimal coefficients.\nK510: Solving one-step inequalities.\nK613: Recognizing and interpreting inequality relationships.\nK623: Writing expressions representing life problems.\nK624: Writing expressions for real-life situations.\nK629: Using symbols to represent unknown addends.\nK630: Using symbols to represent unknown dividends."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

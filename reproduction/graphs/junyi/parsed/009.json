@@ -1,0 +1,288 @@
+{
+  "nodes": [
+    "K419",
+    "K487",
+    "K503",
+    "K504",
+    "K506",
+    "K616",
+    "K628",
+    "K633",
+    "K651",
+    "K691",
+    "K692",
+    "K693",
+    "K727",
+    "K728",
+    "K729",
+    "K730",
+    "K731",
+    "K733",
+    "K752",
+    "K785",
+    "K7",
+    "K9",
+    "K15",
+    "K16",
+    "K17",
+    "K18",
+    "K19",
+    "K20",
+    "K65",
+    "K124",
+    "K125",
+    "K126",
+    "K193",
+    "K194",
+    "K195",
+    "K196",
+    "K197",
+    "K198",
+    "K215"
+  ],
+  "edges": [
+    [
+      "K503",
+      "K504",
+      {
+        "weight": 1.0,
+        "description": "P: ordering within ten precedes numbers to fifty",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K503",
+      "K506",
+      {
+        "weight": 1.0,
+        "description": "P: one more one less builds on ten sequence",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K504",
+      "K616",
+      {
+        "weight": 1.0,
+        "description": "P: numbers to fifty precede numbers to ten thousand",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K628",
+      "K752",
+      {
+        "weight": 1.0,
+        "description": "P: repeated addition precedes multiplying by ten",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K651",
+      "K731",
+      {
+        "weight": 1.0,
+        "description": "S: both relate addition and subtraction",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K691",
+      "K692",
+      {
+        "weight": 1.0,
+        "description": "S: both are skip counting patterns",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K692",
+      "K693",
+      {
+        "weight": 1.0,
+        "description": "S: both are skip counting patterns",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K727",
+      "K728",
+      {
+        "weight": 1.0,
+        "description": "P: single-digit subtraction precedes regrouping within twenty",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K727",
+      "K731",
+      {
+        "weight": 1.0,
+        "description": "P: inverse operations support basic subtraction",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K728",
+      "K729",
+      {
+        "weight": 1.0,
+        "description": "P: subtraction within twenty precedes two-digit borrowing",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K728",
+      "K733",
+      {
+        "weight": 1.0,
+        "description": "S: both target subtraction within twenty",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K729",
+      "K730",
+      {
+        "weight": 1.0,
+        "description": "P: two-digit borrowing precedes multi-digit regrouping",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K9",
+      "K15",
+      {
+        "weight": 1.0,
+        "description": "P: decimal addition supports word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K15",
+      "K16",
+      {
+        "weight": 1.0,
+        "description": "P: same place value addition precedes one decimal place",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K16",
+      "K18",
+      {
+        "weight": 1.0,
+        "description": "P: one decimal place precedes two decimal places",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K16",
+      "K17",
+      {
+        "weight": 1.0,
+        "description": "S: revised practice of one decimal place addition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K18",
+      "K19",
+      {
+        "weight": 1.0,
+        "description": "P: two decimal places precede mixed decimal places",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K19",
+      "K20",
+      {
+        "weight": 1.0,
+        "description": "S: revised practice of mixed decimal addition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K65",
+      "K126",
+      {
+        "weight": 1.0,
+        "description": "S: both involve decimal magnitude comparison",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K124",
+      "K125",
+      {
+        "weight": 1.0,
+        "description": "P: place value comparison precedes one decimal place",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K125",
+      "K126",
+      {
+        "weight": 1.0,
+        "description": "P: one decimal place precedes multiple decimal places",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K126",
+      "K197",
+      {
+        "weight": 1.0,
+        "description": "S: both compare and order decimals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K193",
+      "K195",
+      {
+        "weight": 1.0,
+        "description": "P: decimal multiplication precedes distributive property",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K193",
+      "K194",
+      {
+        "weight": 1.0,
+        "description": "P: decimal multiplication supports two-step problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K193",
+      "K215",
+      {
+        "weight": 1.0,
+        "description": "S: both are decimal operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K196",
+      "K197",
+      {
+        "weight": 1.0,
+        "description": "P: plotting decimals precedes ordering on number line",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K197",
+      "K198",
+      {
+        "weight": 1.0,
+        "description": "S: revised number line decimal comparison tasks",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

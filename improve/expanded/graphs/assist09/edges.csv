@@ -1,0 +1,42 @@
+﻿kind,from,to,source_name,target_name,evidence,status
+S,29,50,Calculations with Similar Figures,Scale Factor,DeepSeek:S: both involve similar figure proportions,added
+S,3,121,Number Line,375,KT shared items: 346,added
+S,34,35,Ordering Integers,53,KT shared items: 207,added
+S,34,46,Ordering Integers,Square Root,KT shared items: 207,added
+S,35,46,53,Square Root,KT shared items: 207,added
+S,1,44,Circle Graph,Percent Of,KT shared items: 189,added
+S,32,33,Ordering Positive Decimals,Ordering Fractions,KT shared items: 149,added
+S,45,58,Subtraction Whole Numbers,Pattern Finding,KT shared items: 148,added
+S,58,104,Pattern Finding,Write Linear Equation from Situation,KT shared items: 146,added
+S,6,37,Table,Addition Whole Numbers,KT shared items: 143,added
+S,1,24,Circle Graph,37,KT shared items: 129,added
+S,1,31,Circle Graph,Equivalent Fractions,KT shared items: 109,added
+S,5,8,Stem and Leaf Plot,Mean,KT shared items: 99,added
+S,6,9,Table,Median,KT shared items: 80,added
+S,6,14,Table,Probability of a Single Event,KT shared items: 79,added
+S,24,31,37,Equivalent Fractions,KT shared items: 79,added
+S,45,55,Subtraction Whole Numbers,Absolute Value,KT shared items: 77,added
+S,5,10,Stem and Leaf Plot,14,KT shared items: 70,added
+S,37,55,Addition Whole Numbers,Absolute Value,KT shared items: 63,added
+S,7,44,Venn Diagram,Percent Of,KT shared items: 60,added
+S,39,46,Estimation,Square Root,KT shared items: 60,added
+S,22,80,Unit Conversion Within a System,Addition and Subtraction Positive Decimals,KT shared items: 57,added
+S,1,48,Circle Graph,Finding Percents,KT shared items: 56,added
+S,24,48,37,Finding Percents,KT shared items: 56,added
+S,31,48,Equivalent Fractions,Finding Percents,KT shared items: 56,added
+S,24,44,37,Percent Of,KT shared items: 50,added
+S,6,11,Table,Range,KT shared items: 47,added
+S,6,10,Table,14,KT shared items: 45,added
+S,6,8,Table,Mean,KT shared items: 44,added
+S,31,49,Equivalent Fractions,Proportion,KT shared items: 32,added
+S,22,51,Unit Conversion Within a System,Unit Rate,KT shared items: 31,added
+S,1,49,Circle Graph,Proportion,KT shared items: 30,added
+S,6,40,Table,64,KT shared items: 29,added
+S,6,65,Table,104,KT shared items: 27,added
+S,22,43,Unit Conversion Within a System,69,KT shared items: 27,added
+S,71,72,Choose an Equation from Given Information,190,KT shared items: 16,added
+S,71,73,Choose an Equation from Given Information,193,KT shared items: 16,added
+S,71,77,Choose an Equation from Given Information,221,KT shared items: 16,added
+S,72,73,190,193,KT shared items: 16,added
+S,72,77,190,221,KT shared items: 16,added
+S,73,77,193,221,KT shared items: 16,added

@@ -1,0 +1,715 @@
+﻿kind,from,to,source_name,target_name,evidence,status
+S,202,579,degrees to radians,radians and degrees,DeepSeek:S: both convert angle measures,added
+P,617,520,recognizing conic sections,parabola intuition 1,Junyi prerequisites,added
+P,284,705,factoring polynomials 1,solving quadratics by factoring,Junyi prerequisites,added
+P,247,364,domain of a function,inverses of functions,Junyi prerequisites,added
+P,589,364,range of a function,inverses of functions,Junyi prerequisites,added
+P,264,508,evaluating expressions 1,one step equations,Junyi prerequisites,added
+P,349,510,inequalities on a number line,one step inequalities,Junyi prerequisites,added
+P,461,495,multiplying and dividing negative numbers,number properties terminology 1,Junyi prerequisites,added
+P,54,55,angles 1,angles 2,Junyi prerequisites,cycle
+P,621,53,recognizing rays lines and line segments,angle types,Junyi prerequisites,added
+P,52,53,angle rotation,angle types,Junyi prerequisites,added
+P,32,33,addition 2,addition 3,Junyi prerequisites,cycle
+P,510,146,one step inequalities,compound inequalities,Junyi prerequisites,added
+P,348,146,inequalities and expressions,compound inequalities,Junyi prerequisites,added
+P,617,253,recognizing conic sections,equation of a circle 1,Junyi prerequisites,cycle
+P,386,210,line relationships,distance between point and line,Junyi prerequisites,added
+P,335,210,graphing systems of equations,distance between point and line,Junyi prerequisites,added
+P,577,556,quadrilateral types,properties of incenters,Junyi prerequisites,added
+P,222,300,dividing fractions 0.5,fractional division life problem,Junyi prerequisites,added
+P,812,816,volume box,volume container hight,Junyi prerequisites,added
+P,822,816,volume space,volume container hight,Junyi prerequisites,added
+P,673,795,sides and angles of simple shapes,understanding square rectangular,Junyi prerequisites,added
+P,358,193,integers multiply decimals2,decimal multiplier calculation,Junyi prerequisites,added
+P,709,105,solving similar triangles 2,calculations using similar shapes,Junyi prerequisites,added
+P,187,575,cross multiplication advanced,quadratics word problems,Junyi prerequisites,added
+P,631,630,represent by symbol multiplier,represent by symbol dividend,Junyi prerequisites,added
+P,187,574,cross multiplication advanced,quadratic polynomial word problem,Junyi prerequisites,added
+P,32,261,addition 2,estimation three-digit add sub,Junyi prerequisites,cycle
+P,85,83,arithmetic sequences 3,arithmetic means,Junyi prerequisites,added
+P,538,539,place value,place value big number,Junyi prerequisites,added
+P,405,406,matrix basic percentage,matrix basic product,Junyi prerequisites,added
+P,93,365,axis of symmetry,judging axis of symmetry,Junyi prerequisites,cycle
+P,513,532,order of operations,perimeter 1,Junyi prerequisites,added
+P,326,335,graphing linear equations,graphing systems of equations,Junyi prerequisites,added
+P,273,274,exponents 2,exponents 3,Junyi prerequisites,cycle
+P,608,609,reading pictographs 1,reading pictographs 2,Junyi prerequisites,cycle
+P,551,381,power rule,lhopitals rule,Junyi prerequisites,added
+P,711,381,special derivatives,lhopitals rule,Junyi prerequisites,added
+P,467,475,multiplying expressions 0.5,multiplying polynomials,Junyi prerequisites,added
+P,603,185,reading bar charts 1,creating bar charts 1,Junyi prerequisites,added
+P,749,748,telling time 0.5,telling time,Junyi prerequisites,cycle
+P,390,172,linear equations 4,converting repeating decimals to fractions 1,Junyi prerequisites,added
+P,64,273,applications of index,exponents 2,Junyi prerequisites,cycle
+P,417,186,mean median and mode,creating box and whisker plots,Junyi prerequisites,added
+P,591,186,range quarter case chart,creating box and whisker plots,Junyi prerequisites,cycle
+P,13,582,adding and subtracting radicals,radical multiplication and division,Junyi prerequisites,added
+P,184,85,counting 2,arithmetic sequences 3,Junyi prerequisites,added
+P,401,804,matrix add sub 3,vector add sub two,Junyi prerequisites,added
+P,576,149,quadrilateral angles,concepts related to diamond,Junyi prerequisites,cycle
+P,705,187,solving quadratics by factoring,cross multiplication advanced,Junyi prerequisites,added
+P,528,587,parts of circles,radius diameter and circumference 1,Junyi prerequisites,added
+P,583,587,radius and diameter,radius diameter and circumference 1,Junyi prerequisites,added
+P,588,587,radius diameter and circumference 314 1,radius diameter and circumference 1,Junyi prerequisites,added
+P,345,405,identifying points 2,matrix basic percentage,Junyi prerequisites,added
+P,332,405,graphing points fraction 1,matrix basic percentage,Junyi prerequisites,added
+P,728,756,subtraction 2,time terminology,Junyi prerequisites,added
+P,748,756,telling time,time terminology,Junyi prerequisites,cycle
+P,735,154,surface area of cylinders,cone surface arc,Junyi prerequisites,added
+P,475,453,multiplying polynomials,multiplication formula minus,Junyi prerequisites,added
+P,55,79,angles 2,areas of kites,Junyi prerequisites,added
+P,513,84,order of operations,arithmetic reasoning,Junyi prerequisites,added
+P,373,7,l ml time div,adding and subtracting centimeter and millimeter,Junyi prerequisites,added
+P,799,592,units,rate problems 0.5,Junyi prerequisites,added
+P,326,324,graphing linear equations,graphing inequalities,Junyi prerequisites,added
+P,720,250,standard deviation,empirical rule,Junyi prerequisites,added
+P,687,470,simplifying fractions,multiplying fractions 0.5,Junyi prerequisites,added
+P,53,268,angle types,exploring angle pairs 1,Junyi prerequisites,added
+P,421,268,measuring angles,exploring angle pairs 1,Junyi prerequisites,added
+P,10,27,adding and subtracting fractions,adding subtracting mixed numbers 0.5,Junyi prerequisites,added
+P,253,257,equation of a circle 1,equation of an ellipse,Junyi prerequisites,added
+P,79,696,areas of kites,solid geometry,Junyi prerequisites,added
+P,80,696,areas of rhombi,solid geometry,Junyi prerequisites,added
+P,81,696,areas of trapezoids,solid geometry,Junyi prerequisites,added
+P,71,696,area of parallelograms,solid geometry,Junyi prerequisites,added
+P,78,696,areas of circles and sectors,solid geometry,Junyi prerequisites,added
+P,270,832,exploring standard deviation 1,z scores 1,Junyi prerequisites,added
+P,720,832,standard deviation,z scores 1,Junyi prerequisites,cycle
+P,237,239,division 1,division 1.5,Junyi prerequisites,added
+P,469,221,multiplying fractions,dividing fractions,Junyi prerequisites,added
+P,222,221,dividing fractions 0.5,dividing fractions,Junyi prerequisites,cycle
+P,256,326,equation of a line,graphing linear equations,Junyi prerequisites,cycle
+P,232,553,divisibility 0.5,prime numbers,Junyi prerequisites,added
+P,234,553,divisibility tests,prime numbers,Junyi prerequisites,added
+P,169,166,converting fractions to decimals,converting decimals to fractions 1,Junyi prerequisites,cycle
+P,10,166,adding and subtracting fractions,converting decimals to fractions 1,Junyi prerequisites,added
+P,360,700,interpreting linear equations,solving for the y-intercept,Junyi prerequisites,added
+P,32,34,addition 2,addition 4,Junyi prerequisites,cycle
+P,261,34,estimation three-digit add sub,addition 4,Junyi prerequisites,added
+P,346,753,imaginary unit powers,the complex plane,Junyi prerequisites,added
+P,233,232,divisibility intuition,divisibility 0.5,Junyi prerequisites,added
+P,323,378,get gcd and lcm,least common multiple,Junyi prerequisites,added
+P,11,0,adding and subtracting negative numbers,absolute value,Junyi prerequisites,added
+P,468,464,multiplying expressions 1,multiplying complex numbers,Junyi prerequisites,added
+P,159,322,congruent triangles 2,geometry proofs intro,Junyi prerequisites,added
+P,396,322,logical arguments deductive reasoning,geometry proofs intro,Junyi prerequisites,added
+P,153,322,conditional statements and truth value,geometry proofs intro,Junyi prerequisites,added
+P,479,163,narrative and opposite narrative,converse inverse and contrapositive,Junyi prerequisites,added
+P,433,86,midpoint coordinates,arithmetic series,Junyi prerequisites,added
+P,534,533,perimeter of combined shapes,perimeter deduction,Junyi prerequisites,added
+P,242,757,division 3,time units transformation 1,Junyi prerequisites,added
+P,761,757,time word problem 2,time units transformation 1,Junyi prerequisites,cycle
+P,764,757,time word problem 5,time units transformation 1,Junyi prerequisites,added
+P,159,776,congruent triangles 2,triangles congruent nature sas,Junyi prerequisites,added
+P,636,430,rounding numbers,metric weight unit conversion,Junyi prerequisites,added
+P,15,357,adding decimals,integers multiply decimals,Junyi prerequisites,added
+P,264,786,evaluating expressions 1,understand equivalent axiom,Junyi prerequisites,added
+P,827,829,writing expressions 2,writing expressions w two var,Junyi prerequisites,added
+P,366,367,kg g arithmatic,kg g time div,Junyi prerequisites,cycle
+P,11,5,adding and subtracting negative numbers,absolute values meaning,Junyi prerequisites,added
+P,55,80,angles 2,areas of rhombi,Junyi prerequisites,added
+P,357,358,integers multiply decimals,integers multiply decimals2,Junyi prerequisites,added
+P,430,432,metric weight unit conversion,metric weight unit word problem,Junyi prerequisites,cycle
+P,792,374,understanding decimals place value,l ml transform,Junyi prerequisites,added
+P,436,374,millimeter and centimeter,l ml transform,Junyi prerequisites,added
+P,826,39,writing expressions 1,age problems,Junyi prerequisites,added
+P,389,60,linear equations 3,application of linear equations 1,Junyi prerequisites,added
+P,85,433,arithmetic sequences 3,midpoint coordinates,Junyi prerequisites,added
+P,549,113,polynomial concept and proper noun,combinations of polynomials,Junyi prerequisites,added
+P,129,516,comparing improper fractions and mixed numbers,ordering improper fractions and mixed numbers,Junyi prerequisites,added
+P,335,743,graphing systems of equations,systems of equations with elimination 0.5,Junyi prerequisites,added
+P,708,677,solving similar triangles 1,similar triangles review,Junyi prerequisites,cycle
+P,445,90,multiplication 2,arithmetic word problems 2,Junyi prerequisites,added
+P,237,90,division 1,arithmetic word problems 2,Junyi prerequisites,added
+P,532,536,perimeter 1,perimeter of squares and rectangles,Junyi prerequisites,cycle
+P,552,379,prime factorization,least common multiple and greatest common divisor word problems,Junyi prerequisites,added
+P,476,264,multiplying radicals,evaluating expressions 1,Junyi prerequisites,added
+P,10,264,adding and subtracting fractions,evaluating expressions 1,Junyi prerequisites,added
+P,630,264,represent by symbol dividend,evaluating expressions 1,Junyi prerequisites,added
+P,309,161,functions 1,constant function and a fuction,Junyi prerequisites,cycle
+P,538,343,place value,hundred million adding and subtracting,Junyi prerequisites,added
+P,723,343,subtracting decimals,hundred million adding and subtracting,Junyi prerequisites,added
+P,57,343,application add large nums,hundred million adding and subtracting,Junyi prerequisites,added
+P,787,343,understand large numbers and conversion,hundred million adding and subtracting,Junyi prerequisites,added
+P,75,76,area relationship larger narrow graph,area relationship larger narrow num,Junyi prerequisites,added
+P,34,616,addition 4,recognize num less than 10000,Junyi prerequisites,added
+P,636,429,rounding numbers,metric area unit conversion,Junyi prerequisites,added
+P,470,222,multiplying fractions 0.5,dividing fractions 0.5,Junyi prerequisites,added
+P,165,256,converting between slope intercept and standard form,equation of a line,Junyi prerequisites,cycle
+P,164,256,converting between point slope and slope intercept,equation of a line,Junyi prerequisites,cycle
+P,280,281,factoring difference of squares 1,factoring difference of squares 2,Junyi prerequisites,cycle
+P,783,779,trigonometry 2,trig identities 1,Junyi prerequisites,added
+P,242,340,division 3,greatest common divisor,Junyi prerequisites,added
+P,323,340,get gcd and lcm,greatest common divisor,Junyi prerequisites,added
+P,577,56,quadrilateral types,angles of a polygon,Junyi prerequisites,added
+P,782,783,trigonometry 1.5,trigonometry 2,Junyi prerequisites,cycle
+P,611,608,reading tables 1,reading pictographs 1,Junyi prerequisites,added
+P,206,551,derivatives 1,power rule,Junyi prerequisites,cycle
+P,545,164,point slope form,converting between point slope and slope intercept,Junyi prerequisites,added
+P,694,164,slope intercept form,converting between point slope and slope intercept,Junyi prerequisites,added
+P,389,392,linear equations 3,linear inequalities,Junyi prerequisites,added
+P,444,611,multiplication 1.5,reading tables 1,Junyi prerequisites,added
+P,121,611,common form for life,reading tables 1,Junyi prerequisites,added
+P,216,169,dividing decimals 0.5,converting fractions to decimals,Junyi prerequisites,added
+P,620,169,recognizing fractions 0.5,converting fractions to decimals,Junyi prerequisites,added
+P,218,215,dividing decimals 2,dividing decimals,Junyi prerequisites,cycle
+P,476,114,multiplying radicals,combining like terms 1,Junyi prerequisites,added
+P,256,346,equation of a line,imaginary unit powers,Junyi prerequisites,added
+P,638,156,same side exterior angles,congruent angles,Junyi prerequisites,added
+P,640,156,same side interior angles,congruent angles,Junyi prerequisites,added
+P,42,156,alternate exterior angles,congruent angles,Junyi prerequisites,added
+P,175,156,corresponding angles,congruent angles,Junyi prerequisites,added
+P,44,156,alternate interior angles,congruent angles,Junyi prerequisites,added
+P,528,586,parts of circles,radius diameter and circumference,Junyi prerequisites,added
+P,784,586,understand circle,radius diameter and circumference,Junyi prerequisites,added
+P,136,808,complementary and supplementary angles,vertical angles 2,Junyi prerequisites,added
+P,268,808,exploring angle pairs 1,vertical angles 2,Junyi prerequisites,added
+P,205,206,derivative intuition,derivatives 1,Junyi prerequisites,cycle
+P,402,411,matrix add zero negative,matrix mul zero one,Junyi prerequisites,added
+P,718,148,square roots,computing law with power,Junyi prerequisites,added
+P,72,822,area of squares and rectangles,volume space,Junyi prerequisites,added
+P,538,787,place value,understand large numbers and conversion,Junyi prerequisites,added
+P,540,787,place value concept,understand large numbers and conversion,Junyi prerequisites,added
+P,757,759,time units transformation 1,time units transformation 3,Junyi prerequisites,added
+P,343,58,hundred million adding and subtracting,application division large nums,Junyi prerequisites,added
+P,756,36,time terminology,addition two numbers,Junyi prerequisites,added
+P,104,440,calculation of proportions,multiple proportions reasoning,Junyi prerequisites,added
+P,212,450,distributive property,multiplication association word problems,Junyi prerequisites,added
+P,430,431,metric weight unit conversion,metric weight unit selection,Junyi prerequisites,cycle
+P,751,715,telling time comparing,speed equal to distance divide time,Junyi prerequisites,added
+P,636,715,rounding numbers,speed equal to distance divide time,Junyi prerequisites,added
+P,592,715,rate problems 0.5,speed equal to distance divide time,Junyi prerequisites,added
+P,729,761,subtraction 3,time word problem 2,Junyi prerequisites,added
+P,750,761,telling time 2,time word problem 2,Junyi prerequisites,added
+P,110,648,circles and arcs,sectors as fraction of circles 1,Junyi prerequisites,added
+P,392,702,linear inequalities,solving linear inequalities,Junyi prerequisites,added
+P,358,465,integers multiply decimals2,multiplying decimal integer,Junyi prerequisites,added
+P,256,12,equation of a line,adding and subtracting polynomials,Junyi prerequisites,added
+P,767,770,triangle angles 1,triangle inequality theorem,Junyi prerequisites,added
+P,470,469,multiplying fractions 0.5,multiplying fractions,Junyi prerequisites,cycle
+P,724,723,subtracting decimals 0.5,subtracting decimals,Junyi prerequisites,added
+P,524,45,parallel lines 1,alternate interior angles 2,Junyi prerequisites,added
+P,156,45,congruent angles,alternate interior angles 2,Junyi prerequisites,added
+P,159,675,congruent triangles 2,similar triangles 1,Junyi prerequisites,added
+P,53,734,angle types,supplementary angles,Junyi prerequisites,added
+P,244,245,division word problems 1,division word problems 2,Junyi prerequisites,added
+P,242,245,division 3,division word problems 2,Junyi prerequisites,added
+P,240,241,division 2,division 2.9,Junyi prerequisites,added
+P,742,400,systems of equations with elimination,matrix add sub 2,Junyi prerequisites,added
+P,405,400,matrix basic percentage,matrix add sub 2,Junyi prerequisites,cycle
+P,822,813,volume space,volume box cover,Junyi prerequisites,added
+P,601,600,ratio word problems,ratio money,Junyi prerequisites,added
+P,621,791,recognizing rays lines and line segments,understanding comparing angle,Junyi prerequisites,added
+P,590,480,range of triangle sides 2,nature of isosceles triangle,Junyi prerequisites,added
+P,11,482,adding and subtracting negative numbers,negative numbers multiply divide,Junyi prerequisites,added
+P,159,541,congruent triangles 2,planar graph resizing,Junyi prerequisites,added
+P,242,243,division 3,division 4,Junyi prerequisites,added
+P,387,349,linear equations 1,inequalities on a number line,Junyi prerequisites,added
+P,524,639,parallel lines 1,same side exterior angles 2,Junyi prerequisites,added
+P,156,639,congruent angles,same side exterior angles 2,Junyi prerequisites,added
+P,55,155,angles 2,congruency postulates,Junyi prerequisites,added
+P,554,347,probability 1,independent probability,Junyi prerequisites,added
+P,687,21,simplifying fractions,adding fractions,Junyi prerequisites,added
+P,389,3,linear equations 3,absolute value equations,Junyi prerequisites,added
+P,310,589,functions 2,range of a function,Junyi prerequisites,added
+P,246,589,domain and range 0.5,range of a function,Junyi prerequisites,added
+P,772,54,triangle types,angles 1,Junyi prerequisites,added
+P,163,396,converse inverse and contrapositive,logical arguments deductive reasoning,Junyi prerequisites,cycle
+P,163,153,converse inverse and contrapositive,conditional statements and truth value,Junyi prerequisites,cycle
+P,461,272,multiplying and dividing negative numbers,exponents 1,Junyi prerequisites,added
+P,753,4,the complex plane,absolute value of complex numbers,Junyi prerequisites,added
+P,211,4,distance formula,absolute value of complex numbers,Junyi prerequisites,added
+P,538,792,place value,understanding decimals place value,Junyi prerequisites,added
+P,650,638,segment addition,same side exterior angles,Junyi prerequisites,added
+P,272,183,exponents 1,counting 1,Junyi prerequisites,added
+P,10,183,adding and subtracting fractions,counting 1,Junyi prerequisites,added
+P,524,43,parallel lines 1,alternate exterior angles 2,Junyi prerequisites,added
+P,156,43,congruent angles,alternate exterior angles 2,Junyi prerequisites,added
+P,25,730,adding subtracting carry 3,subtraction 4,Junyi prerequisites,added
+P,29,730,adding subtracting no carry 3,subtraction 4,Junyi prerequisites,added
+P,649,535,sectors as fraction of circles 2,perimeter of sector,Junyi prerequisites,added
+P,355,51,inscribed angles 3,angle of osculation,Junyi prerequisites,added
+P,203,260,denominator comparison,equivalent fractions conversion,Junyi prerequisites,added
+P,536,583,perimeter of squares and rectangles,radius and diameter,Junyi prerequisites,added
+P,428,441,metric area unit comparison,multiple unit transate,Junyi prerequisites,added
+P,730,731,subtraction 4,subtraction and addition,Junyi prerequisites,cycle
+P,554,100,probability 1,basic concepts of probability 1,Junyi prerequisites,cycle
+P,93,293,axis of symmetry,finding axis of symmetry,Junyi prerequisites,cycle
+P,184,542,counting 2,planting problems,Junyi prerequisites,cycle
+P,626,542,regular number of columns,planting problems,Junyi prerequisites,added
+P,829,116,writing expressions w two var,combining like terms with two variables,Junyi prerequisites,added
+P,493,201,number line 3,definition opposite number,Junyi prerequisites,added
+P,598,642,ratio and the ratio of,scale,Junyi prerequisites,added
+P,79,565,areas of kites,pyramidal prism,Junyi prerequisites,added
+P,85,87,arithmetic sequences 3,arithmetic series 1,Junyi prerequisites,added
+P,368,369,kg g unit transform,kg g unit transform2,Junyi prerequisites,added
+P,330,333,graphing points,graphing points fraction 2,Junyi prerequisites,added
+P,78,735,areas of circles and sectors,surface area of cylinders,Junyi prerequisites,added
+P,186,529,creating box and whisker plots,percentage concept,Junyi prerequisites,added
+P,208,559,direct and inverse variation,proportional calculation,Junyi prerequisites,added
+P,577,318,quadrilateral types,geometry categorial proposition,Junyi prerequisites,added
+P,633,181,representing numbers,count numbers,Junyi prerequisites,added
+P,525,98,parallel lines 2,basic concept of congruent triangles,Junyi prerequisites,added
+P,418,98,meaning congruent planar graph,basic concept of congruent triangles,Junyi prerequisites,cycle
+P,526,98,parallel lines proportion,basic concept of congruent triangles,Junyi prerequisites,added
+P,651,503,separation and union,number sequence within ten,Junyi prerequisites,added
+P,700,699,solving for the y-intercept,solving for the x-intercept,Junyi prerequisites,added
+P,746,741,systems of equations with substitution,systems of equations,Junyi prerequisites,cycle
+P,742,741,systems of equations with elimination,systems of equations,Junyi prerequisites,cycle
+P,443,235,multiplication 1,division 0.5,Junyi prerequisites,added
+P,256,386,equation of a line,line relationships,Junyi prerequisites,added
+P,783,363,trigonometry 2,inverse trig functions,Junyi prerequisites,added
+P,170,474,converting mixed numbers and improper fractions,multiplying mixed numbers 1,Junyi prerequisites,added
+P,469,474,multiplying fractions,multiplying mixed numbers 1,Junyi prerequisites,added
+P,513,620,order of operations,recognizing fractions 0.5,Junyi prerequisites,added
+P,830,620,writing fractions 1,recognizing fractions 0.5,Junyi prerequisites,added
+P,768,767,triangle angles sum,triangle angles 1,Junyi prerequisites,cycle
+P,772,767,triangle types,triangle angles 1,Junyi prerequisites,added
+P,384,205,limits 2,derivative intuition,Junyi prerequisites,added
+P,309,246,functions 1,domain and range 0.5,Junyi prerequisites,added
+P,675,676,similar triangles 1,similar triangles 2,Junyi prerequisites,cycle
+P,551,555,power rule,product rule,Junyi prerequisites,added
+P,711,555,special derivatives,product rule,Junyi prerequisites,added
+P,19,538,adding decimals 2,place value,Junyi prerequisites,added
+P,614,538,recognize decimal percentile position,place value,Junyi prerequisites,cycle
+P,242,216,division 3,dividing decimals 0.5,Junyi prerequisites,added
+P,77,72,area unit cm square,area of squares and rectangles,Junyi prerequisites,added
+P,236,238,division 0.9,division 1.4,Junyi prerequisites,added
+P,237,238,division 1,division 1.4,Junyi prerequisites,added
+P,398,348,marking inequalities range on a number line,inequalities and expressions,Junyi prerequisites,cycle
+P,722,35,subtract of positive negative fraction,addition of vary denominator fraction,Junyi prerequisites,added
+P,167,171,converting decimals to fractions 2,converting percents to decimals,Junyi prerequisites,added
+P,650,42,segment addition,alternate exterior angles,Junyi prerequisites,added
+P,521,327,parabola intuition 2,graphing parabolas 0.5,Junyi prerequisites,added
+P,269,417,exploring mean and median,mean median and mode,Junyi prerequisites,cycle
+P,687,170,simplifying fractions,converting mixed numbers and improper fractions,Junyi prerequisites,added
+P,247,670,domain of a function,shifting and reflecting functions,Junyi prerequisites,added
+P,589,670,range of a function,shifting and reflecting functions,Junyi prerequisites,added
+P,243,461,division 4,multiplying and dividing negative numbers,Junyi prerequisites,added
+P,620,305,recognizing fractions 0.5,fractions on the number line 1,Junyi prerequisites,added
+P,217,218,dividing decimals 1,dividing decimals 2,Junyi prerequisites,added
+P,417,803,mean median and mode,variance,Junyi prerequisites,added
+P,612,610,reading tables 2,reading stem and leaf plots,Junyi prerequisites,added
+P,517,23,ordering negative numbers,adding negative numbers,Junyi prerequisites,added
+P,492,493,number line 2,number line 3,Junyi prerequisites,cycle
+P,167,168,converting decimals to fractions 2,converting decimals to percents,Junyi prerequisites,added
+P,72,68,area of squares and rectangles,area of a circle,Junyi prerequisites,added
+P,588,68,radius diameter and circumference 314 1,area of a circle,Junyi prerequisites,added
+P,832,833,z scores 1,z scores 2,Junyi prerequisites,cycle
+P,390,277,linear equations 4,expressions with unknown variables,Junyi prerequisites,added
+P,475,117,multiplying polynomials,common factor,Junyi prerequisites,added
+P,559,561,proportional calculation,proportional or inverse proportional,Junyi prerequisites,added
+P,345,332,identifying points 2,graphing points fraction 1,Junyi prerequisites,added
+P,513,606,order of operations,reading fractions in chinese,Junyi prerequisites,added
+P,272,64,exponents 1,applications of index,Junyi prerequisites,added
+P,770,590,triangle inequality theorem,range of triangle sides 2,Junyi prerequisites,cycle
+P,650,397,segment addition,make a line by ruler and compasses,Junyi prerequisites,added
+P,338,627,graphs of linear equations,relationships linear equations,Junyi prerequisites,added
+P,828,802,writing expressions 3,variables word problems 2,Junyi prerequisites,added
+P,818,821,volume of rectangular boxes,volume of triangular prisms,Junyi prerequisites,added
+P,565,821,pyramidal prism,volume of triangular prisms,Junyi prerequisites,added
+P,828,801,writing expressions 3,variables word problems 1,Junyi prerequisites,added
+P,74,716,area of triangular shapes,square cm square m unit transform,Junyi prerequisites,added
+P,513,356,order of operations,integer arithmetic,Junyi prerequisites,added
+P,824,356,word problem formula translate,integer arithmetic,Junyi prerequisites,added
+P,208,362,direct and inverse variation,inverse proportional calculation,Junyi prerequisites,added
+P,340,279,greatest common divisor,factor word problems,Junyi prerequisites,added
+P,72,812,area of squares and rectangles,volume box,Junyi prerequisites,added
+P,812,815,volume box,volume container,Junyi prerequisites,added
+P,331,360,graphing points 2,interpreting linear equations,Junyi prerequisites,added
+P,344,360,identifying points 1,interpreting linear equations,Junyi prerequisites,added
+P,345,360,identifying points 2,interpreting linear equations,Junyi prerequisites,added
+P,55,158,angles 2,congruent triangles 1,Junyi prerequisites,added
+P,525,158,parallel lines 2,congruent triangles 1,Junyi prerequisites,added
+P,98,158,basic concept of congruent triangles,congruent triangles 1,Junyi prerequisites,added
+P,235,237,division 0.5,division 1,Junyi prerequisites,added
+P,538,637,place value,rounding whole numbers,Junyi prerequisites,added
+P,706,140,solving quadratics by factoring 2,completing the square 2,Junyi prerequisites,added
+P,138,140,completing the square 1,completing the square 2,Junyi prerequisites,cycle
+P,389,41,linear equations 3,age word problems,Junyi prerequisites,added
+P,340,687,greatest common divisor,simplifying fractions,Junyi prerequisites,added
+P,22,687,adding fractions with common denominators,simplifying fractions,Junyi prerequisites,added
+P,259,687,equivalent fractions 2,simplifying fractions,Junyi prerequisites,cycle
+P,726,687,subtracting fractions with common denominators,simplifying fractions,Junyi prerequisites,added
+P,260,687,equivalent fractions conversion,simplifying fractions,Junyi prerequisites,cycle
+P,281,282,factoring difference of squares 2,factoring difference of squares 3,Junyi prerequisites,cycle
+P,140,569,completing the square 2,quadratic equation,Junyi prerequisites,added
+P,176,525,corresponding angles 2,parallel lines 2,Junyi prerequisites,added
+P,43,525,alternate exterior angles 2,parallel lines 2,Junyi prerequisites,added
+P,45,525,alternate interior angles 2,parallel lines 2,Junyi prerequisites,added
+P,639,525,same side exterior angles 2,parallel lines 2,Junyi prerequisites,added
+P,641,525,same side interior angles 2,parallel lines 2,Junyi prerequisites,added
+P,159,320,congruent triangles 2,geometry proofs 1,Junyi prerequisites,added
+P,73,621,area of triangles 1,recognizing rays lines and line segments,Junyi prerequisites,added
+P,68,621,area of a circle,recognizing rays lines and line segments,Junyi prerequisites,added
+P,406,413,matrix basic product,matrix row operation,Junyi prerequisites,added
+P,822,814,volume space,volume box nocover,Junyi prerequisites,added
+P,612,721,reading tables 2,statistical table and chart,Junyi prerequisites,cycle
+P,831,104,writing proportions,calculation of proportions,Junyi prerequisites,added
+P,597,104,ratio,calculation of proportions,Junyi prerequisites,added
+P,546,393,points lines and planes,lines plane vertical parallel,Junyi prerequisites,added
+P,469,308,multiplying fractions,fractions word problem,Junyi prerequisites,added
+P,743,742,systems of equations with elimination 0.5,systems of equations with elimination,Junyi prerequisites,added
+P,394,395,logarithms 1,logarithms 2,Junyi prerequisites,cycle
+P,444,445,multiplication 1.5,multiplication 2,Junyi prerequisites,added
+P,734,136,supplementary angles,complementary and supplementary angles,Junyi prerequisites,cycle
+P,137,136,complementary angles,complementary and supplementary angles,Junyi prerequisites,cycle
+P,421,136,measuring angles,complementary and supplementary angles,Junyi prerequisites,added
+P,11,481,adding and subtracting negative numbers,negative number word problems,Junyi prerequisites,added
+P,493,481,number line 3,negative number word problems,Junyi prerequisites,added
+P,201,481,definition opposite number,negative number word problems,Junyi prerequisites,added
+P,695,385,slope of a line,line graph intuition,Junyi prerequisites,added
+P,417,605,mean median and mode,reading bar charts 3,Junyi prerequisites,added
+P,650,640,segment addition,same side interior angles,Junyi prerequisites,added
+P,611,612,reading tables 1,reading tables 2,Junyi prerequisites,cycle
+P,240,233,division 2,divisibility intuition,Junyi prerequisites,added
+P,273,189,exponents 2,cube roots,Junyi prerequisites,added
+P,32,442,addition 2,multiplication 0.5,Junyi prerequisites,added
+P,197,16,decimals on the number line 2,adding decimals 0.5,Junyi prerequisites,added
+P,239,240,division 1.5,division 2,Junyi prerequisites,added
+P,128,515,comparing fractions 2,ordering fractions,Junyi prerequisites,added
+P,360,695,interpreting linear equations,slope of a line,Junyi prerequisites,cycle
+P,184,554,counting 2,probability 1,Junyi prerequisites,added
+P,723,9,subtracting decimals,adding and subtracting decimals word problems,Junyi prerequisites,added
+P,669,342,shaded areas,herons formula,Junyi prerequisites,added
+P,725,10,subtracting fractions,adding and subtracting fractions,Junyi prerequisites,added
+P,551,578,power rule,quotient rule,Junyi prerequisites,added
+P,711,578,special derivatives,quotient rule,Junyi prerequisites,cycle
+P,688,476,simplifying radicals,multiplying radicals,Junyi prerequisites,added
+P,310,266,functions 2,even and odd functions,Junyi prerequisites,added
+P,110,669,circles and arcs,shaded areas,Junyi prerequisites,added
+P,78,669,areas of circles and sectors,shaded areas,Junyi prerequisites,added
+P,442,443,multiplication 0.5,multiplication 1,Junyi prerequisites,added
+P,546,315,points lines and planes,geometric construction,Junyi prerequisites,added
+P,184,626,counting 2,regular number of columns,Junyi prerequisites,cycle
+P,556,97,properties of incenters,basic concept of circumcenter,Junyi prerequisites,added
+P,792,436,understanding decimals place value,millimeter and centimeter,Junyi prerequisites,added
+P,452,454,multiplication formula add,multiplication formula sub,Junyi prerequisites,cycle
+P,487,785,number line,understand coins,Junyi prerequisites,added
+P,536,528,perimeter of squares and rectangles,parts of circles,Junyi prerequisites,added
+P,374,375,l ml transform,l ml word problem,Junyi prerequisites,cycle
+P,510,398,one step inequalities,marking inequalities range on a number line,Junyi prerequisites,added
+P,88,460,arithmetic word problems,multiplying and dividing,Junyi prerequisites,added
+P,719,717,square roots 2,square root calculation 3,Junyi prerequisites,added
+P,38,142,advanced fraction,complex fraction,Junyi prerequisites,added
+P,495,486,number properties terminology 1,notation calculation type,Junyi prerequisites,added
+P,331,438,graphing points 2,moving points,Junyi prerequisites,added
+P,605,248,reading bar charts 3,draw a pie chart,Junyi prerequisites,added
+P,167,195,converting decimals to fractions 2,decimals distributive law of multiplication,Junyi prerequisites,added
+P,365,737,judging axis of symmetry,symmetry concept and application,Junyi prerequisites,added
+P,264,507,evaluating expressions 1,one step equation problems,Junyi prerequisites,added
+P,786,507,understand equivalent axiom,one step equation problems,Junyi prerequisites,added
+P,729,29,subtraction 3,adding subtracting no carry 3,Junyi prerequisites,added
+P,392,350,linear inequalities,inequality properties,Junyi prerequisites,added
+P,620,619,recognizing fractions 0.5,recognizing fractions,Junyi prerequisites,cycle
+P,32,196,addition 2,decimals on the number line 1,Junyi prerequisites,added
+P,637,636,rounding whole numbers,rounding numbers,Junyi prerequisites,added
+P,330,345,graphing points,identifying points 2,Junyi prerequisites,added
+P,805,522,vertex of a parabola,parabola intuition 3,Junyi prerequisites,cycle
+P,181,177,count numbers,count number to 100,Junyi prerequisites,added
+P,276,598,expressing ratios as fractions,ratio and the ratio of,Junyi prerequisites,added
+P,763,764,time word problem 4,time word problem 5,Junyi prerequisites,cycle
+P,552,323,prime factorization,get gcd and lcm,Junyi prerequisites,added
+P,632,631,represent by symbol subtrahend,represent by symbol multiplier,Junyi prerequisites,added
+P,447,456,multiplication 4,multiplication word problems,Junyi prerequisites,added
+P,446,456,multiplication 3,multiplication word problems,Junyi prerequisites,added
+P,274,275,exponents 3,exponents 4,Junyi prerequisites,cycle
+P,719,688,square roots 2,simplifying radicals,Junyi prerequisites,added
+P,582,688,radical multiplication and division,simplifying radicals,Junyi prerequisites,cycle
+P,168,530,converting decimals to percents,percentage word problems 1,Junyi prerequisites,added
+P,171,530,converting percents to decimals,percentage word problems 1,Junyi prerequisites,added
+P,567,211,pythagorean theorem 1,distance formula,Junyi prerequisites,added
+P,335,746,graphing systems of equations,systems of equations with substitution,Junyi prerequisites,added
+P,513,269,order of operations,exploring mean and median,Junyi prerequisites,added
+P,264,826,evaluating expressions 1,writing expressions 1,Junyi prerequisites,added
+P,513,726,order of operations,subtracting fractions with common denominators,Junyi prerequisites,added
+P,620,726,recognizing fractions 0.5,subtracting fractions with common denominators,Junyi prerequisites,cycle
+P,15,19,adding decimals,adding decimals 2,Junyi prerequisites,added
+P,387,330,linear equations 1,graphing points,Junyi prerequisites,added
+P,524,176,parallel lines 1,corresponding angles 2,Junyi prerequisites,added
+P,156,176,congruent angles,corresponding angles 2,Junyi prerequisites,added
+P,110,353,circles and arcs,inscribed angles 1,Junyi prerequisites,added
+P,584,353,radius angle,inscribed angles 1,Junyi prerequisites,added
+P,385,694,line graph intuition,slope intercept form,Junyi prerequisites,added
+P,699,694,solving for the x-intercept,slope intercept form,Junyi prerequisites,cycle
+P,603,607,reading bar charts 1,reading line charts 1,Junyi prerequisites,added
+P,425,650,measuring segments,segment addition,Junyi prerequisites,added
+P,157,650,congruent segments,segment addition,Junyi prerequisites,added
+P,32,89,addition 2,arithmetic word problems 1,Junyi prerequisites,added
+P,728,89,subtraction 2,arithmetic word problems 1,Junyi prerequisites,added
+P,468,280,multiplying expressions 1,factoring difference of squares 1,Junyi prerequisites,added
+P,475,280,multiplying polynomials,factoring difference of squares 1,Junyi prerequisites,added
+P,12,617,adding and subtracting polynomials,recognizing conic sections,Junyi prerequisites,added
+P,730,24,subtraction 4,adding subtracting carry 2,Junyi prerequisites,added
+P,731,24,subtraction and addition,adding subtracting carry 2,Junyi prerequisites,added
+P,649,70,sectors as fraction of circles 2,area of fans,Junyi prerequisites,added
+P,791,52,understanding comparing angle,angle rotation,Junyi prerequisites,added
+P,60,391,application of linear equations 1,linear equations word problems 2,Junyi prerequisites,added
+P,309,200,functions 1,define one function,Junyi prerequisites,cycle
+P,430,368,metric weight unit conversion,kg g unit transform,Junyi prerequisites,added
+P,159,615,congruent triangles 2,recognize graph zoom effect,Junyi prerequisites,added
+P,746,739,systems of equations with substitution,systems of equ substitution 1,Junyi prerequisites,cycle
+P,511,6,operations with negative numbers,add subtract negative fractions,Junyi prerequisites,added
+P,738,745,systems of equ elimination 1,systems of equations with elimination 3,Junyi prerequisites,added
+P,742,738,systems of equations with elimination,systems of equ elimination 1,Junyi prerequisites,added
+P,772,376,triangle types,large angle long edge,Junyi prerequisites,added
+P,19,614,adding decimals 2,recognize decimal percentile position,Junyi prerequisites,added
+P,682,263,simplify expressions w two var 1,eval expressions w two var,Junyi prerequisites,added
+P,402,414,matrix add zero negative,matrix submatrix,Junyi prerequisites,added
+P,646,62,scientific notation decimals,application of scientific notation,Junyi prerequisites,added
+P,376,602,large angle long edge,re graphics,Junyi prerequisites,added
+P,11,511,adding and subtracting negative numbers,operations with negative numbers,Junyi prerequisites,cycle
+P,401,408,matrix add sub 3,matrix mul scalar,Junyi prerequisites,added
+P,87,668,arithmetic series 1,sequences word problems,Junyi prerequisites,added
+P,486,824,notation calculation type,word problem formula translate,Junyi prerequisites,added
+P,159,778,congruent triangles 2,triangles similar nature,Junyi prerequisites,added
+P,615,778,recognize graph zoom effect,triangles similar nature,Junyi prerequisites,added
+P,541,778,planar graph resizing,triangles similar nature,Junyi prerequisites,added
+P,702,351,solving linear inequalities,inequality symbol word problems,Junyi prerequisites,added
+P,468,225,multiplying expressions 1,dividing polynomials 1,Junyi prerequisites,added
+P,475,225,multiplying polynomials,dividing polynomials 1,Junyi prerequisites,added
+P,618,225,recognizing factoring,dividing polynomials 1,Junyi prerequisites,added
+P,650,175,segment addition,corresponding angles,Junyi prerequisites,added
+P,730,724,subtraction 4,subtracting decimals 0.5,Junyi prerequisites,added
+P,15,724,adding decimals,subtracting decimals 0.5,Junyi prerequisites,cycle
+P,232,145,divisibility 0.5,composite numbers,Junyi prerequisites,added
+P,234,145,divisibility tests,composite numbers,Junyi prerequisites,added
+P,13,567,adding and subtracting radicals,pythagorean theorem 1,Junyi prerequisites,added
+P,638,524,same side exterior angles,parallel lines 1,Junyi prerequisites,added
+P,640,524,same side interior angles,parallel lines 1,Junyi prerequisites,added
+P,42,524,alternate exterior angles,parallel lines 1,Junyi prerequisites,added
+P,44,524,alternate interior angles,parallel lines 1,Junyi prerequisites,added
+P,175,524,corresponding angles,parallel lines 1,Junyi prerequisites,added
+P,239,244,division 1.5,division word problems 1,Junyi prerequisites,added
+P,78,817,areas of circles and sectors,volume of cylinders,Junyi prerequisites,added
+P,105,548,calculations using similar shapes,polygon similarity,Junyi prerequisites,cycle
+P,475,451,multiplying polynomials,multiplication formula 1,Junyi prerequisites,added
+P,72,818,area of squares and rectangles,volume of rectangular boxes,Junyi prerequisites,added
+P,811,818,volume and cc,volume of rectangular boxes,Junyi prerequisites,added
+P,451,452,multiplication formula 1,multiplication formula add,Junyi prerequisites,cycle
+P,369,366,kg g unit transform2,kg g arithmatic,Junyi prerequisites,added
+P,299,457,fraction word problems 1,multiplicative problems,Junyi prerequisites,added
+P,298,457,fraction of one step to unknow formula,multiplicative problems,Junyi prerequisites,added
+P,34,15,addition 4,adding decimals,Junyi prerequisites,added
+P,16,15,adding decimals 0.5,adding decimals,Junyi prerequisites,cycle
+P,616,15,recognize num less than 10000,adding decimals,Junyi prerequisites,added
+P,445,446,multiplication 2,multiplication 3,Junyi prerequisites,added
+P,552,231,prime factorization,divisibility,Junyi prerequisites,added
+P,780,781,trigonometry 0.5,trigonometry 1,Junyi prerequisites,cycle
+P,446,447,multiplication 3,multiplication 4,Junyi prerequisites,added
+P,265,387,evaluating expressions 2,linear equations 1,Junyi prerequisites,added
+P,115,387,combining like terms 2,linear equations 1,Junyi prerequisites,added
+P,390,698,linear equations 4,solving for a variable,Junyi prerequisites,added
+P,335,697,graphing systems of equations,solutions to systems of equations,Junyi prerequisites,added
+P,607,543,reading line charts 1,plotting the line of best fit,Junyi prerequisites,added
+P,718,719,square roots,square roots 2,Junyi prerequisites,cycle
+P,148,719,computing law with power,square roots 2,Junyi prerequisites,cycle
+P,723,492,subtracting decimals,number line 2,Junyi prerequisites,added
+P,285,287,factoring polynomials 2,factoring polynomials by grouping 1,Junyi prerequisites,added
+P,580,579,radians to degrees,radians and degrees,Junyi prerequisites,added
+P,170,306,converting mixed numbers and improper fractions,fractions on the number line 2,Junyi prerequisites,added
+P,807,49,vertical angles,angle addition postulate,Junyi prerequisites,added
+P,159,580,congruent triangles 2,radians to degrees,Junyi prerequisites,added
+P,726,725,subtracting fractions with common denominators,subtracting fractions,Junyi prerequisites,cycle
+P,687,725,simplifying fractions,subtracting fractions,Junyi prerequisites,cycle
+P,253,255,equation of a circle 1,equation of a hyperbola,Junyi prerequisites,added
+P,469,799,multiplying fractions,units,Junyi prerequisites,added
+P,142,799,complex fraction,units,Junyi prerequisites,added
+P,90,88,arithmetic word problems 2,arithmetic word problems,Junyi prerequisites,cycle
+P,686,754,simplifying expressions with exponents,the four arithmetic exponentially,Junyi prerequisites,added
+P,682,684,simplify expressions w two var 1,simplify expressions w two var 3,Junyi prerequisites,added
+P,406,415,matrix basic product,matrix transpose,Junyi prerequisites,added
+P,417,591,mean median and mode,range quarter case chart,Junyi prerequisites,added
+P,182,651,count one by one 1,separation and union,Junyi prerequisites,added
+P,598,94,ratio and the ratio of,baseline compareline,Junyi prerequisites,added
+P,642,94,scale,baseline compareline,Junyi prerequisites,added
+P,224,229,dividing polynomials,dividing polynomials 5,Junyi prerequisites,added
+P,826,40,writing expressions 1,age problems new,Junyi prerequisites,added
+P,55,81,angles 2,areas of trapezoids,Junyi prerequisites,added
+P,584,111,radius angle,circumferential angle,Junyi prerequisites,added
+P,794,194,understanding moving the decimal,decimal two steps,Junyi prerequisites,added
+P,756,437,time terminology,morning afternoon night,Junyi prerequisites,added
+P,5,1,absolute values meaning,absolute value add sub,Junyi prerequisites,added
+P,636,65,rounding numbers,approximate number,Junyi prerequisites,added
+P,546,523,points lines and planes,parallel and perpendicular,Junyi prerequisites,added
+P,778,75,triangles similar nature,area relationship larger narrow graph,Junyi prerequisites,added
+P,722,732,subtract of positive negative fraction,subtraction of vary denominator fraction,Junyi prerequisites,added
+P,466,794,multiplying decimals,understanding moving the decimal,Junyi prerequisites,cycle
+P,636,262,rounding numbers,estimation with decimals,Junyi prerequisites,added
+P,65,262,approximate number,estimation with decimals,Junyi prerequisites,added
+P,447,466,multiplication 4,multiplying decimals,Junyi prerequisites,added
+P,357,466,integers multiply decimals,multiplying decimals,Junyi prerequisites,added
+P,467,468,multiplying expressions 0.5,multiplying expressions 1,Junyi prerequisites,cycle
+P,161,310,constant function and a fuction,functions 2,Junyi prerequisites,added
+P,49,772,angle addition postulate,triangle types,Junyi prerequisites,added
+P,569,383,quadratic equation,limits 1,Junyi prerequisites,added
+P,339,383,graphs of sine and cosine,limits 1,Junyi prerequisites,added
+P,363,383,inverse trig functions,limits 1,Junyi prerequisites,added
+P,779,383,trig identities 1,limits 1,Junyi prerequisites,added
+P,553,552,prime numbers,prime factorization,Junyi prerequisites,added
+P,145,552,composite numbers,prime factorization,Junyi prerequisites,cycle
+P,274,647,exponents 3,scientific notation intuition,Junyi prerequisites,added
+P,271,647,exponent rules,scientific notation intuition,Junyi prerequisites,added
+P,767,50,triangle angles 1,angle bisector theorem,Junyi prerequisites,added
+P,30,644,adding vectors,scaling vectors,Junyi prerequisites,cycle
+P,378,313,least common multiple,gcd and lcm word problems,Junyi prerequisites,added
+P,340,313,greatest common divisor,gcd and lcm word problems,Junyi prerequisites,added
+P,225,224,dividing polynomials 1,dividing polynomials,Junyi prerequisites,cycle
+P,430,788,metric weight unit conversion,understand length unit,Junyi prerequisites,added
+P,793,788,understanding km,understand length unit,Junyi prerequisites,added
+P,493,517,number line 3,ordering negative numbers,Junyi prerequisites,added
+P,12,467,adding and subtracting polynomials,multiplying expressions 0.5,Junyi prerequisites,added
+P,335,336,graphing systems of equations,graphing systems of inequalities,Junyi prerequisites,added
+P,325,336,graphing inequalities 2,graphing systems of inequalities,Junyi prerequisites,added
+P,833,834,z scores 2,z scores 3,Junyi prerequisites,cycle
+P,134,633,comparison between numbers within ten,representing numbers,Junyi prerequisites,added
+P,504,633,number within fifty,representing numbers,Junyi prerequisites,added
+P,233,234,divisibility intuition,divisibility tests,Junyi prerequisites,added
+P,385,545,line graph intuition,point slope form,Junyi prerequisites,added
+P,741,747,systems of equations,systems of equations word problems,Junyi prerequisites,cycle
+P,551,108,power rule,chain rule 1,Junyi prerequisites,cycle
+P,711,108,special derivatives,chain rule 1,Junyi prerequisites,cycle
+P,221,303,dividing fractions,fractions cut and copy 1,Junyi prerequisites,added
+P,805,329,vertex of a parabola,graphing parabolas 2,Junyi prerequisites,added
+P,468,284,multiplying expressions 1,factoring polynomials 1,Junyi prerequisites,added
+P,475,284,multiplying polynomials,factoring polynomials 1,Junyi prerequisites,added
+P,783,339,trigonometry 2,graphs of sine and cosine,Junyi prerequisites,cycle
+P,389,484,linear equations 3,new definitions 1,Junyi prerequisites,added
+P,513,67,order of operations,area 1,Junyi prerequisites,added
+P,347,204,independent probability,dependent probability,Junyi prerequisites,added
+P,383,384,limits 1,limits 2,Junyi prerequisites,cycle
+P,487,32,number line,addition 2,Junyi prerequisites,added
+P,31,32,addition 1,addition 2,Junyi prerequisites,cycle
+P,177,32,count number to 100,addition 2,Junyi prerequisites,added
+P,785,32,understand coins,addition 2,Junyi prerequisites,added
+P,494,32,number line 4,addition 2,Junyi prerequisites,added
+P,14,32,adding and subtracting within 20,addition 2,Junyi prerequisites,cycle
+P,31,727,addition 1,subtraction 1,Junyi prerequisites,cycle
+P,524,641,parallel lines 1,same side interior angles 2,Junyi prerequisites,added
+P,156,641,congruent angles,same side interior angles 2,Junyi prerequisites,added
+P,781,782,trigonometry 1,trigonometry 1.5,Junyi prerequisites,cycle
+P,803,270,variance,exploring standard deviation 1,Junyi prerequisites,cycle
+P,206,711,derivatives 1,special derivatives,Junyi prerequisites,cycle
+P,558,513,properties of numbers 2,order of operations,Junyi prerequisites,added
+P,495,513,number properties terminology 1,order of operations,Junyi prerequisites,added
+P,212,513,distributive property,order of operations,Junyi prerequisites,added
+P,486,513,notation calculation type,order of operations,Junyi prerequisites,cycle
+P,159,773,congruent triangles 2,triangles congruent nature aas,Junyi prerequisites,added
+P,376,771,large angle long edge,triangle length of side,Junyi prerequisites,added
+P,389,701,linear equations 3,solving linear equations,Junyi prerequisites,added
+P,676,99,similar triangles 2,basic concept of similar shapes,Junyi prerequisites,added
+P,794,823,understanding moving the decimal,volume unit conversion,Junyi prerequisites,added
+P,259,203,equivalent fractions 2,denominator comparison,Junyi prerequisites,added
+P,760,762,time word problem 1,time word problem 3,Junyi prerequisites,added
+P,750,760,telling time 2,time word problem 1,Junyi prerequisites,added
+P,89,760,arithmetic word problems 1,time word problem 1,Junyi prerequisites,added
+P,116,682,combining like terms with two variables,simplify expressions w two var 1,Junyi prerequisites,added
+P,513,534,order of operations,perimeter of combined shapes,Junyi prerequisites,added
+P,795,534,understanding square rectangular,perimeter of combined shapes,Junyi prerequisites,added
+P,430,793,metric weight unit conversion,understanding km,Junyi prerequisites,added
+P,10,722,adding and subtracting fractions,subtract of positive negative fraction,Junyi prerequisites,cycle
+P,159,774,congruent triangles 2,triangles congruent nature asa,Junyi prerequisites,added
+P,831,597,writing proportions,ratio,Junyi prerequisites,cycle
+P,831,597,writing proportions,ratio,Junyi prerequisites,cycle
+P,159,777,congruent triangles 2,triangles congruent nature sss,Junyi prerequisites,added
+P,80,811,areas of rhombi,volume and cc,Junyi prerequisites,added
+P,513,109,order of operations,chickens and rabbits questions,Junyi prerequisites,added
+P,159,775,congruent triangles 2,triangles congruent nature rhs,Junyi prerequisites,added
+P,629,632,represent by symbol addend,represent by symbol subtrahend,Junyi prerequisites,added
+P,468,618,multiplying expressions 1,recognizing factoring,Junyi prerequisites,added
+P,645,646,scientific notation,scientific notation decimals,Junyi prerequisites,cycle
+P,22,299,adding fractions with common denominators,fraction word problems 1,Junyi prerequisites,added
+P,726,299,subtracting fractions with common denominators,fraction word problems 1,Junyi prerequisites,added
+P,513,22,order of operations,adding fractions with common denominators,Junyi prerequisites,added
+P,620,22,recognizing fractions 0.5,adding fractions with common denominators,Junyi prerequisites,added
+P,310,247,functions 2,domain of a function,Junyi prerequisites,added
+P,246,247,domain and range 0.5,domain of a function,Junyi prerequisites,cycle
+P,389,309,linear equations 3,functions 1,Junyi prerequisites,added
+P,461,212,multiplying and dividing negative numbers,distributive property,Junyi prerequisites,added
+P,136,807,complementary and supplementary angles,vertical angles,Junyi prerequisites,added
+P,579,797,radians and degrees,unit circle,Junyi prerequisites,added
+P,443,444,multiplication 1,multiplication 1.5,Junyi prerequisites,added
+P,222,223,dividing fractions 0.5,dividing fractions word problems,Junyi prerequisites,added
+P,300,223,fractional division life problem,dividing fractions word problems,Junyi prerequisites,added
+P,385,544,line graph intuition,plugging in values,Junyi prerequisites,added
+P,284,707,factoring polynomials 1,solving quadratics by taking the square root,Junyi prerequisites,added
+P,513,830,order of operations,writing fractions 1,Junyi prerequisites,added
+P,375,373,l ml word problem,l ml time div,Junyi prerequisites,added
+P,756,192,time terminology,date and weekday,Junyi prerequisites,added
+P,273,271,exponents 2,exponent rules,Junyi prerequisites,added
+P,621,546,recognizing rays lines and line segments,points lines and planes,Junyi prerequisites,cycle
+P,687,276,simplifying fractions,expressing ratios as fractions,Junyi prerequisites,added
+P,461,557,multiplying and dividing negative numbers,properties of numbers 1,Junyi prerequisites,added
+P,216,217,dividing decimals 0.5,dividing decimals 1,Junyi prerequisites,added
+P,243,217,division 4,dividing decimals 1,Junyi prerequisites,added
+P,168,399,converting decimals to percents,markup and commission word problems,Junyi prerequisites,added
+P,171,399,converting percents to decimals,markup and commission word problems,Junyi prerequisites,added
+P,803,720,variance,standard deviation,Junyi prerequisites,cycle
+P,513,258,order of operations,equivalent fractions,Junyi prerequisites,added
+P,620,258,recognizing fractions 0.5,equivalent fractions,Junyi prerequisites,added
+P,707,138,solving quadratics by taking the square root,completing the square 1,Junyi prerequisites,added
+P,705,138,solving quadratics by factoring,completing the square 1,Junyi prerequisites,added
+P,567,780,pythagorean theorem 1,trigonometry 0.5,Junyi prerequisites,added
+P,579,780,radians and degrees,trigonometry 0.5,Junyi prerequisites,added
+P,647,645,scientific notation intuition,scientific notation,Junyi prerequisites,cycle
+P,53,137,angle types,complementary angles,Junyi prerequisites,added
+P,273,718,exponents 2,square roots,Junyi prerequisites,added
+P,520,521,parabola intuition 1,parabola intuition 2,Junyi prerequisites,cycle
+P,621,157,recognizing rays lines and line segments,congruent segments,Junyi prerequisites,added
+P,425,435,measuring segments,midpoint of a segment,Junyi prerequisites,added
+P,157,435,congruent segments,midpoint of a segment,Junyi prerequisites,added
+P,71,78,area of parallelograms,areas of circles and sectors,Junyi prerequisites,added
+P,650,44,segment addition,alternate interior angles,Junyi prerequisites,added
+P,159,202,congruent triangles 2,degrees to radians,Junyi prerequisites,cycle
+P,612,603,reading tables 2,reading bar charts 1,Junyi prerequisites,added
+P,721,603,statistical table and chart,reading bar charts 1,Junyi prerequisites,added
+P,387,30,linear equations 1,adding vectors,Junyi prerequisites,added
+P,748,750,telling time,telling time 2,Junyi prerequisites,added
+P,687,127,simplifying fractions,comparing fractions 1,Junyi prerequisites,added
+P,621,421,recognizing rays lines and line segments,measuring angles,Junyi prerequisites,added
+P,155,159,congruency postulates,congruent triangles 2,Junyi prerequisites,added
+P,621,425,recognizing rays lines and line segments,measuring segments,Junyi prerequisites,added
+P,675,93,similar triangles 1,axis of symmetry,Junyi prerequisites,added
+P,417,92,mean median and mode,average word problems,Junyi prerequisites,added
+P,445,242,multiplication 2,division 3,Junyi prerequisites,added
+P,240,242,division 2,division 3,Junyi prerequisites,added
+P,110,584,circles and arcs,radius angle,Junyi prerequisites,added
+P,436,426,millimeter and centimeter,meters and centimeters,Junyi prerequisites,added
+P,415,412,matrix transpose,matrix row echelon,Junyi prerequisites,added
+P,528,784,parts of circles,understand circle,Junyi prerequisites,cycle
+P,413,416,matrix row operation,matrix triangular and symmetric,Junyi prerequisites,added
+P,282,289,factoring difference of squares 3,factorization by add sub square,Junyi prerequisites,added
+P,600,599,ratio money,ratio discount,Junyi prerequisites,added
+P,576,150,quadrilateral angles,concepts related to kite,Junyi prerequisites,cycle
+P,88,448,arithmetic word problems,multiplication and division order,Junyi prerequisites,added
+P,460,448,multiplying and dividing,multiplication and division order,Junyi prerequisites,added
+P,576,151,quadrilateral angles,concepts related to parallelogram,Junyi prerequisites,cycle
+P,727,506,subtraction 1,one more one less,Junyi prerequisites,added
+P,32,506,addition 2,one more one less,Junyi prerequisites,cycle
+P,761,763,time word problem 2,time word problem 4,Junyi prerequisites,added
+P,299,298,fraction word problems 1,fraction of one step to unknow formula,Junyi prerequisites,cycle
+P,360,338,interpreting linear equations,graphs of linear equations,Junyi prerequisites,cycle
+P,772,768,triangle types,triangle angles sum,Junyi prerequisites,added
+P,714,798,speed applying,unit conversion rate,Junyi prerequisites,added
+P,308,38,fractions word problem,advanced fraction,Junyi prerequisites,added
+P,72,736,area of squares and rectangles,surface area of rectangular boxes,Junyi prerequisites,added
+P,67,77,area 1,area unit cm square,Junyi prerequisites,cycle
+P,546,809,points lines and planes,vertical concepts,Junyi prerequisites,added
+P,389,208,linear equations 3,direct and inverse variation,Junyi prerequisites,added
+P,55,577,angles 2,quadrilateral types,Junyi prerequisites,added
+P,55,71,angles 2,area of parallelograms,Junyi prerequisites,cycle
+P,168,209,converting decimals to percents,discount tax and tip word problems,Junyi prerequisites,added
+P,171,209,converting percents to decimals,discount tax and tip word problems,Junyi prerequisites,added
+P,12,8,adding and subtracting polynomials,adding and subtracting complex numbers,Junyi prerequisites,added
+P,753,8,the complex plane,adding and subtracting complex numbers,Junyi prerequisites,added
+P,327,805,graphing parabolas 0.5,vertex of a parabola,Junyi prerequisites,added
+P,138,805,completing the square 1,vertex of a parabola,Junyi prerequisites,added
+P,274,394,exponents 3,logarithms 1,Junyi prerequisites,added
+P,235,236,division 0.5,division 0.9,Junyi prerequisites,added
+P,831,564,writing proportions,proportions inner outer product,Junyi prerequisites,added
+P,376,74,large angle long edge,area of triangular shapes,Junyi prerequisites,added
+P,602,74,re graphics,area of triangular shapes,Junyi prerequisites,added
+P,110,550,circles and arcs,position relation between circle point,Junyi prerequisites,added
+P,405,404,matrix basic percentage,matrix basic distance,Junyi prerequisites,added
+P,719,685,square roots 2,simplify the root type,Junyi prerequisites,added

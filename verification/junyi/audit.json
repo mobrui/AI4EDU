@@ -1,0 +1,20 @@
+{
+  "dataset": "junyi",
+  "raw": 25925992,
+  "reasons": {
+    "ok": 25924553,
+    "duplicate": 1439
+  },
+  "unique_rid": 25924553,
+  "students": 247606,
+  "items": 722,
+  "skills": 835,
+  "observed_skills": 722,
+  "time_null": 1287,
+  "positives": 21462235,
+  "cutoffs": [
+    1410956524728040,
+    1416212789789420
+  ],
+  "seconds": 29.96576714515686
+}

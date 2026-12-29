@@ -1,0 +1,276 @@
+{
+  "nodes": [
+    "K489",
+    "K490",
+    "K491",
+    "K492",
+    "K493",
+    "K494",
+    "K511",
+    "K517",
+    "K161",
+    "K200",
+    "K208",
+    "K246",
+    "K247",
+    "K266",
+    "K309",
+    "K310",
+    "K311",
+    "K364",
+    "K484",
+    "K485",
+    "K570",
+    "K571",
+    "K572",
+    "K573",
+    "K589",
+    "K670",
+    "K4",
+    "K8",
+    "K143",
+    "K214",
+    "K346",
+    "K464",
+    "K703",
+    "K753",
+    "K253",
+    "K254"
+  ],
+  "edges": [
+    [
+      "K489",
+      "K490",
+      {
+        "weight": 1.0,
+        "description": "P: extending decimal placement to 0.7",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K490",
+      "K491",
+      {
+        "weight": 1.0,
+        "description": "S: same decimal placement to 0.7",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K492",
+      "K493",
+      {
+        "weight": 1.0,
+        "description": "P: extending number placement to 3",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K493",
+      "K494",
+      {
+        "weight": 1.0,
+        "description": "P: extending number placement to 4",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K511",
+      "K517",
+      {
+        "weight": 1.0,
+        "description": "P: operations support ordering negatives",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K161",
+      "K200",
+      {
+        "weight": 1.0,
+        "description": "P: constant function supports defining functions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K200",
+      "K309",
+      {
+        "weight": 1.0,
+        "description": "P: defining functions precedes function concepts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K208",
+      "K309",
+      {
+        "weight": 1.0,
+        "description": "P: variation supports function concepts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K246",
+      "K247",
+      {
+        "weight": 1.0,
+        "description": "P: introductory domain range precedes domain",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K247",
+      "K589",
+      {
+        "weight": 1.0,
+        "description": "S: domain and range are paired concepts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K266",
+      "K309",
+      {
+        "weight": 1.0,
+        "description": "P: even odd functions build on function concepts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K309",
+      "K310",
+      {
+        "weight": 1.0,
+        "description": "P: functions 1 precedes functions 2",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K310",
+      "K311",
+      {
+        "weight": 1.0,
+        "description": "P: functions 2 precedes functions 3",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K311",
+      "K670",
+      {
+        "weight": 1.0,
+        "description": "P: transformations build on function analysis",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K311",
+      "K364",
+      {
+        "weight": 1.0,
+        "description": "P: inverses build on function analysis",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K484",
+      "K485",
+      {
+        "weight": 1.0,
+        "description": "P: new definitions 1 precedes new definitions 2",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K570",
+      "K571",
+      {
+        "weight": 1.0,
+        "description": "P: quadratic concept precedes graphing",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K571",
+      "K572",
+      {
+        "weight": 1.0,
+        "description": "P: graphing precedes max min finding",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K572",
+      "K573",
+      {
+        "weight": 1.0,
+        "description": "P: max min precedes word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K4",
+      "K143",
+      {
+        "weight": 1.0,
+        "description": "P: modulus supports polar form intuition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K4",
+      "K753",
+      {
+        "weight": 1.0,
+        "description": "S: complex plane and modulus both geometric",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K8",
+      "K464",
+      {
+        "weight": 1.0,
+        "description": "P: addition precedes multiplication of complex numbers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K143",
+      "K753",
+      {
+        "weight": 1.0,
+        "description": "P: polar intuition supports complex plane",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K214",
+      "K464",
+      {
+        "weight": 1.0,
+        "description": "P: multiplication precedes division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K346",
+      "K464",
+      {
+        "weight": 1.0,
+        "description": "P: powers of i support multiplication",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K253",
+      "K254",
+      {
+        "weight": 1.0,
+        "description": "P: circle equation 1 precedes circle equation 2",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

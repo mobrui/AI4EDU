@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK413: matrix row operation [vectors-matrix]\nK414: matrix submatrix [vectors-matrix]\nK415: matrix transpose [vectors-matrix]\nK416: matrix triangular and symmetric [vectors-matrix]\nK644: scaling vectors [vectors-matrix]\nK804: vector add sub two [vectors-matrix]\nK49: angle addition postulate [segments-and-angles]\nK53: angle types [segments-and-angles]\nK136: complementary and supplementary angles [segments-and-angles]\nK137: complementary angles [segments-and-angles]\nK157: congruent segments [segments-and-angles]\nK268: exploring angle pairs 1 [segments-and-angles]\nK397: make a line by ruler and compasses [segments-and-angles]\nK420: measuring and comparing angles [segments-and-angles]\nK421: measuring angles [segments-and-angles]\nK425: measuring segments [segments-and-angles]\nK433: midpoint coordinates [segments-and-angles]\nK435: midpoint of a segment [segments-and-angles]\nK546: points lines and planes [segments-and-angles]\nK621: recognizing rays lines and line segments [segments-and-angles]\nK650: segment addition [segments-and-angles]\nK734: supplementary angles [segments-and-angles]\nK807: vertical angles [segments-and-angles]\nK808: vertical angles 2 [segments-and-angles]\nK202: degrees to radians [trigonometry]\nK339: graphs of sine and cosine [trigonometry]\nK363: inverse trig functions [trigonometry]\nK568: pythagorean theorem 2 [trigonometry]\nK579: radians and degrees [trigonometry]\nK580: radians to degrees [trigonometry]\nK779: trig identities 1 [trigonometry]\nK780: trigonometry 0.5 [trigonometry]\nK781: trigonometry 1 [trigonometry]\nK782: trigonometry 1.5 [trigonometry]\nK783: trigonometry 2 [trigonometry]\nK797: unit circle [trigonometry]\nK14: adding and subtracting within 20 [addition-subtraction]\nK24: adding subtracting carry 2 [addition-subtraction]\nK25: adding subtracting carry 3 [addition-subtraction]\nK29: adding subtracting no carry 3 [addition-subtraction]\nK31: addition 1 [addition-subtraction]\nK32: addition 2 [addition-subtraction]\nK33: addition 3 [addition-subtraction]\nK34: addition 4 [addition-subtraction]\nK37: addition within 20 [addition-subtraction]"
+      }
+    ]
+  },
+  "response": {
+    "id": "ffaf226a-f133-4463-bc8e-388bc54dd353",
+    "created": 1797207349,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 643,
+      "completion_tokens": 548,
+      "total_tokens": 1191,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 643
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K413: Elementary row operations transforming a matrix into equivalent forms.\nK414: Rectangular array obtained by deleting rows and columns.\nK415: Matrix formed by swapping rows and columns.\nK416: Matrices with zero entries above/below diagonal or mirror symmetry.\nK644: Multiplying a vector by a scalar changing magnitude.\nK804: Adding or subtracting two vectors componentwise.\nK49: Angles combine additively when interiors do not overlap.\nK53: Classification of angles as acute, right, obtuse, straight.\nK136: Angle pairs summing to 90 or 180 degrees.\nK137: Two angles whose measures sum to 90 degrees.\nK157: Segments having equal length.\nK268: Identifying relationships among adjacent, vertical, complementary angle pairs.\nK397: Constructing a straight line using ruler and compass.\nK420: Determining and comparing angle measures using tools.\nK421: Determining angle size in degrees with a protractor.\nK425: Determining segment lengths using a ruler.\nK433: Coordinates of the point halfway between endpoints.\nK435: Point dividing a segment into two equal parts.\nK546: Undefined terms forming foundations of Euclidean geometry.\nK621: Identifying rays, lines, and line segments geometrically.\nK650: Lengths of adjacent segments sum to whole.\nK734: Two angles whose measures sum to 180 degrees.\nK807: Opposite angles formed by intersecting lines are equal.\nK808: Identifying and applying equal opposite angles at intersections.\nK202: Converting angle measures from degrees into radians.\nK339: Plotting periodic sine and cosine curves on axes.\nK363: Functions returning angles from trigonometric ratio values.\nK568: Right triangle side relation: legs squared sum hypotenuse squared.\nK579: Converting between radian and degree angle measures.\nK580: Converting angle measures from radians into degrees.\nK779: Equations equating trigonometric expressions, provable for all angles.\nK780: Introductory trigonometric ratios and basic angle relationships.\nK781: Foundational trigonometry: ratios, angles, and simple applications.\nK782: Intermediate trigonometry including identities and triangle applications.\nK783: Advanced trigonometry covering identities, equations, and graphs.\nK797: Circle of radius one defining trigonometric functions.\nK14: Adding and subtracting numbers with sums within twenty.\nK24: Two-digit addition and subtraction requiring carrying or borrowing.\nK25: Three-digit addition and subtraction requiring carrying or borrowing.\nK29: Three-digit addition and subtraction without carrying or borrowing.\nK31: Basic single-digit addition facts.\nK32: Addition involving two-digit numbers.\nK33: Addition involving three-digit numbers.\nK34: Addition involving larger multi-digit numbers.\nK37: Addition facts with sums up to twenty."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

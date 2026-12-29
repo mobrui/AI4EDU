@@ -1,0 +1,298 @@
+{
+  "nodes": [
+    "K51",
+    "K66",
+    "K70",
+    "K111",
+    "K317",
+    "K353",
+    "K354",
+    "K355",
+    "K535",
+    "K550",
+    "K584",
+    "K585",
+    "K648",
+    "K649",
+    "K98",
+    "K155",
+    "K158",
+    "K159",
+    "K319",
+    "K320",
+    "K321",
+    "K322",
+    "K418",
+    "K541",
+    "K547",
+    "K773",
+    "K774",
+    "K775",
+    "K776",
+    "K777",
+    "K42",
+    "K43",
+    "K44",
+    "K45",
+    "K156",
+    "K175",
+    "K176",
+    "K524",
+    "K525",
+    "K526"
+  ],
+  "edges": [
+    [
+      "K66",
+      "K70",
+      {
+        "weight": 1.0,
+        "description": "P: arc length and sector area prerequisite for fan area",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K66",
+      "K535",
+      {
+        "weight": 1.0,
+        "description": "P: sector area prerequisite for sector perimeter",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K66",
+      "K648",
+      {
+        "weight": 1.0,
+        "description": "P: sector area prerequisite for sector fractions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K111",
+      "K317",
+      {
+        "weight": 1.0,
+        "description": "P: circle concepts prerequisite for inscribed angles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K111",
+      "K353",
+      {
+        "weight": 1.0,
+        "description": "P: circumferential angle prerequisite for inscribed angle theorems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K353",
+      "K354",
+      {
+        "weight": 1.0,
+        "description": "P: first level prerequisite for second level",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K354",
+      "K355",
+      {
+        "weight": 1.0,
+        "description": "P: second level prerequisite for third level",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K584",
+      "K585",
+      {
+        "weight": 1.0,
+        "description": "P: radius angle prerequisite for percentage form",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K648",
+      "K649",
+      {
+        "weight": 1.0,
+        "description": "P: first level prerequisite for second level",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K98",
+      "K155",
+      {
+        "weight": 1.0,
+        "description": "P: basic concept prerequisite for congruency postulates",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K155",
+      "K158",
+      {
+        "weight": 1.0,
+        "description": "P: postulates prerequisite for congruent triangle problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K155",
+      "K773",
+      {
+        "weight": 1.0,
+        "description": "P: postulates prerequisite for AAS criterion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K155",
+      "K774",
+      {
+        "weight": 1.0,
+        "description": "P: postulates prerequisite for ASA criterion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K155",
+      "K775",
+      {
+        "weight": 1.0,
+        "description": "P: postulates prerequisite for RHS criterion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K155",
+      "K776",
+      {
+        "weight": 1.0,
+        "description": "P: postulates prerequisite for SAS criterion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K155",
+      "K777",
+      {
+        "weight": 1.0,
+        "description": "P: postulates prerequisite for SSS criterion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K158",
+      "K159",
+      {
+        "weight": 1.0,
+        "description": "P: first level prerequisite for proving triangles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K319",
+      "K320",
+      {
+        "weight": 1.0,
+        "description": "P: identifying congruence prerequisite for proofs",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K320",
+      "K322",
+      {
+        "weight": 1.0,
+        "description": "P: proof structure prerequisite for formal proofs",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K320",
+      "K321",
+      {
+        "weight": 1.0,
+        "description": "P: basic proofs prerequisite for advanced proofs",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K418",
+      "K541",
+      {
+        "weight": 1.0,
+        "description": "P: congruent figures prerequisite for resizing",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K773",
+      "K774",
+      {
+        "weight": 1.0,
+        "description": "S: both triangle congruence criteria",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K776",
+      "K777",
+      {
+        "weight": 1.0,
+        "description": "S: both triangle congruence criteria",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K42",
+      "K43",
+      {
+        "weight": 2.0,
+        "description": "S: alternate exterior angle pair topics\nP: identification prerequisite for applying relationships",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K44",
+      "K45",
+      {
+        "weight": 2.0,
+        "description": "S: alternate interior angle pair topics\nP: identification prerequisite for applying relationships",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K175",
+      "K176",
+      {
+        "weight": 1.0,
+        "description": "P: identification prerequisite for applying relationships",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K524",
+      "K525",
+      {
+        "weight": 1.0,
+        "description": "P: basic properties prerequisite for applying properties",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K525",
+      "K526",
+      {
+        "weight": 1.0,
+        "description": "P: parallel properties prerequisite for proportional segments",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

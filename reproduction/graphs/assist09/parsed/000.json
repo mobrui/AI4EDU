@@ -1,0 +1,188 @@
+{
+  "nodes": [
+    "K0",
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "K5",
+    "K6",
+    "K7",
+    "K8",
+    "K9",
+    "K11",
+    "K12",
+    "K14",
+    "K67",
+    "K30",
+    "K44",
+    "K48",
+    "K75",
+    "K117",
+    "K13"
+  ],
+  "edges": [
+    [
+      "K0",
+      "K9",
+      {
+        "weight": 1.0,
+        "description": "P: Median needed to construct box and whisker plot",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K0",
+      "K11",
+      {
+        "weight": 1.0,
+        "description": "P: Range needed to construct box and whisker plot",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K2",
+      "K6",
+      {
+        "weight": 1.0,
+        "description": "S: Histogram and table both organize data",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K4",
+      "K117",
+      {
+        "weight": 1.0,
+        "description": "P: Scatter plot requires interpreting coordinate graphs",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K5",
+      "K9",
+      {
+        "weight": 1.0,
+        "description": "P: Median found by ordering stem and leaf data",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K5",
+      "K11",
+      {
+        "weight": 1.0,
+        "description": "P: Range found from stem and leaf extremes",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K8",
+      "K9",
+      {
+        "weight": 1.0,
+        "description": "P: Mean and median both measure central tendency",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K8",
+      "K11",
+      {
+        "weight": 1.0,
+        "description": "S: Mean and range both summarize data sets",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K9",
+      "K11",
+      {
+        "weight": 1.0,
+        "description": "S: Median and range both describe data spread and center",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K12",
+      "K14",
+      {
+        "weight": 1.0,
+        "description": "P: Counting methods compute single event probability",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K12",
+      "K13",
+      {
+        "weight": 1.0,
+        "description": "P: Counting methods compute two event probability",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K14",
+      "K13",
+      {
+        "weight": 1.0,
+        "description": "P: Single event probability precedes two event probability",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K14",
+      "K67",
+      {
+        "weight": 1.0,
+        "description": "P: Probability concept underlies single event probability",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K67",
+      "K13",
+      {
+        "weight": 1.0,
+        "description": "P: Probability concept underlies two event probability",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K30",
+      "K75",
+      {
+        "weight": 1.0,
+        "description": "P: Converting fractions decimals percents precedes percents",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K44",
+      "K75",
+      {
+        "weight": 1.0,
+        "description": "P: Percents concept underlies percent of",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K44",
+      "K48",
+      {
+        "weight": 1.0,
+        "description": "S: Percent of and finding percents both compute percentages",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K48",
+      "K75",
+      {
+        "weight": 1.0,
+        "description": "P: Percents concept underlies finding percents",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

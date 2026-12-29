@@ -1,0 +1,9 @@
+{
+ "dataset": "assist09",
+ "n": 123,
+ "supported": 108,
+ "eligible": 1200,
+ "sample": 100,
+ "split": "train",
+ "difficulty_split": "kt"
+}

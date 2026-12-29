@@ -1,0 +1,23 @@
+{
+  "ds": "junyi",
+  "tag": "06",
+  "rounds": 100,
+  "seed": 2026,
+  "upstream_pop": false,
+  "device": "cpu",
+  "steps": 5,
+  "p_edges": 1063,
+  "s_edges": 240,
+  "supported": 663,
+  "torch": "2.4.0+cu121",
+  "sha256": {
+    "reproduction\\kt\\junyi\\final\\trained_model.pt": "df5c52d69dd4abb0dbada924fa5080a8127f052e2a01643b3661a27115cd50c5",
+    "improve\\expanded\\graphs\\junyi\\prerequisite2.json": "aac7a270724ac8aca038b637c3bd9e69039b1f28400577b07e852f1b4e3e2a43",
+    "improve\\expanded\\graphs\\junyi\\similarity.json": "f424c2101da315442525aa6a8c155ba73000dde25deb0191a207bbe9c0faa012",
+    "improve\\junyi.json": "d84b0a6000310776166fffeafae2c1a24cc24f161ebaea632c4536b3d1f23323",
+    "reproduction\\inputs\\junyi\\concept_difficulty.json": "080613b461b56a97658640b6dcc9f599595060d73bee847d5fa571521dca8176",
+    "reproduction\\inputs\\junyi\\bank.json": "19f9db662541c1178836e2c6f49bc4684a48d3b1ce94c06e550d4b06a2bfee5d",
+    "reproduction\\inputs\\junyi\\supported.json": "8e6509345fc082d823d9c372c1abb6e4b4dfde4677fbd14d30d2af273890f738",
+    "reproduction\\inputs\\junyi\\history.json": "9bfba362757048983383af875feabd4e44679e4c660487963e6a34d55b1b32fa"
+  }
+}

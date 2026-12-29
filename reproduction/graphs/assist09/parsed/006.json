@@ -1,0 +1,159 @@
+{
+  "nodes": [
+    "K4",
+    "K6",
+    "K58",
+    "K71",
+    "K76",
+    "K98",
+    "K103",
+    "K104",
+    "K105",
+    "K106",
+    "K107",
+    "K108",
+    "K109",
+    "K111",
+    "K113",
+    "K114",
+    "K117",
+    "K122"
+  ],
+  "edges": [
+    [
+      "K4",
+      "K117",
+      {
+        "weight": 1.0,
+        "description": "P: scatter plots support interpreting coordinate graphs",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K58",
+      "K105",
+      {
+        "weight": 1.0,
+        "description": "P: pattern finding underlies recognizing linear pattern",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K58",
+      "K113",
+      {
+        "weight": 1.0,
+        "description": "P: pattern finding underlies recognizing quadratic pattern",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K71",
+      "K104",
+      {
+        "weight": 1.0,
+        "description": "S: both select or derive modeling equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K76",
+      "K107",
+      {
+        "weight": 1.0,
+        "description": "P: rate concept underlies slope from situation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K98",
+      "K114",
+      {
+        "weight": 1.0,
+        "description": "P: equation solving underlies solving systems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K103",
+      "K109",
+      {
+        "weight": 1.0,
+        "description": "P: slope from pairs enables writing equation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K103",
+      "K106",
+      {
+        "weight": 1.0,
+        "description": "S: both derive linear equations from data",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K104",
+      "K107",
+      {
+        "weight": 1.0,
+        "description": "P: slope from situation enables writing equation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K105",
+      "K107",
+      {
+        "weight": 1.0,
+        "description": "S: both concern constant rate of change",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K106",
+      "K117",
+      {
+        "weight": 1.0,
+        "description": "P: interpreting graphs enables writing equation from graph",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K108",
+      "K109",
+      {
+        "weight": 1.0,
+        "description": "S: both compute slope from linear data",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K109",
+      "K111",
+      {
+        "weight": 1.0,
+        "description": "S: both use coordinate pair computations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K114",
+      "K122",
+      {
+        "weight": 1.0,
+        "description": "P: graphing method solves linear systems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K117",
+      "K122",
+      {
+        "weight": 1.0,
+        "description": "P: interpreting graphs enables solving by graphing",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

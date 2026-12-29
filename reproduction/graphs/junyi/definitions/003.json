@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK118: common factor advance [polynomials]\nK224: dividing polynomials [polynomials]\nK225: dividing polynomials 1 [polynomials]\nK226: dividing polynomials 2 [polynomials]\nK227: dividing polynomials 3 [polynomials]\nK228: dividing polynomials 4 [polynomials]\nK229: dividing polynomials 5 [polynomials]\nK230: dividing polynomials 6 [polynomials]\nK280: factoring difference of squares 1 [polynomials]\nK281: factoring difference of squares 2 [polynomials]\nK282: factoring difference of squares 3 [polynomials]\nK283: factoring difference of squares 4 [polynomials]\nK284: factoring polynomials 1 [polynomials]\nK285: factoring polynomials 2 [polynomials]\nK286: factoring polynomials 3 [polynomials]\nK287: factoring polynomials by grouping 1 [polynomials]\nK288: factoring polynomials with two variables [polynomials]\nK289: factorization by add sub square [polynomials]\nK451: multiplication formula 1 [polynomials]\nK452: multiplication formula add [polynomials]\nK453: multiplication formula minus [polynomials]\nK454: multiplication formula sub [polynomials]\nK467: multiplying expressions 0.5 [polynomials]\nK468: multiplying expressions 1 [polynomials]\nK475: multiplying polynomials [polynomials]\nK549: polynomial concept and proper noun [polynomials]\nK618: recognizing factoring [polynomials]\nK211: distance formula [pythagorean-theorem]\nK434: midpoint formula [pythagorean-theorem]\nK566: pythagorean thaorem application [pythagorean-theorem]\nK567: pythagorean theorem 1 [pythagorean-theorem]\nK712: special right triangles [pythagorean-theorem]\nK119: common factors of a polynomial 1 [quadtratics]\nK120: common factors of a polynomial 2 [quadtratics]\nK138: completing the square 1 [quadtratics]\nK139: completing the square 1 new [quadtratics]\nK140: completing the square 2 [quadtratics]\nK141: completing the square 2 new [quadtratics]\nK277: expressions with unknown variables [quadtratics]\nK278: expressions with unknown variables 2 [quadtratics]\nK290: factorization quadratic polynomial [quadtratics]\nK327: graphing parabolas 0.5 [quadtratics]\nK328: graphing parabolas 1 [quadtratics]\nK329: graphing parabolas 2 [quadtratics]\nK569: quadratic equation [quadtratics]"
+      }
+    ]
+  },
+  "response": {
+    "id": "498ae02f-da69-41e7-9771-5dbcc4559691",
+    "created": 1797207346,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 641,
+      "completion_tokens": 495,
+      "total_tokens": 1136,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 641
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K118: Factoring out a shared monomial from polynomial expressions.\nK224: Dividing one polynomial by another polynomial.\nK225: Dividing polynomials, introductory difficulty level one.\nK226: Dividing polynomials, difficulty level two.\nK227: Dividing polynomials, difficulty level three.\nK228: Dividing polynomials, difficulty level four.\nK229: Dividing polynomials, difficulty level five.\nK230: Dividing polynomials, difficulty level six.\nK280: Factoring difference of squares, difficulty level one.\nK281: Factoring difference of squares, difficulty level two.\nK282: Factoring difference of squares, difficulty level three.\nK283: Factoring difference of squares, difficulty level four.\nK284: Factoring polynomials, difficulty level one.\nK285: Factoring polynomials, difficulty level two.\nK286: Factoring polynomials, difficulty level three.\nK287: Factoring four-term polynomials by grouping pairs.\nK288: Factoring polynomials containing two variables.\nK289: Factoring by adding and subtracting a square.\nK451: Applying a multiplication formula, level one.\nK452: Multiplication formula for a sum.\nK453: Multiplication formula for a difference.\nK454: Multiplication formula for subtraction.\nK467: Multiplying simple expressions, introductory half level.\nK468: Multiplying expressions, difficulty level one.\nK475: Multiplying polynomial expressions together.\nK549: Identifying polynomials and related terminology.\nK618: Recognizing which expressions can be factored.\nK211: Computing distance between points using the distance formula.\nK434: Computing midpoint between two points.\nK566: Applying the Pythagorean theorem to solve problems.\nK567: Pythagorean theorem, difficulty level one.\nK712: Using side ratios of special right triangles.\nK119: Factoring common factors from polynomials, level one.\nK120: Factoring common factors from polynomials, level two.\nK138: Completing the square, difficulty level one.\nK139: Completing the square, level one, revised version.\nK140: Completing the square, difficulty level two.\nK141: Completing the square, level two, revised version.\nK277: Manipulating expressions containing unknown variables.\nK278: Manipulating expressions with unknown variables, level two.\nK290: Factoring quadratic polynomial expressions.\nK327: Graphing parabolas, introductory half level.\nK328: Graphing parabolas, difficulty level one.\nK329: Graphing parabolas, difficulty level two.\nK569: Solving quadratic equations."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

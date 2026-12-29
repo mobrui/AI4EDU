@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 4500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Audit the following educational knowledge graph. The index may contain reversed, missing or weak relationships. Use mathematical reasoning to build a corrected graph connecting only the supplied concepts. Consider ALL nodes, including those lacking any edges. Add high confidence direct links even when omitted. Return ONLY lines in these two formats with integer IDs and strength (1-10).\nA requires B ; 9\nA similar B ; 8\nMeaning: B needs to be learned BEFORE A. For example if 9005 is percent discount and 9008 is percentage of a number, output '9005 requires 9008 ; 9'. If 9002 is basic linear equations and 9003 is systems, '9003 requires 9002 ; 9'. Check every direction. No cycles. Prefer one or two DIRECT requirements per dependent skill (unless foundational). Skip implausible links. Also give one or two distinct close similarity links per node when justified by content, not necessarily at identical levels. Avoid generic topic-only links and duplicate lines. Do not force unrelated matches.\nNodes:\n54 angles 1\n55 angles 2\n92 average word problems\n97 basic concept of circumcenter\n100 basic concepts of probability 1\n101 basic concepts of probability 2\n103 calculating averages advanced\n121 common form for life\n152 conditional statements 2\n153 conditional statements and truth value\n163 converse inverse and contrapositive\n183 counting 1\n184 counting 2\n185 creating bar charts 1\n186 creating box and whisker plots\n204 dependent probability\n248 draw a pie chart\n250 empirical rule\n269 exploring mean and median\n270 exploring standard deviation 1\n347 independent probability\n376 large angle long edge\n396 logical arguments deductive reasoning\n417 mean median and mode\n479 narrative and opposite narrative\n480 nature of isosceles triangle\n529 percentage concept\n537 permutations 1\n542 planting problems\n543 plotting the line of best fit\n554 probability 1\n590 range of triangle sides 2\n591 range quarter case chart\n603 reading bar charts 1\n604 reading bar charts 2\n605 reading bar charts 3\n607 reading line charts 1\n608 reading pictographs 1\n609 reading pictographs 2\n610 reading stem and leaf plots\n611 reading tables 1\n612 reading tables 2\n704 solving problems with picture graphs 1\n710 sort-groups-by-count 1\n720 standard deviation\n721 statistical table and chart\n767 triangle angles 1\n768 triangle angles sum\n769 triangle central core concept\n770 triangle inequality theorem\n771 triangle length of side\n772 triangle types\n796 ungroup median\n803 variance\n832 z scores 1\n833 z scores 2\n834 z scores 3\nGraphRAG undirected index candidates (pair, relation description; infer the right direction yourself):\n54 - 55 P: classifying angles prerequisite for angle relationships\n54 - 55 P: angle classification precedes angle relationships\n768 - 767 P: angle sum enables finding missing angles\n770 - 590 P: triangle inequality determines possible side lengths\n769 - 771 P: core properties enable side length calculation\n769 - 772 P: core properties support triangle classification\n480 - 772 P: isosceles properties support classification\n376 - 767 S: both relate triangle angles and sides\n152 - 153 P: compound conditionals enable truth values\n153 - 163 P: truth values support converse inverse contrapositive\n153 - 396 P: truth values support deductive arguments\n479 - 163 S: negation relates to contrapositive formation\n100 - 101 P: basic probability precedes probability rules\n183 - 184 P: enumeration precedes counting principles\n184 - 537 P: counting principles support permutations\n184 - 542 P: counting principles support planting problems\n101 - 554 P: probability rules support favorable over total\n101 - 204 P: probability rules support dependent events\n101 - 347 P: probability rules support independent events\n204 - 347 S: both compute event probabilities\n92 - 103 P: arithmetic mean precedes advanced averages\n417 - 269 P: computing measures enables comparing mean median\n270 - 250 P: standard deviation supports empirical rule\n417 - 270 P: central measures support standard deviation\n529 - 248 P: percentage concept supports pie charts\n185 - 603 S: creating and reading bar charts\n603 - 604 P: simple charts precede grouped charts\n604 - 605 P: grouped charts precede complex charts\n186 - 591 P: box plots support quartile interpretation\n543 - 121 S: both interpret statistical forms\n603 - 604 P: simple bar charts precede grouped bar charts\n604 - 605 P: grouped bar charts precede complex scaled charts\n608 - 609 P: simple pictographs precede varied symbol values\n611 - 612 P: simple tables precede multi-column tables\n608 - 704 P: pictographs support picture graph problems\n609 - 704 P: pictograph interpretation supports picture graphs\n611 - 721 P: table reading supports statistical tables\n612 - 721 P: multi-column tables support statistical charts\n720 - 803 S: standard deviation and variance closely related\n803 - 720 P: variance underlies standard deviation computation\n720 - 832 P: standard deviation supports z-score calculation\n803 - 832 P: variance supports z-score calculation\n832 - 833 P: basic z-scores precede comparing distributions\n833 - 834 P: comparing z-scores precedes applying them\n796 - 720 P: median supports interpreting spread"
+      }
+    ]
+  },
+  "response": {
+    "id": "85f2ee52-1cbb-4ad7-9ad3-76555ef013b0",
+    "created": 1797207508,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 1147,
+      "completion_tokens": 607,
+      "total_tokens": 1754,
+      "prompt_tokens_details": {
+        "cached_tokens": 896
+      },
+      "prompt_cache_hit_tokens": 896,
+      "prompt_cache_miss_tokens": 251
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "54 requires 55 ; 8\n55 similar 54 ; 8\n768 requires 767 ; 9\n767 requires 768 ; 8\n770 requires 590 ; 9\n590 requires 770 ; 8\n769 requires 771 ; 8\n769 requires 772 ; 8\n480 requires 772 ; 8\n772 similar 480 ; 7\n376 similar 767 ; 6\n152 requires 153 ; 8\n153 requires 163 ; 8\n153 requires 396 ; 8\n479 similar 163 ; 7\n100 requires 101 ; 9\n101 requires 554 ; 8\n101 requires 204 ; 8\n101 requires 347 ; 8\n204 similar 347 ; 8\n92 requires 103 ; 8\n417 requires 269 ; 8\n270 requires 250 ; 8\n417 requires 270 ; 7\n529 requires 248 ; 8\n185 similar 603 ; 8\n603 requires 604 ; 8\n604 requires 605 ; 8\n186 requires 591 ; 8\n543 similar 121 ; 7\n608 requires 609 ; 8\n611 requires 612 ; 8\n608 requires 704 ; 8\n609 requires 704 ; 8\n611 requires 721 ; 8\n612 requires 721 ; 8\n720 similar 803 ; 9\n803 requires 720 ; 9\n720 requires 832 ; 8\n803 requires 832 ; 7\n832 requires 833 ; 8\n833 requires 834 ; 8\n796 requires 720 ; 7\n54 similar 767 ; 6\n55 similar 768 ; 6\n183 requires 184 ; 8\n184 requires 537 ; 8\n184 requires 542 ; 8\n100 similar 554 ; 7\n269 similar 417 ; 8\n603 similar 604 ; 8\n604 similar 605 ; 8\n608 similar 609 ; 8\n611 similar 612 ; 8\n832 similar 833 ; 8\n833 similar 834 ; 8\n767 similar 768 ; 8\n771 similar 769 ; 7\n772 similar 769 ; 7\n590 similar 770 ; 8\n248 similar 529 ; 7\n250 similar 270 ; 7\n103 similar 92 ; 7\n396 similar 153 ; 7\n163 similar 479 ; 7\n537 similar 184 ; 7\n542 similar 184 ; 7\n704 similar 608 ; 7\n704 similar 609 ; 7\n721 similar 611 ; 7\n721 similar 612 ; 7\n591 similar 186 ; 7\n121 similar 543 ; 7\n347 similar 204 ; 8\n554 similar 100 ; 7\n834 similar 833 ; 8"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

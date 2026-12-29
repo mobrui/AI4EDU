@@ -1,0 +1,9 @@
+{
+ "dataset": "junyi",
+ "n": 835,
+ "supported": 663,
+ "eligible": 45939,
+ "sample": 100,
+ "split": "train",
+ "difficulty_split": "kt"
+}

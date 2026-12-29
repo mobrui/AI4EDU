@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK313: gcd and lcm word problems [factors-multiples]\nK314: gcd of life [factors-multiples]\nK323: get gcd and lcm [factors-multiples]\nK340: greatest common divisor [factors-multiples]\nK377: lcm word problems [factors-multiples]\nK378: least common multiple [factors-multiples]\nK379: least common multiple and greatest common divisor word problems [factors-multiples]\nK552: prime factorization [factors-multiples]\nK553: prime numbers [factors-multiples]\nK671: short divide gcf and lcm [factors-multiples]\nK755: the fundamental theorem of arithmetic [factors-multiples]\nK10: adding and subtracting fractions [fractions]\nK21: adding fractions [fractions]\nK22: adding fractions with common denominators [fractions]\nK27: adding subtracting mixed numbers 0.5 [fractions]\nK28: adding subtracting mixed numbers 1 [fractions]\nK35: addition of vary denominator fraction [fractions]\nK38: advanced fraction [fractions]\nK127: comparing fractions 1 [fractions]\nK128: comparing fractions 2 [fractions]\nK129: comparing improper fractions and mixed numbers [fractions]\nK142: complex fraction [fractions]\nK166: converting decimals to fractions 1 [fractions]\nK167: converting decimals to fractions 2 [fractions]\nK169: converting fractions to decimals [fractions]\nK170: converting mixed numbers and improper fractions [fractions]\nK199: decomposing fractions [fractions]\nK203: denominator comparison [fractions]\nK221: dividing fractions [fractions]\nK222: dividing fractions 0.5 [fractions]\nK223: dividing fractions word problems [fractions]\nK252: equal parts of circles and rectangles [fractions]\nK258: equivalent fractions [fractions]\nK259: equivalent fractions 2 [fractions]\nK260: equivalent fractions conversion [fractions]\nK291: filling rectangles with same-sized squares [fractions]\nK297: fraction integer [fractions]\nK298: fraction of one step to unknow formula [fractions]\nK299: fraction word problems 1 [fractions]\nK300: fractional division life problem [fractions]\nK303: fractions cut and copy 1 [fractions]\nK304: fractions cut and copy 2 [fractions]\nK305: fractions on the number line 1 [fractions]\nK306: fractions on the number line 2 [fractions]\nK307: fractions on the number line 3 [fractions]"
+      }
+    ]
+  },
+  "response": {
+    "id": "543671e9-2787-4e49-847d-06d60b131ca9",
+    "created": 1797207350,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 613,
+      "completion_tokens": 491,
+      "total_tokens": 1104,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 613
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K313: Solve word problems using greatest common divisor or least common multiple.\nK314: Apply greatest common divisor to real-world sharing problems.\nK323: Compute greatest common divisor and least common multiple of numbers.\nK340: Largest positive integer dividing two or more numbers exactly.\nK377: Solve word problems requiring least common multiple.\nK378: Smallest positive multiple shared by two or more numbers.\nK379: Solve word problems using both LCM and GCD.\nK552: Express a number as product of prime factors.\nK553: Identify numbers greater than one with only two factors.\nK671: Find GCF and LCM using short division method.\nK755: Every integer factors uniquely into primes.\nK10: Add and subtract fractions with unlike denominators.\nK21: Add fractions with different denominators.\nK22: Add fractions sharing the same denominator.\nK27: Add and subtract mixed numbers, basic level.\nK28: Add and subtract mixed numbers, advanced level.\nK35: Add fractions having varying denominators.\nK38: Solve advanced fraction computation problems.\nK127: Compare fractions using visual or numeric reasoning.\nK128: Compare fractions with unlike denominators.\nK129: Compare improper fractions with mixed numbers.\nK142: Simplify fractions containing fractions in numerator or denominator.\nK166: Convert terminating decimals to fractions, basic.\nK167: Convert decimals to fractions, advanced cases.\nK169: Convert fractions to decimal representations.\nK170: Convert between mixed numbers and improper fractions.\nK199: Break fractions into sums of smaller fractions.\nK203: Compare denominators to order fractions.\nK221: Divide fractions by multiplying by reciprocal.\nK222: Divide fractions, introductory level.\nK223: Solve word problems involving fraction division.\nK252: Identify equal parts of circles and rectangles.\nK258: Recognize fractions equal in value.\nK259: Identify equivalent fractions, advanced level.\nK260: Convert fractions to equivalent forms.\nK291: Tile rectangles with same-sized squares.\nK297: Express whole numbers as fractions.\nK298: Solve one-step fraction equations for unknowns.\nK299: Solve basic fraction word problems.\nK300: Solve real-life problems involving fraction division.\nK303: Cut and copy fractions, basic level.\nK304: Cut and copy fractions, advanced level.\nK305: Locate fractions on number line, basic.\nK306: Locate fractions on number line, intermediate.\nK307: Locate fractions on number line, advanced."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

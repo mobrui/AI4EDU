@@ -1,0 +1,434 @@
+{
+  "nodes": [
+    "K524",
+    "K525",
+    "K526",
+    "K638",
+    "K639",
+    "K640",
+    "K641",
+    "K809",
+    "K56",
+    "K149",
+    "K150",
+    "K151",
+    "K318",
+    "K527",
+    "K556",
+    "K576",
+    "K577",
+    "K713",
+    "K766",
+    "K75",
+    "K76",
+    "K99",
+    "K105",
+    "K334",
+    "K548",
+    "K615",
+    "K675",
+    "K676",
+    "K677",
+    "K708",
+    "K709",
+    "K778",
+    "K93",
+    "K293",
+    "K365",
+    "K737",
+    "K46",
+    "K50",
+    "K54",
+    "K55",
+    "K97"
+  ],
+  "edges": [
+    [
+      "K524",
+      "K525",
+      {
+        "weight": 1.0,
+        "description": "P: basic properties prerequisite for applying",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K524",
+      "K526",
+      {
+        "weight": 1.0,
+        "description": "P: parallel line properties enable proportional segments",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K638",
+      "K639",
+      {
+        "weight": 1.0,
+        "description": "P: identification prerequisite for applying relationships",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K638",
+      "K640",
+      {
+        "weight": 1.0,
+        "description": "S: both identify angle pairs",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K638",
+      "K55",
+      {
+        "weight": 1.0,
+        "description": "P: angle relationships support angle pair identification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K639",
+      "K641",
+      {
+        "weight": 1.0,
+        "description": "S: both apply angle pair relationships",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K640",
+      "K641",
+      {
+        "weight": 1.0,
+        "description": "P: identification prerequisite for applying relationships",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K640",
+      "K55",
+      {
+        "weight": 1.0,
+        "description": "P: angle relationships support angle pair identification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K809",
+      "K54",
+      {
+        "weight": 1.0,
+        "description": "P: angle classification supports vertical angles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K809",
+      "K55",
+      {
+        "weight": 1.0,
+        "description": "P: angle relationships support vertical angles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K56",
+      "K576",
+      {
+        "weight": 1.0,
+        "description": "P: polygon angle sums support quadrilateral angles",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K149",
+      "K151",
+      {
+        "weight": 1.0,
+        "description": "S: both quadrilateral definitions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K149",
+      "K577",
+      {
+        "weight": 1.0,
+        "description": "P: rhombus properties support classification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K150",
+      "K151",
+      {
+        "weight": 1.0,
+        "description": "S: both quadrilateral definitions",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K150",
+      "K577",
+      {
+        "weight": 1.0,
+        "description": "P: kite properties support classification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K151",
+      "K527",
+      {
+        "weight": 1.0,
+        "description": "P: parallelogram definitions prerequisite for applications",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K151",
+      "K577",
+      {
+        "weight": 1.0,
+        "description": "P: parallelogram concept supports quadrilateral classification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K556",
+      "K50",
+      {
+        "weight": 1.0,
+        "description": "S: both triangle special line properties",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K576",
+      "K577",
+      {
+        "weight": 2.0,
+        "description": "P: quadrilateral angles support classification\nP: classifying quadrilaterals uses angle relationships",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K577",
+      "K766",
+      {
+        "weight": 1.0,
+        "description": "P: trapezoid properties support classification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K75",
+      "K99",
+      {
+        "weight": 1.0,
+        "description": "P: similarity concept underlies area ratios",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K75",
+      "K76",
+      {
+        "weight": 1.0,
+        "description": "S: graphical and numerical area ratios",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K76",
+      "K99",
+      {
+        "weight": 1.0,
+        "description": "P: similarity concept underlies area ratios",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K99",
+      "K105",
+      {
+        "weight": 1.0,
+        "description": "P: similar shapes concept enables length calculations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K99",
+      "K548",
+      {
+        "weight": 1.0,
+        "description": "P: foundational similarity supports polygon similarity",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K99",
+      "K334",
+      {
+        "weight": 1.0,
+        "description": "P: similarity concept enables graphing scaled figures",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K99",
+      "K615",
+      {
+        "weight": 1.0,
+        "description": "P: similarity concept enables zoom recognition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K334",
+      "K615",
+      {
+        "weight": 1.0,
+        "description": "S: both involve scaling figures",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K548",
+      "K675",
+      {
+        "weight": 1.0,
+        "description": "P: polygon similarity supports triangle similarity",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K675",
+      "K676",
+      {
+        "weight": 1.0,
+        "description": "P: identifying parts prerequisite for similarity criteria",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K675",
+      "K708",
+      {
+        "weight": 1.0,
+        "description": "P: proportionality identification enables side length computation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K675",
+      "K778",
+      {
+        "weight": 1.0,
+        "description": "P: equal angles proportional sides underlies corresponding parts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K676",
+      "K677",
+      {
+        "weight": 1.0,
+        "description": "P: applying criteria prerequisite for review",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K676",
+      "K708",
+      {
+        "weight": 1.0,
+        "description": "P: similarity criteria enable solving side lengths",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K676",
+      "K778",
+      {
+        "weight": 1.0,
+        "description": "P: proportional sides concept supports similarity criteria",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K677",
+      "K709",
+      {
+        "weight": 1.0,
+        "description": "P: review supports multi-step problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K708",
+      "K709",
+      {
+        "weight": 1.0,
+        "description": "P: single-step solving prerequisite for multi-step",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K93",
+      "K293",
+      {
+        "weight": 1.0,
+        "description": "P: symmetry axis concept enables calculation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K93",
+      "K365",
+      {
+        "weight": 1.0,
+        "description": "P: symmetry axis concept enables judging",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K93",
+      "K737",
+      {
+        "weight": 1.0,
+        "description": "P: symmetry axis concept enables application",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K293",
+      "K365",
+      {
+        "weight": 1.0,
+        "description": "S: both determine axis of symmetry",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K46",
+      "K97",
+      {
+        "weight": 1.0,
+        "description": "S: both right triangle special points",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K54",
+      "K55",
+      {
+        "weight": 1.0,
+        "description": "P: classifying angles prerequisite for angle relationships",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

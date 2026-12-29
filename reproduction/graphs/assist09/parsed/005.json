@@ -1,0 +1,186 @@
+{
+  "nodes": [
+    "K46",
+    "K56",
+    "K58",
+    "K69",
+    "K70",
+    "K71",
+    "K96",
+    "K97",
+    "K98",
+    "K99",
+    "K110",
+    "K112",
+    "K113",
+    "K114",
+    "K115",
+    "K116",
+    "K119",
+    "K120"
+  ],
+  "edges": [
+    [
+      "K46",
+      "K56",
+      {
+        "weight": 1.0,
+        "description": "P: exponents relate squares to roots",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K56",
+      "K120",
+      {
+        "weight": 2.0,
+        "description": "P: positive exponents use exponent rules\nP: exponent rules enable simplification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K56",
+      "K116",
+      {
+        "weight": 1.0,
+        "description": "P: exponents are polynomial components",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K58",
+      "K113",
+      {
+        "weight": 1.0,
+        "description": "P: pattern finding recognizes quadratic patterns",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K69",
+      "K110",
+      {
+        "weight": 2.0,
+        "description": "P: distributive property simplifies expressions\nP: distribution supports simplification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K69",
+      "K120",
+      {
+        "weight": 1.0,
+        "description": "S: both rewrite expressions to simpler form",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K70",
+      "K98",
+      {
+        "weight": 1.0,
+        "description": "P: basic solving precedes multi-step solving",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K70",
+      "K119",
+      {
+        "weight": 1.0,
+        "description": "S: both isolate unknowns via inverse operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K70",
+      "K71",
+      {
+        "weight": 1.0,
+        "description": "P: choosing equation precedes solving it",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K70",
+      "K114",
+      {
+        "weight": 1.0,
+        "description": "P: systems build on equation solving",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K96",
+      "K97",
+      {
+        "weight": 1.0,
+        "description": "P: positive reals precede all operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K98",
+      "K99",
+      {
+        "weight": 1.0,
+        "description": "P: two-step solving precedes multi-step",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K98",
+      "K119",
+      {
+        "weight": 1.0,
+        "description": "P: isolation underlies two-step solving",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K99",
+      "K119",
+      {
+        "weight": 1.0,
+        "description": "P: multi-step solving uses variable isolation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K112",
+      "K113",
+      {
+        "weight": 1.0,
+        "description": "P: factoring relates to quadratic patterns",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K112",
+      "K115",
+      {
+        "weight": 1.0,
+        "description": "P: factoring supports quadratic solving",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K112",
+      "K116",
+      {
+        "weight": 1.0,
+        "description": "P: polynomial parts support factoring",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K113",
+      "K115",
+      {
+        "weight": 2.0,
+        "description": "P: quadratic formula needs quadratic recognition\nP: recognizing quadratics precedes formula use",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

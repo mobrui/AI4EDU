@@ -1,0 +1,309 @@
+{
+  "nodes": [
+    "K198",
+    "K215",
+    "K216",
+    "K217",
+    "K218",
+    "K219",
+    "K220",
+    "K262",
+    "K343",
+    "K357",
+    "K358",
+    "K369",
+    "K426",
+    "K436",
+    "K441",
+    "K465",
+    "K466",
+    "K514",
+    "K538",
+    "K539",
+    "K540",
+    "K614",
+    "K625",
+    "K636",
+    "K637",
+    "K723",
+    "K724",
+    "K787",
+    "K788",
+    "K792",
+    "K793",
+    "K794",
+    "K825"
+  ],
+  "edges": [
+    [
+      "K198",
+      "K514",
+      {
+        "weight": 1.0,
+        "description": "S: similar decimal ordering and placement",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K198",
+      "K825",
+      {
+        "weight": 1.0,
+        "description": "P: decimal notation before number line placement",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K215",
+      "K217",
+      {
+        "weight": 1.0,
+        "description": "P: basic division before general decimal division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K215",
+      "K218",
+      {
+        "weight": 1.0,
+        "description": "P: simple division before complex division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K215",
+      "K216",
+      {
+        "weight": 1.0,
+        "description": "P: halving division before general division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K215",
+      "K219",
+      {
+        "weight": 1.0,
+        "description": "P: integer division before decimal division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K215",
+      "K794",
+      {
+        "weight": 1.0,
+        "description": "P: decimal point movement before decimal division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K219",
+      "K220",
+      {
+        "weight": 1.0,
+        "description": "S: similar integer to decimal division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K262",
+      "K723",
+      {
+        "weight": 1.0,
+        "description": "S: similar decimal operations estimation",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K357",
+      "K465",
+      {
+        "weight": 1.0,
+        "description": "S: similar integer decimal multiplication",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K357",
+      "K358",
+      {
+        "weight": 1.0,
+        "description": "S: additional practice same skill",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K369",
+      "K441",
+      {
+        "weight": 1.0,
+        "description": "S: similar unit conversion with decimals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K426",
+      "K788",
+      {
+        "weight": 1.0,
+        "description": "P: length units before meter centimeter conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K426",
+      "K436",
+      {
+        "weight": 1.0,
+        "description": "S: similar length unit conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K436",
+      "K441",
+      {
+        "weight": 1.0,
+        "description": "P: single unit before multiple unit conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K465",
+      "K466",
+      {
+        "weight": 1.0,
+        "description": "P: decimal by integer before decimal by decimal",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K466",
+      "K794",
+      {
+        "weight": 1.0,
+        "description": "P: decimal point movement before decimal multiplication",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K514",
+      "K538",
+      {
+        "weight": 1.0,
+        "description": "P: place value before ordering decimals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K538",
+      "K540",
+      {
+        "weight": 1.0,
+        "description": "P: digit values before place value concept",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K538",
+      "K614",
+      {
+        "weight": 1.0,
+        "description": "S: similar decimal digit position",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K538",
+      "K625",
+      {
+        "weight": 1.0,
+        "description": "P: place value before regrouping",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K539",
+      "K540",
+      {
+        "weight": 1.0,
+        "description": "S: similar place value large numbers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K539",
+      "K787",
+      {
+        "weight": 1.0,
+        "description": "P: place value before large number conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K540",
+      "K792",
+      {
+        "weight": 1.0,
+        "description": "P: place value concept before decimal place value",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K540",
+      "K636",
+      {
+        "weight": 1.0,
+        "description": "P: place value before rounding",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K614",
+      "K792",
+      {
+        "weight": 1.0,
+        "description": "P: decimal place value before digit position",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K625",
+      "K723",
+      {
+        "weight": 1.0,
+        "description": "P: regrouping before decimal subtraction",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K636",
+      "K637",
+      {
+        "weight": 1.0,
+        "description": "S: similar rounding numbers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K723",
+      "K724",
+      {
+        "weight": 1.0,
+        "description": "S: similar decimal subtraction",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K788",
+      "K793",
+      {
+        "weight": 1.0,
+        "description": "S: similar length unit understanding",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

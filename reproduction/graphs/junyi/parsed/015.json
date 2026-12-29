@@ -1,0 +1,361 @@
+{
+  "nodes": [
+    "K171",
+    "K209",
+    "K294",
+    "K399",
+    "K530",
+    "K531",
+    "K789",
+    "K83",
+    "K85",
+    "K86",
+    "K87",
+    "K626",
+    "K659",
+    "K660",
+    "K661",
+    "K662",
+    "K663",
+    "K664",
+    "K665",
+    "K666",
+    "K667",
+    "K652",
+    "K653",
+    "K654",
+    "K655",
+    "K668",
+    "K192",
+    "K437",
+    "K748",
+    "K749",
+    "K750",
+    "K751",
+    "K756",
+    "K757",
+    "K758",
+    "K759",
+    "K760",
+    "K761",
+    "K762",
+    "K763"
+  ],
+  "edges": [
+    [
+      "K171",
+      "K789",
+      {
+        "weight": 1.0,
+        "description": "S: both concern percentage concepts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K209",
+      "K294",
+      {
+        "weight": 1.0,
+        "description": "P: finding percentage precedes discount tax tip problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K294",
+      "K789",
+      {
+        "weight": 1.0,
+        "description": "P: understanding percentage precedes finding percentage",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K294",
+      "K530",
+      {
+        "weight": 1.0,
+        "description": "P: finding percentage precedes basic percentage problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K294",
+      "K399",
+      {
+        "weight": 1.0,
+        "description": "P: finding percentage precedes markup commission problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K530",
+      "K531",
+      {
+        "weight": 1.0,
+        "description": "P: basic percentage problems precede complex ones",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K83",
+      "K666",
+      {
+        "weight": 1.0,
+        "description": "P: arithmetic sequences precede arithmetic means",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K83",
+      "K652",
+      {
+        "weight": 1.0,
+        "description": "P: arithmetic means precede practice set one",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K85",
+      "K655",
+      {
+        "weight": 1.0,
+        "description": "P: level two precedes level three sequences",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K85",
+      "K86",
+      {
+        "weight": 1.0,
+        "description": "P: arithmetic sequences precede arithmetic series",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K86",
+      "K87",
+      {
+        "weight": 1.0,
+        "description": "P: introductory series precedes summing series",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K86",
+      "K668",
+      {
+        "weight": 1.0,
+        "description": "P: arithmetic series precedes sequence word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K626",
+      "K662",
+      {
+        "weight": 1.0,
+        "description": "S: both involve identifying patterns",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K659",
+      "K660",
+      {
+        "weight": 1.0,
+        "description": "P: sequence exam one precedes exam two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K660",
+      "K661",
+      {
+        "weight": 1.0,
+        "description": "P: sequence exam two precedes exam three",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K662",
+      "K663",
+      {
+        "weight": 1.0,
+        "description": "P: pattern set one precedes pattern set two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K664",
+      "K666",
+      {
+        "weight": 1.0,
+        "description": "P: basic sequences precede arithmetic sequences",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K664",
+      "K665",
+      {
+        "weight": 1.0,
+        "description": "P: understanding sequences set one precedes set two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K665",
+      "K667",
+      {
+        "weight": 1.0,
+        "description": "P: basic sequences precede arithmetic sequences",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K666",
+      "K654",
+      {
+        "weight": 1.0,
+        "description": "P: understanding arithmetic sequences precedes practice",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K666",
+      "K667",
+      {
+        "weight": 1.0,
+        "description": "P: arithmetic sequences set one precedes set two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K652",
+      "K653",
+      {
+        "weight": 1.0,
+        "description": "P: means practice set one precedes set two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K654",
+      "K655",
+      {
+        "weight": 1.0,
+        "description": "P: level one precedes level two sequences",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K192",
+      "K437",
+      {
+        "weight": 1.0,
+        "description": "S: both relate to time and calendar concepts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K437",
+      "K748",
+      {
+        "weight": 1.0,
+        "description": "P: day parts precede telling time",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K748",
+      "K756",
+      {
+        "weight": 1.0,
+        "description": "P: time terminology precedes telling time",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K748",
+      "K749",
+      {
+        "weight": 1.0,
+        "description": "P: telling time precedes half-hour intervals",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K749",
+      "K750",
+      {
+        "weight": 1.0,
+        "description": "P: half-hour precedes level two telling time",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K750",
+      "K751",
+      {
+        "weight": 1.0,
+        "description": "P: telling time precedes comparing times",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K757",
+      "K758",
+      {
+        "weight": 1.0,
+        "description": "P: time conversion set one precedes set two",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K758",
+      "K759",
+      {
+        "weight": 1.0,
+        "description": "P: time conversion set two precedes set three",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K759",
+      "K760",
+      {
+        "weight": 1.0,
+        "description": "P: time conversion precedes time word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K760",
+      "K761",
+      {
+        "weight": 1.0,
+        "description": "P: basic time problems precede moderate ones",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K761",
+      "K762",
+      {
+        "weight": 1.0,
+        "description": "P: moderate time problems precede multi-step ones",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K762",
+      "K763",
+      {
+        "weight": 1.0,
+        "description": "P: multi-step precedes comparison time problems",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK159: congruent triangles 2 [congruent-triangles]\nK319: geometry identification concept [congruent-triangles]\nK320: geometry proofs 1 [congruent-triangles]\nK321: geometry proofs 2 [congruent-triangles]\nK322: geometry proofs intro [congruent-triangles]\nK418: meaning congruent planar graph [congruent-triangles]\nK541: planar graph resizing [congruent-triangles]\nK547: polygon geometry characteristic [congruent-triangles]\nK773: triangles congruent nature aas [congruent-triangles]\nK774: triangles congruent nature asa [congruent-triangles]\nK775: triangles congruent nature rhs [congruent-triangles]\nK776: triangles congruent nature sas [congruent-triangles]\nK777: triangles congruent nature sss [congruent-triangles]\nK42: alternate exterior angles [parallel-and-perpendicular-lines]\nK43: alternate exterior angles 2 [parallel-and-perpendicular-lines]\nK44: alternate interior angles [parallel-and-perpendicular-lines]\nK45: alternate interior angles 2 [parallel-and-perpendicular-lines]\nK156: congruent angles [parallel-and-perpendicular-lines]\nK175: corresponding angles [parallel-and-perpendicular-lines]\nK176: corresponding angles 2 [parallel-and-perpendicular-lines]\nK524: parallel lines 1 [parallel-and-perpendicular-lines]\nK525: parallel lines 2 [parallel-and-perpendicular-lines]\nK526: parallel lines proportion [parallel-and-perpendicular-lines]\nK638: same side exterior angles [parallel-and-perpendicular-lines]\nK639: same side exterior angles 2 [parallel-and-perpendicular-lines]\nK640: same side interior angles [parallel-and-perpendicular-lines]\nK641: same side interior angles 2 [parallel-and-perpendicular-lines]\nK809: vertical concepts [parallel-and-perpendicular-lines]\nK56: angles of a polygon [quadrilaterals-and-polygons]\nK149: concepts related to diamond [quadrilaterals-and-polygons]\nK150: concepts related to kite [quadrilaterals-and-polygons]\nK151: concepts related to parallelogram [quadrilaterals-and-polygons]\nK318: geometry categorial proposition [quadrilaterals-and-polygons]\nK527: parallelogram concept and application [quadrilaterals-and-polygons]\nK556: properties of incenters [quadrilaterals-and-polygons]\nK576: quadrilateral angles [quadrilaterals-and-polygons]\nK577: quadrilateral types [quadrilaterals-and-polygons]\nK713: special triangle and quadrilateral concept [quadrilaterals-and-polygons]\nK766: trapezoid concept and application [quadrilaterals-and-polygons]\nK75: area relationship larger narrow graph [similar-triangle]\nK76: area relationship larger narrow num [similar-triangle]\nK99: basic concept of similar shapes [similar-triangle]\nK105: calculations using similar shapes [similar-triangle]\nK334: graphing scaling [similar-triangle]\nK548: polygon similarity [similar-triangle]"
+      }
+    ]
+  },
+  "response": {
+    "id": "b6f9fdf2-e6d7-4910-9ef6-8115d6d5169f",
+    "created": 1797207354,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 729,
+      "completion_tokens": 435,
+      "total_tokens": 1164,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 729
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K159: proving two triangles identical in shape and size.\nK319: identifying triangles as congruent from given information.\nK320: writing formal proofs involving congruent triangles.\nK321: advanced formal proofs using triangle congruence criteria.\nK322: introduction to formal geometry proof structure.\nK418: congruent planar figures have identical size and shape.\nK541: resizing planar figures while preserving congruence properties.\nK547: characteristic properties defining polygon geometry.\nK773: AAS criterion for triangle congruence.\nK774: ASA criterion for triangle congruence.\nK775: RHS criterion for right triangle congruence.\nK776: SAS criterion for triangle congruence.\nK777: SSS criterion for triangle congruence.\nK42: alternate exterior angle pair identification.\nK43: applying alternate exterior angle relationships.\nK44: alternate interior angle pair identification.\nK45: applying alternate interior angle relationships.\nK156: angles equal in measure.\nK175: corresponding angle pair identification.\nK176: applying corresponding angle relationships.\nK524: basic properties of parallel lines.\nK525: applying parallel line properties.\nK526: proportional segments from parallel lines.\nK638: same-side exterior angle pair identification.\nK639: applying same-side exterior angle relationships.\nK640: same-side interior angle pair identification.\nK641: applying same-side interior angle relationships.\nK809: vertical angle concepts and relationships.\nK56: interior and exterior angle sums of polygons.\nK149: properties and definitions of rhombus shapes.\nK150: properties and definitions of kite shapes.\nK151: properties and definitions of parallelograms.\nK318: categorical propositions about geometric figures.\nK527: parallelogram properties and their applications.\nK556: properties of triangle incenters.\nK576: angle relationships within quadrilaterals.\nK577: classifying types of quadrilaterals.\nK713: concepts of special triangles and quadrilaterals.\nK766: trapezoid properties and their applications.\nK75: area ratio between similar figures graphically.\nK76: area ratio between similar figures numerically.\nK99: foundational concept of similar shapes.\nK105: computing lengths using similar shapes.\nK334: graphing scaled figures.\nK548: similarity relationships among polygons."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

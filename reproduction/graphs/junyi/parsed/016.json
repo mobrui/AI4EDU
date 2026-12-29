@@ -1,0 +1,346 @@
+{
+  "nodes": [
+    "K761",
+    "K762",
+    "K763",
+    "K764",
+    "K147",
+    "K366",
+    "K367",
+    "K368",
+    "K371",
+    "K372",
+    "K373",
+    "K374",
+    "K375",
+    "K427",
+    "K428",
+    "K429",
+    "K430",
+    "K431",
+    "K432",
+    "K643",
+    "K107",
+    "K112",
+    "K160",
+    "K174",
+    "K249",
+    "K251",
+    "K267",
+    "K352",
+    "K382",
+    "K505",
+    "K635",
+    "K765",
+    "K108",
+    "K205",
+    "K206",
+    "K381",
+    "K383",
+    "K384",
+    "K551",
+    "K555",
+    "K578",
+    "K711",
+    "K71"
+  ],
+  "edges": [
+    [
+      "K761",
+      "K762",
+      {
+        "weight": 1.0,
+        "description": "P: moderate time problems precede multi-step problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K762",
+      "K763",
+      {
+        "weight": 1.0,
+        "description": "P: multi-step problems precede comparison problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K763",
+      "K764",
+      {
+        "weight": 1.0,
+        "description": "P: comparison problems precede advanced mixed problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K366",
+      "K368",
+      {
+        "weight": 1.0,
+        "description": "P: kg g arithmetic precedes unit conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K367",
+      "K368",
+      {
+        "weight": 1.0,
+        "description": "P: unit conversion precedes kg g time division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K368",
+      "K430",
+      {
+        "weight": 1.0,
+        "description": "S: both convert metric mass units",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K371",
+      "K427",
+      {
+        "weight": 1.0,
+        "description": "S: both convert metric length units",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K372",
+      "K374",
+      {
+        "weight": 1.0,
+        "description": "P: l ml arithmetic precedes unit conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K373",
+      "K374",
+      {
+        "weight": 1.0,
+        "description": "P: unit conversion precedes l ml time division",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K374",
+      "K375",
+      {
+        "weight": 1.0,
+        "description": "P: unit conversion precedes l ml word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K428",
+      "K429",
+      {
+        "weight": 1.0,
+        "description": "P: area unit comparison precedes area conversion",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K430",
+      "K431",
+      {
+        "weight": 1.0,
+        "description": "P: weight conversion precedes weight unit selection",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K431",
+      "K432",
+      {
+        "weight": 1.0,
+        "description": "P: weight unit selection precedes weight word problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K107",
+      "K382",
+      {
+        "weight": 1.0,
+        "description": "P: foundational life science precedes cell biology",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K107",
+      "K112",
+      {
+        "weight": 1.0,
+        "description": "S: both biology benchmark concepts",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K112",
+      "K382",
+      {
+        "weight": 1.0,
+        "description": "P: foundational life science precedes classification",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K249",
+      "K382",
+      {
+        "weight": 1.0,
+        "description": "P: foundational life science precedes ecology",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K249",
+      "K251",
+      {
+        "weight": 1.0,
+        "description": "S: ecology and environment closely related",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K267",
+      "K382",
+      {
+        "weight": 1.0,
+        "description": "P: foundational life science precedes evolution",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K352",
+      "K382",
+      {
+        "weight": 1.0,
+        "description": "P: foundational life science precedes inheritance",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K352",
+      "K635",
+      {
+        "weight": 1.0,
+        "description": "S: inheritance and reproduction closely related",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K382",
+      "K635",
+      {
+        "weight": 1.0,
+        "description": "P: foundational life science precedes reproduction",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K382",
+      "K505",
+      {
+        "weight": 1.0,
+        "description": "P: foundational life science precedes nutrition",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K108",
+      "K551",
+      {
+        "weight": 1.0,
+        "description": "P: power rule precedes chain rule",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K108",
+      "K555",
+      {
+        "weight": 1.0,
+        "description": "P: product rule precedes chain rule",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K205",
+      "K206",
+      {
+        "weight": 1.0,
+        "description": "P: derivative intuition precedes basic derivatives",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K206",
+      "K551",
+      {
+        "weight": 1.0,
+        "description": "P: basic derivatives precede power rule",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K206",
+      "K555",
+      {
+        "weight": 1.0,
+        "description": "P: basic derivatives precede product rule",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K206",
+      "K578",
+      {
+        "weight": 1.0,
+        "description": "P: basic derivatives precede quotient rule",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K206",
+      "K711",
+      {
+        "weight": 1.0,
+        "description": "P: basic derivatives precede special derivatives",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K206",
+      "K381",
+      {
+        "weight": 1.0,
+        "description": "P: basic derivatives precede L'Hôpital's rule",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K381",
+      "K384",
+      {
+        "weight": 1.0,
+        "description": "P: complex limits precede L'Hôpital's rule",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K383",
+      "K384",
+      {
+        "weight": 1.0,
+        "description": "P: basic limits precede complex limits",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

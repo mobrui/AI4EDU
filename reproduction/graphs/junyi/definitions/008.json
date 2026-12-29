@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK194: decimal two steps [decimals]\nK195: decimals distributive law of multiplication [decimals]\nK196: decimals on the number line 1 [decimals]\nK197: decimals on the number line 2 [decimals]\nK198: decimals on the number line 2 new [decimals]\nK215: dividing decimals [decimals]\nK216: dividing decimals 0.5 [decimals]\nK217: dividing decimals 1 [decimals]\nK218: dividing decimals 2 [decimals]\nK219: dividing decimals int to int 0.5 [decimals]\nK220: dividing decimals int to int 0.7 [decimals]\nK262: estimation with decimals [decimals]\nK343: hundred million adding and subtracting [decimals]\nK357: integers multiply decimals [decimals]\nK358: integers multiply decimals2 [decimals]\nK369: kg g unit transform2 [decimals]\nK426: meters and centimeters [decimals]\nK436: millimeter and centimeter [decimals]\nK441: multiple unit transate [decimals]\nK465: multiplying decimal integer [decimals]\nK466: multiplying decimals [decimals]\nK514: ordering decimals new [decimals]\nK538: place value [decimals]\nK539: place value big number [decimals]\nK540: place value concept [decimals]\nK614: recognize decimal percentile position [decimals]\nK625: regrouping decimals [decimals]\nK636: rounding numbers [decimals]\nK637: rounding whole numbers [decimals]\nK723: subtracting decimals [decimals]\nK724: subtracting decimals 0.5 [decimals]\nK787: understand large numbers and conversion [decimals]\nK788: understand length unit [decimals]\nK792: understanding decimals place value [decimals]\nK793: understanding km [decimals]\nK794: understanding moving the decimal [decimals]\nK825: writing and interpreting decimals [decimals]\nK59: application of gcd and lcm 1 [factors-multiples]\nK145: composite numbers [factors-multiples]\nK231: divisibility [factors-multiples]\nK232: divisibility 0.5 [factors-multiples]\nK233: divisibility intuition [factors-multiples]\nK234: divisibility tests [factors-multiples]\nK279: factor word problems [factors-multiples]\nK292: find gcd and lcm [factors-multiples]"
+      }
+    ]
+  },
+  "response": {
+    "id": "2420adb8-25a2-4511-a2c6-b94af9d93413",
+    "created": 1797207349,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 583,
+      "completion_tokens": 698,
+      "total_tokens": 1281,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 583
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K194: Solve decimal problems requiring two arithmetic operations. (8 words)\nK195: Apply distributive property when multiplying with decimals. (7 words)\nK196: Locate and plot decimals on a number line. (8 words)\nK197: Compare and order decimals using number line positions. (8 words)\nK198: Revised number line tasks for decimal placement and comparison. (9 words)\nK215: Divide numbers involving decimal dividends or divisors. (7 words)\nK216: Divide decimals by 0.5 using halving relationships. (8 words)\nK217: Basic decimal division with simple quotients. (6 words)\nK218: More complex decimal division including multi-digit cases. (7 words)\nK219: Divide integers yielding decimal results near 0.5. (8 words)\nK220: Divide integers producing decimal quotients near 0.7. (8 words)\nK262: Estimate decimal sums, differences, products, or quotients. (7 words)\nK343: Add and subtract numbers through hundred millions place. (8 words)\nK357: Multiply decimals by integers in context. (6 words)\nK358: Additional practice multiplying integers by decimals. (6 words)\nK369: Convert between kilograms and grams using decimals. (7 words)\nK426: Convert between meters and centimeters involving decimals. (7 words)\nK436: Convert between millimeters and centimeters using decimals. (7 words)\nK441: Convert among multiple measurement units with decimals. (7 words)\nK465: Multiply a decimal by a whole number. (7 words)\nK466: Multiply decimal numbers by decimal numbers. (6 words)\nK514: Order decimal numbers by comparing place values. (7 words)\nK538: Identify digit values in decimal place positions. (7 words)\nK539: Understand place value in large whole numbers. (7 words)\nK540: Grasp foundational place value concepts across positions. (7 words)\nK614: Identify the position of a decimal digit. (7 words)\nK625: Regroup decimal numbers during addition or subtraction. (7 words)\nK636: Round numbers to specified place values. (6 words)\nK637: Round whole numbers to given place values. (7 words)\nK723: Subtract decimal numbers with appropriate alignment. (6 words)\nK724: Basic decimal subtraction with simpler numbers. (6 words)\nK787: Read large numbers and convert between representations. (7 words)\nK788: Understand length units and their relative sizes. (7 words)\nK792: Understand place value within decimal numbers. (6 words)\nK793: Understand kilometers and convert involving kilometer measurements. (6 words)\nK794: Understand decimal point movement during multiplication or division. (8 words)\nK825: Write decimals from words and interpret decimal notation. (8 words)\nK59: Solve problems applying greatest common factor and least common multiple. (9 words)\nK145: Identify numbers having more than two factors. (7 words)\nK231: Determine whether one number divides another evenly. (7 words)\nK232: Basic divisibility recognition with simpler numbers. (6 words)\nK233: Develop intuitive understanding of divisibility relationships. (6 words)\nK234: Apply divisibility rules for common divisors. (6 words)\nK279: Solve word problems involving factors and multiples. (7 words)\nK292: Compute greatest common factor and least common multiple. (7 words)"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK47: angle types [N/A]\nK48: angle-types [N/A]\nK106: cc and cubic meter conversion [N/A]\nK190: cube volume calculation [N/A]\nK191: cuboid volume calculation [N/A]\nK296: fraction and per swap divide [N/A]\nK301: fractions and percentage of exchange [N/A]\nK302: fractions cut and copy [N/A]\nK312: g and kg word problems [N/A]\nK370: kinematic equations [N/A]\nK409: matrix mul two [N/A]\nK512: order by length [N/A]\nK519: ordering objects [N/A]\nK634: reproduction [N/A]\nK656: seq-understaning-arithmetic-sequence [N/A]\nK657: seq-understaning-arithmetic-sequence-1 [N/A]\nK658: seq-understaning-arithmetic-sequence-2 [N/A]\nK672: side length cube and relationship with volume cuboid [N/A]\nK678: simple calculation of composite volume [N/A]\nK0: absolute value [absolute-value]\nK1: absolute value add sub [absolute-value]\nK2: absolute value add sub properties [absolute-value]\nK5: absolute values meaning [absolute-value]\nK6: add subtract negative fractions [absolute-value]\nK11: adding and subtracting negative numbers [absolute-value]\nK23: adding negative numbers [absolute-value]\nK26: adding subtracting dicimals fractions and percentage [absolute-value]\nK123: comparing absolute values [absolute-value]\nK162: constructing and interpreting absolute value [absolute-value]\nK201: definition opposite number [absolute-value]\nK359: interpreting absolute value [absolute-value]\nK361: interpreting negative numbers [absolute-value]\nK461: multiplying and dividing negative numbers [absolute-value]\nK462: multiplying and dividing negative numbers new [absolute-value]\nK481: negative number word problems [absolute-value]\nK482: negative numbers multiply divide [absolute-value]\nK483: negative nums on num line without reference to zero [absolute-value]\nK488: number line 0.5 [absolute-value]\nK489: number line 0.5 new [absolute-value]\nK490: number line 0.7 [absolute-value]\nK491: number line 0.7 new [absolute-value]\nK492: number line 2 [absolute-value]\nK493: number line 3 [absolute-value]\nK494: number line 4 [absolute-value]\nK511: operations with negative numbers [absolute-value]"
+      }
+    ]
+  },
+  "response": {
+    "id": "12ced535-3742-4576-b1eb-fee2f569f0e7",
+    "created": 1797207345,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 591,
+      "completion_tokens": 495,
+      "total_tokens": 1086,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 591
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K47: classifying angles as acute, right, obtuse, straight, reflex.\nK48: identifying and naming angle types by measure.\nK106: converting between cubic centimetres and cubic metres.\nK190: computing volume of a cube from side length.\nK191: computing volume of a cuboid from dimensions.\nK296: dividing by a fraction equals multiplying by its reciprocal.\nK301: converting between fractions and percentages.\nK302: cutting and copying fractional parts of quantities.\nK312: solving word problems converting grams and kilograms.\nK370: using equations relating velocity, acceleration, time, displacement.\nK409: multiplying two matrices using row-column products.\nK512: arranging lengths in ascending or descending order.\nK519: ordering objects by a measurable attribute.\nK634: biological processes producing new organisms.\nK656: recognising and describing arithmetic sequences.\nK657: identifying common difference in arithmetic sequences.\nK658: extending arithmetic sequences using common difference.\nK672: relating cube side length to cuboid volume formula.\nK678: calculating volume of composite solid figures.\nK0: distance of a number from zero.\nK1: adding and subtracting absolute value expressions.\nK2: properties of absolute value under addition, subtraction.\nK5: interpreting absolute value as magnitude.\nK6: adding and subtracting negative fractions.\nK11: adding and subtracting signed numbers.\nK23: adding negative numbers on number line.\nK26: combining decimals, fractions, percentages in addition subtraction.\nK123: comparing magnitudes of absolute values.\nK162: constructing and interpreting absolute value expressions.\nK201: defining opposite numbers as additive inverses.\nK359: interpreting absolute value in context.\nK361: interpreting negative numbers in real contexts.\nK461: multiplying and dividing signed numbers.\nK462: multiplying and dividing negative numbers practice.\nK481: solving word problems involving negative numbers.\nK482: multiplying and dividing negative numbers.\nK483: locating negative numbers on number line.\nK488: placing decimals on number line to 0.5.\nK489: placing decimals on number line to 0.5.\nK490: placing decimals on number line to 0.7.\nK491: placing decimals on number line to 0.7.\nK492: placing numbers on number line to 2.\nK493: placing numbers on number line to 3.\nK494: placing numbers on number line to 4.\nK511: performing operations with negative numbers."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

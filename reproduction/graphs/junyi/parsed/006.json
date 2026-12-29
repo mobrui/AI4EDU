@@ -1,0 +1,260 @@
+{
+  "nodes": [
+    "K613",
+    "K623",
+    "K624",
+    "K629",
+    "K630",
+    "K631",
+    "K632",
+    "K681",
+    "K682",
+    "K683",
+    "K684",
+    "K698",
+    "K701",
+    "K702",
+    "K786",
+    "K801",
+    "K802",
+    "K826",
+    "K827",
+    "K828",
+    "K829",
+    "K187",
+    "K210",
+    "K335",
+    "K336",
+    "K337",
+    "K697",
+    "K738",
+    "K739",
+    "K740",
+    "K741",
+    "K742",
+    "K743",
+    "K744",
+    "K745",
+    "K746",
+    "K747",
+    "K30"
+  ],
+  "edges": [
+    [
+      "K623",
+      "K624",
+      {
+        "weight": 1.0,
+        "description": "S: both write expressions from life problems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K629",
+      "K632",
+      {
+        "weight": 1.0,
+        "description": "S: both represent unknowns with symbols",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K630",
+      "K631",
+      {
+        "weight": 1.0,
+        "description": "S: both represent unknowns with symbols",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K682",
+      "K683",
+      {
+        "weight": 1.0,
+        "description": "P: basic simplification precedes intermediate",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K683",
+      "K684",
+      {
+        "weight": 1.0,
+        "description": "P: intermediate simplification precedes advanced",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K698",
+      "K701",
+      {
+        "weight": 1.0,
+        "description": "P: isolating variables enables solving equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K701",
+      "K702",
+      {
+        "weight": 1.0,
+        "description": "S: both solve degree one relations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K701",
+      "K786",
+      {
+        "weight": 1.0,
+        "description": "P: equivalent equations support solving equations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K801",
+      "K802",
+      {
+        "weight": 1.0,
+        "description": "P: basic word problems precede multi-step",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K826",
+      "K827",
+      {
+        "weight": 1.0,
+        "description": "P: basic expressions precede intermediate",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K826",
+      "K829",
+      {
+        "weight": 1.0,
+        "description": "P: basic expressions precede two-variable",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K827",
+      "K828",
+      {
+        "weight": 1.0,
+        "description": "P: intermediate expressions precede advanced",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K335",
+      "K741",
+      {
+        "weight": 1.0,
+        "description": "P: graphing supports solving systems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K336",
+      "K337",
+      {
+        "weight": 1.0,
+        "description": "P: basic inequality graphing precedes complex",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K697",
+      "K741",
+      {
+        "weight": 1.0,
+        "description": "P: checking solutions supports solving systems",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K738",
+      "K743",
+      {
+        "weight": 1.0,
+        "description": "S: both elimination with basic coefficients",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K738",
+      "K744",
+      {
+        "weight": 1.0,
+        "description": "P: basic elimination precedes intermediate",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K739",
+      "K740",
+      {
+        "weight": 1.0,
+        "description": "P: basic substitution precedes intermediate",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K739",
+      "K746",
+      {
+        "weight": 1.0,
+        "description": "S: both substitution method solving",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K740",
+      "K746",
+      {
+        "weight": 1.0,
+        "description": "S: both substitution method solving",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K741",
+      "K742",
+      {
+        "weight": 1.0,
+        "description": "P: chosen method includes elimination",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K741",
+      "K746",
+      {
+        "weight": 1.0,
+        "description": "P: chosen method includes substitution",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K741",
+      "K747",
+      {
+        "weight": 1.0,
+        "description": "P: word problems apply system solving",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K744",
+      "K745",
+      {
+        "weight": 1.0,
+        "description": "P: intermediate elimination precedes advanced",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

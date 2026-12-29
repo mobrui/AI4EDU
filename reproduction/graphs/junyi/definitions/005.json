@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK631: represent by symbol multiplier [solving-linear-equations-and-inequalities]\nK632: represent by symbol subtrahend [solving-linear-equations-and-inequalities]\nK681: simplificate ractional formula [solving-linear-equations-and-inequalities]\nK682: simplify expressions w two var 1 [solving-linear-equations-and-inequalities]\nK683: simplify expressions w two var 2 [solving-linear-equations-and-inequalities]\nK684: simplify expressions w two var 3 [solving-linear-equations-and-inequalities]\nK698: solving for a variable [solving-linear-equations-and-inequalities]\nK701: solving linear equations [solving-linear-equations-and-inequalities]\nK702: solving linear inequalities [solving-linear-equations-and-inequalities]\nK786: understand equivalent axiom [solving-linear-equations-and-inequalities]\nK801: variables word problems 1 [solving-linear-equations-and-inequalities]\nK802: variables word problems 2 [solving-linear-equations-and-inequalities]\nK826: writing expressions 1 [solving-linear-equations-and-inequalities]\nK827: writing expressions 2 [solving-linear-equations-and-inequalities]\nK828: writing expressions 3 [solving-linear-equations-and-inequalities]\nK829: writing expressions w two var [solving-linear-equations-and-inequalities]\nK187: cross multiplication advanced [systems-of-eq-and-ineq]\nK210: distance between point and line [systems-of-eq-and-ineq]\nK335: graphing systems of equations [systems-of-eq-and-ineq]\nK336: graphing systems of inequalities [systems-of-eq-and-ineq]\nK337: graphing systems of inequalities 2 [systems-of-eq-and-ineq]\nK697: solutions to systems of equations [systems-of-eq-and-ineq]\nK738: systems of equ elimination 1 [systems-of-eq-and-ineq]\nK739: systems of equ substitution 1 [systems-of-eq-and-ineq]\nK740: systems of equ substitution 2 [systems-of-eq-and-ineq]\nK741: systems of equations [systems-of-eq-and-ineq]\nK742: systems of equations with elimination [systems-of-eq-and-ineq]\nK743: systems of equations with elimination 0.5 [systems-of-eq-and-ineq]\nK744: systems of equations with elimination 2 [systems-of-eq-and-ineq]\nK745: systems of equations with elimination 3 [systems-of-eq-and-ineq]\nK746: systems of equations with substitution [systems-of-eq-and-ineq]\nK747: systems of equations word problems [systems-of-eq-and-ineq]\nK30: adding vectors [vectors-matrix]\nK400: matrix add sub 2 [vectors-matrix]\nK401: matrix add sub 3 [vectors-matrix]\nK402: matrix add zero negative [vectors-matrix]\nK403: matrix app fruit oil [vectors-matrix]\nK404: matrix basic distance [vectors-matrix]\nK405: matrix basic percentage [vectors-matrix]\nK406: matrix basic product [vectors-matrix]\nK407: matrix gaussian elimination [vectors-matrix]\nK408: matrix mul scalar [vectors-matrix]\nK410: matrix mul two 2 [vectors-matrix]\nK411: matrix mul zero one [vectors-matrix]\nK412: matrix row echelon [vectors-matrix]"
+      }
+    ]
+  },
+  "response": {
+    "id": "661b6938-7bd2-4c07-9d5f-31e92eaac713",
+    "created": 1797207348,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 833,
+      "completion_tokens": 517,
+      "total_tokens": 1350,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 833
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K631: Express unknown multiplier using a variable symbol in equations.\nK632: Express unknown subtrahend using a variable symbol in equations.\nK681: Reduce algebraic fraction to simplest equivalent form.\nK682: Simplify basic algebraic expressions containing two variables.\nK683: Simplify intermediate expressions containing two variables.\nK684: Simplify advanced expressions containing two variables.\nK698: Isolate a specified variable in an equation.\nK701: Solve equations of degree one for unknowns.\nK702: Solve inequalities of degree one for unknowns.\nK786: Recognize equivalent equations via reversible operations.\nK801: Translate basic word problems into variable equations.\nK802: Translate multi-step word problems into variable equations.\nK826: Write basic algebraic expressions from verbal descriptions.\nK827: Write intermediate algebraic expressions from verbal descriptions.\nK828: Write advanced algebraic expressions from verbal descriptions.\nK829: Write two-variable expressions from verbal descriptions.\nK187: Solve proportions using cross multiplication with advanced expressions.\nK210: Compute perpendicular distance from point to line.\nK335: Graph two linear equations to find intersection solutions.\nK336: Graph linear inequality systems and shade solution regions.\nK337: Graph more complex linear inequality systems and regions.\nK697: Determine whether ordered pairs satisfy systems of equations.\nK738: Solve linear systems using elimination with basic coefficients.\nK739: Solve linear systems using substitution with basic equations.\nK740: Solve linear systems using substitution with intermediate equations.\nK741: Solve systems of linear equations by chosen method.\nK742: Solve linear systems using elimination method.\nK743: Solve linear systems using elimination with simple coefficients.\nK744: Solve linear systems using elimination with intermediate coefficients.\nK745: Solve linear systems using elimination with advanced coefficients.\nK746: Solve linear systems using substitution method.\nK747: Translate and solve word problems using systems of equations.\nK30: Add vectors componentwise to find resultant vector.\nK400: Add and subtract basic matrices elementwise.\nK401: Add and subtract larger matrices elementwise.\nK402: Add zero matrix and negative matrices correctly.\nK403: Apply matrix operations to fruit and oil contexts.\nK404: Use matrices to compute basic distance problems.\nK405: Use matrices to compute basic percentage problems.\nK406: Compute basic matrix product of compatible matrices.\nK407: Perform Gaussian elimination to solve matrix systems.\nK408: Multiply a matrix by a scalar value.\nK410: Multiply two-by-two matrices to obtain product.\nK411: Multiply matrices involving zero and identity matrices.\nK412: Reduce matrix to row echelon form."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

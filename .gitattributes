@@ -1,0 +1,7 @@
+* -text
+*.bat text eol=crlf
+*.md text eol=lf
+weights/* binary
+weights/index.json -binary
+*.pyc binary
+*.pt binary

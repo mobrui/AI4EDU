@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK77: area unit cm square [area-perimeter-and-volume]\nK78: areas of circles and sectors [area-perimeter-and-volume]\nK79: areas of kites [area-perimeter-and-volume]\nK80: areas of rhombi [area-perimeter-and-volume]\nK81: areas of trapezoids [area-perimeter-and-volume]\nK82: areas of trapezoids rhombi and kites [area-perimeter-and-volume]\nK102: basic graph and composite graph area [area-perimeter-and-volume]\nK110: circles and arcs [area-perimeter-and-volume]\nK154: cone surface arc [area-perimeter-and-volume]\nK342: herons formula [area-perimeter-and-volume]\nK565: pyramidal prism [area-perimeter-and-volume]\nK669: shaded areas [area-perimeter-and-volume]\nK679: simple hologram concept [area-perimeter-and-volume]\nK680: simple hologram surface area [area-perimeter-and-volume]\nK696: solid geometry [area-perimeter-and-volume]\nK716: square cm square m unit transform [area-perimeter-and-volume]\nK735: surface area of cylinders [area-perimeter-and-volume]\nK736: surface area of rectangular boxes [area-perimeter-and-volume]\nK790: understand range of graphie [area-perimeter-and-volume]\nK811: volume and cc [area-perimeter-and-volume]\nK812: volume box [area-perimeter-and-volume]\nK813: volume box cover [area-perimeter-and-volume]\nK814: volume box nocover [area-perimeter-and-volume]\nK815: volume container [area-perimeter-and-volume]\nK816: volume container hight [area-perimeter-and-volume]\nK817: volume of cylinders [area-perimeter-and-volume]\nK818: volume of rectangular boxes [area-perimeter-and-volume]\nK819: volume of rectangular boxes 2 [area-perimeter-and-volume]\nK820: volume of rectangular boxes 3 [area-perimeter-and-volume]\nK821: volume of triangular prisms [area-perimeter-and-volume]\nK822: volume space [area-perimeter-and-volume]\nK823: volume unit conversion [area-perimeter-and-volume]\nK52: angle rotation [basic-geometry]\nK67: area 1 [basic-geometry]\nK68: area of a circle [basic-geometry]\nK69: area of a circle2 [basic-geometry]\nK72: area of squares and rectangles [basic-geometry]\nK73: area of triangles 1 [basic-geometry]\nK74: area of triangular shapes [basic-geometry]\nK91: attributs of shapes [basic-geometry]\nK122: compare shapes [basic-geometry]\nK130: comparing lengths [basic-geometry]\nK131: comparing objects [basic-geometry]\nK132: comparing size [basic-geometry]\nK144: composing shapes [basic-geometry]"
+      }
+    ]
+  },
+  "response": {
+    "id": "8990ae90-8830-4156-82dc-a71c7c7f16d5",
+    "created": 1797207352,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 662,
+      "completion_tokens": 450,
+      "total_tokens": 1112,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 662
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K77: Square centimetre as unit of area measurement.\nK78: Computing areas enclosed by circles and circular sectors.\nK79: Calculating area enclosed by kite-shaped quadrilaterals.\nK80: Calculating area of rhombus quadrilaterals.\nK81: Calculating area of trapezoid quadrilaterals.\nK82: Combined area problems for trapezoids, rhombi, kites.\nK102: Finding areas from basic and composite graphs.\nK110: Properties and measures involving circles and arcs.\nK154: Surface area involving cone lateral arc regions.\nK342: Computing triangle area from three side lengths.\nK565: Prism with pyramidal or tapered form.\nK669: Computing areas of shaded composite regions.\nK679: Introductory idea of holographic image formation.\nK680: Surface area calculations for simple hologram shapes.\nK696: Study of three-dimensional geometric solids.\nK716: Converting between square centimetre and square metre.\nK735: Computing total surface area of cylinders.\nK736: Computing surface area of rectangular boxes.\nK790: Understanding the range of a graph.\nK811: Volume measurement including cubic centimetres.\nK812: Computing volume of a box.\nK813: Volume of box including cover surfaces.\nK814: Volume of box without cover.\nK815: Computing volume held by a container.\nK816: Volume using container height measurements.\nK817: Computing volume of cylinders.\nK818: Computing volume of rectangular boxes.\nK819: Volume of rectangular boxes, variant two.\nK820: Volume of rectangular boxes, variant three.\nK821: Computing volume of triangular prisms.\nK822: Volume as occupied three-dimensional space.\nK823: Converting between volume units.\nK52: Rotating angles and angle rotation concepts.\nK67: Introductory area measurement concepts.\nK68: Computing area of a circle.\nK69: Further circle area computation practice.\nK72: Computing areas of squares and rectangles.\nK73: Computing area of triangles.\nK74: Areas of various triangular shapes.\nK91: Identifying attributes and properties of shapes.\nK122: Comparing shapes by their properties.\nK130: Comparing lengths of objects.\nK131: Comparing objects by measurable attributes.\nK132: Comparing sizes of objects."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

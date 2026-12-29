@@ -1,0 +1,20 @@
+{
+  "dataset": "assist09",
+  "raw": 346860,
+  "reasons": {
+    "ok": 283105,
+    "missing_skill": 63755
+  },
+  "unique_rid": 283105,
+  "students": 4163,
+  "items": 17751,
+  "skills": 123,
+  "observed_skills": 123,
+  "time_null": 5,
+  "positives": 186322,
+  "cutoffs": [
+    32026341,
+    35636652
+  ],
+  "seconds": 0.4576277732849121
+}

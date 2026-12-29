@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK759: time units transformation 3 [telling-time]\nK760: time word problem 1 [telling-time]\nK761: time word problem 2 [telling-time]\nK762: time word problem 3 [telling-time]\nK763: time word problem 4 [telling-time]\nK764: time word problem 5 [telling-time]\nK147: compound numbers world problems [unit-conversion]\nK366: kg g arithmatic [unit-conversion]\nK367: kg g time div [unit-conversion]\nK368: kg g unit transform [unit-conversion]\nK371: km m unit transform [unit-conversion]\nK372: l ml arithmatic [unit-conversion]\nK373: l ml time div [unit-conversion]\nK374: l ml transform [unit-conversion]\nK375: l ml word problem [unit-conversion]\nK427: meters and centimeters conversion [unit-conversion]\nK428: metric area unit comparison [unit-conversion]\nK429: metric area unit conversion [unit-conversion]\nK430: metric weight unit conversion [unit-conversion]\nK431: metric weight unit selection [unit-conversion]\nK432: metric weight unit word problem [unit-conversion]\nK643: scale see compare see [unit-conversion]\nK107: cell bctest cap [biology]\nK112: classification bctest cap [biology]\nK160: consistency bctest cap [biology]\nK174: coordination bctest cap [biology]\nK249: ecology bctest cap [biology]\nK251: environment bctest cap [biology]\nK267: evolution bctest cap [biology]\nK352: inheritance bctest cap [biology]\nK382: life 1 [biology]\nK505: nutrition bctest cap [biology]\nK635: reproduction bctest cap [biology]\nK765: transportation bctest cap [biology]\nK108: chain rule 1 [calculus]\nK205: derivative intuition [calculus]\nK206: derivatives 1 [calculus]\nK381: lhopitals rule [calculus]\nK383: limits 1 [calculus]\nK384: limits 2 [calculus]\nK551: power rule [calculus]\nK555: product rule [calculus]\nK578: quotient rule [calculus]\nK711: special derivatives [calculus]\nK71: area of parallelograms [area-perimeter-and-volume]"
+      }
+    ]
+  },
+  "response": {
+    "id": "c1bf76a6-7b56-44b7-977b-60cc27e82386",
+    "created": 1797207359,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 576,
+      "completion_tokens": 468,
+      "total_tokens": 1044,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 576
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K759: converting between time units, such as hours, minutes, seconds.\nK760: solving basic time-related word problems involving durations.\nK761: solving time word problems with moderate complexity.\nK762: solving multi-step time word problems.\nK763: solving time word problems involving comparisons or intervals.\nK764: solving advanced time word problems with mixed operations.\nK147: solving word problems involving compound measurement numbers.\nK366: adding and subtracting kilograms and grams.\nK367: dividing time-related kilogram and gram quantities.\nK368: converting between kilograms and grams.\nK371: converting between kilometers and meters.\nK372: adding and subtracting liters and milliliters.\nK373: dividing time-related liter and milliliter quantities.\nK374: converting between liters and milliliters.\nK375: solving word problems involving liters and milliliters.\nK427: converting between meters and centimeters.\nK428: comparing metric units of area.\nK429: converting between metric units of area.\nK430: converting between metric units of weight.\nK431: selecting appropriate metric weight units.\nK432: solving word problems with metric weight units.\nK643: comparing scale readings by sight.\nK107: cell biology concepts assessed by benchmark test.\nK112: biological classification concepts assessed by benchmark test.\nK160: consistency concepts in biology assessed by benchmark test.\nK174: coordination concepts in biology assessed by benchmark test.\nK249: ecology concepts assessed by benchmark test.\nK251: environment concepts assessed by benchmark test.\nK267: evolution concepts assessed by benchmark test.\nK352: inheritance concepts assessed by benchmark test.\nK382: foundational life science concepts.\nK505: nutrition concepts assessed by benchmark test.\nK635: reproduction concepts assessed by benchmark test.\nK765: transportation concepts in biology assessed by benchmark test.\nK108: applying the chain rule in differentiation.\nK205: intuitive understanding of derivatives as rates of change.\nK206: computing basic derivatives.\nK381: evaluating limits using L'Hôpital's rule.\nK383: evaluating basic limits.\nK384: evaluating more complex limits.\nK551: differentiating power functions using the power rule.\nK555: differentiating products using the product rule.\nK578: differentiating quotients using the quotient rule.\nK711: differentiating special functions like trigonometric and exponential.\nK71: computing the area of parallelograms."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

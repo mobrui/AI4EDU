@@ -1,0 +1,11 @@
+gym==0.23.0
+torch==2.4.0
+networkx==3.2.1
+numpy==1.26.4
+tqdm>=4.66
+matplotlib==3.9.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.6.1
+longling==1.4.3
+tensorboardX==2.6.2.2

@@ -1,0 +1,178 @@
+{
+  "nodes": [
+    "K3",
+    "K34",
+    "K36",
+    "K37",
+    "K41",
+    "K45",
+    "K46",
+    "K52",
+    "K53",
+    "K54",
+    "K55",
+    "K56",
+    "K68",
+    "K79",
+    "K81",
+    "K96",
+    "K97",
+    "K101",
+    "K120"
+  ],
+  "edges": [
+    [
+      "K3",
+      "K34",
+      {
+        "weight": 1.0,
+        "description": "P: number line supports ordering integers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K3",
+      "K55",
+      {
+        "weight": 1.0,
+        "description": "P: number line underlies distance from zero",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K37",
+      "K45",
+      {
+        "weight": 1.0,
+        "description": "S: inverse whole number operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K37",
+      "K79",
+      {
+        "weight": 1.0,
+        "description": "P: whole number addition extends to integers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K37",
+      "K96",
+      {
+        "weight": 1.0,
+        "description": "P: addition is part of order of operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K41",
+      "K101",
+      {
+        "weight": 1.0,
+        "description": "S: both involve common divisors and multiples",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K45",
+      "K79",
+      {
+        "weight": 1.0,
+        "description": "P: whole number subtraction extends to integers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K45",
+      "K96",
+      {
+        "weight": 1.0,
+        "description": "P: subtraction is part of order of operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K46",
+      "K56",
+      {
+        "weight": 1.0,
+        "description": "S: square root relates to exponent powers",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K52",
+      "K56",
+      {
+        "weight": 1.0,
+        "description": "P: exponents underlie powers of ten",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K53",
+      "K54",
+      {
+        "weight": 1.0,
+        "description": "P: divisibility rules identify primes",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K53",
+      "K101",
+      {
+        "weight": 1.0,
+        "description": "P: divisibility tests support finding factors",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K54",
+      "K101",
+      {
+        "weight": 1.0,
+        "description": "P: prime factorization underlies greatest common factor",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K55",
+      "K68",
+      {
+        "weight": 1.0,
+        "description": "S: both define absolute value as distance",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K56",
+      "K120",
+      {
+        "weight": 1.0,
+        "description": "P: exponent notation underlies positive exponent rewriting",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K79",
+      "K81",
+      {
+        "weight": 1.0,
+        "description": "S: integer addition and multiplication operations",
+        "source_id": "0"
+      }
+    ],
+    [
+      "K96",
+      "K97",
+      {
+        "weight": 1.0,
+        "description": "P: four operations precede all operations",
+        "source_id": "0"
+      }
+    ]
+  ]
+}

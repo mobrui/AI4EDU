@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK250: empirical rule [statistics]\nK269: exploring mean and median [statistics]\nK270: exploring standard deviation 1 [statistics]\nK417: mean median and mode [statistics]\nK529: percentage concept [statistics]\nK543: plotting the line of best fit [statistics]\nK591: range quarter case chart [statistics]\nK603: reading bar charts 1 [statistics]\nK604: reading bar charts 2 [statistics]\nK605: reading bar charts 3 [statistics]\nK607: reading line charts 1 [statistics]\nK608: reading pictographs 1 [statistics]\nK609: reading pictographs 2 [statistics]\nK610: reading stem and leaf plots [statistics]\nK611: reading tables 1 [statistics]\nK612: reading tables 2 [statistics]\nK704: solving problems with picture graphs 1 [statistics]\nK710: sort-groups-by-count 1 [statistics]\nK720: standard deviation [statistics]\nK721: statistical table and chart [statistics]\nK796: ungroup median [statistics]\nK803: variance [statistics]\nK832: z scores 1 [statistics]\nK833: z scores 2 [statistics]\nK834: z scores 3 [statistics]"
+      }
+    ]
+  },
+  "response": {
+    "id": "aece0ee1-80aa-4f8b-b34b-7a657d62b6a2",
+    "created": 1797207354,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 349,
+      "completion_tokens": 254,
+      "total_tokens": 603,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 349
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K250: Approximate data percentage within standard deviations of mean.\nK269: Compare mean and median for datasets.\nK270: Calculate and interpret standard deviation basics.\nK417: Compute mean, median, and mode.\nK529: Express proportions as parts per hundred.\nK543: Draw trend line through scatterplot data.\nK591: Interpret quartiles and range in charts.\nK603: Extract values from simple bar charts.\nK604: Read bar charts with grouped categories.\nK605: Interpret complex bar charts with scales.\nK607: Extract data from line charts.\nK608: Read simple pictographs using symbols.\nK609: Interpret pictographs with varied symbol values.\nK610: Read values from stem-and-leaf plots.\nK611: Extract data from simple tables.\nK612: Read tables with multiple columns.\nK704: Solve problems using picture graphs.\nK710: Group objects and count each group.\nK720: Compute and interpret standard deviation.\nK721: Read statistical tables and charts.\nK796: Find median of ungrouped data.\nK803: Compute variance of a dataset.\nK832: Calculate and interpret basic z-scores.\nK833: Compare z-scores across distributions.\nK834: Apply z-scores to solve problems."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}

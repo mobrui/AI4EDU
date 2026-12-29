@@ -1,0 +1,836 @@
+﻿kid,kc,label,source,topic,area
+0,absolute_value,absolute value,exercise.name,absolute-value,algebra
+1,absolute_value_add_sub,absolute value add sub,exercise.name,absolute-value,algebra
+2,absolute_value_add_sub_properties,absolute value add sub properties,exercise.name,absolute-value,algebra
+3,absolute_value_equations,absolute value equations,exercise.name,solving-linear-equations-and-inequalities,algebra
+4,absolute_value_of_complex_numbers,absolute value of complex numbers,exercise.name,complex-numbers,algebra
+5,absolute_values_meaning,absolute values meaning,exercise.name,absolute-value,algebra
+6,add_subtract_negative_fractions,add subtract negative fractions,exercise.name,absolute-value,algebra
+7,adding_and_subtracting_centimeter_and_millimeter,adding and subtracting centimeter and millimeter,exercise.name,decimals,arithmetic
+8,adding_and_subtracting_complex_numbers,adding and subtracting complex numbers,exercise.name,complex-numbers,algebra
+9,adding_and_subtracting_decimals_word_problems,adding and subtracting decimals word problems,exercise.name,decimals,arithmetic
+10,adding_and_subtracting_fractions,adding and subtracting fractions,exercise.name,fractions,arithmetic
+11,adding_and_subtracting_negative_numbers,adding and subtracting negative numbers,exercise.name,absolute-value,algebra
+12,adding_and_subtracting_polynomials,adding and subtracting polynomials,exercise.name,polynomials,algebra
+13,adding_and_subtracting_radicals,adding and subtracting radicals,exercise.name,exponents-radicals,algebra
+14,adding_and_subtracting_within_20,adding and subtracting within 20,exercise.name,addition-subtraction,arithmetic
+15,adding_decimals,adding decimals,exercise.name,decimals,arithmetic
+16,adding_decimals_0.5,adding decimals 0.5,exercise.name,decimals,arithmetic
+17,adding_decimals_0.5_new,adding decimals 0.5 new,exercise.name,decimals,arithmetic
+18,adding_decimals_1,adding decimals 1,exercise.name,decimals,arithmetic
+19,adding_decimals_2,adding decimals 2,exercise.name,decimals,arithmetic
+20,adding_decimals_2_new,adding decimals 2 new,exercise.name,decimals,arithmetic
+21,adding_fractions,adding fractions,exercise.name,fractions,arithmetic
+22,adding_fractions_with_common_denominators,adding fractions with common denominators,exercise.name,fractions,arithmetic
+23,adding_negative_numbers,adding negative numbers,exercise.name,absolute-value,algebra
+24,adding_subtracting_carry_2,adding subtracting carry 2,exercise.name,addition-subtraction,arithmetic
+25,adding_subtracting_carry_3,adding subtracting carry 3,exercise.name,addition-subtraction,arithmetic
+26,adding_subtracting_dicimals_fractions_and_percentage,adding subtracting dicimals fractions and percentage,exercise.name,absolute-value,algebra
+27,adding_subtracting_mixed_numbers_0.5,adding subtracting mixed numbers 0.5,exercise.name,fractions,arithmetic
+28,adding_subtracting_mixed_numbers_1,adding subtracting mixed numbers 1,exercise.name,fractions,arithmetic
+29,adding_subtracting_no_carry_3,adding subtracting no carry 3,exercise.name,addition-subtraction,arithmetic
+30,adding_vectors,adding vectors,exercise.name,vectors-matrix,algebra
+31,addition_1,addition 1,exercise.name,addition-subtraction,arithmetic
+32,addition_2,addition 2,exercise.name,addition-subtraction,arithmetic
+33,addition_3,addition 3,exercise.name,addition-subtraction,arithmetic
+34,addition_4,addition 4,exercise.name,addition-subtraction,arithmetic
+35,addition_of_vary_denominator_fraction,addition of vary denominator fraction,exercise.name,fractions,arithmetic
+36,addition_two_numbers,addition two numbers,exercise.name,multiplication-division,arithmetic
+37,addition_within_20,addition within 20,exercise.name,addition-subtraction,arithmetic
+38,advanced_fraction,advanced fraction,exercise.name,fractions,arithmetic
+39,age_problems,age problems,exercise.name,solving-linear-equations-and-inequalities,algebra
+40,age_problems_new,age problems new,exercise.name,solving-linear-equations-and-inequalities,algebra
+41,age_word_problems,age word problems,exercise.name,solving-linear-equations-and-inequalities,algebra
+42,alternate_exterior_angles,alternate exterior angles,exercise.name,parallel-and-perpendicular-lines,geometry
+43,alternate_exterior_angles_2,alternate exterior angles 2,exercise.name,parallel-and-perpendicular-lines,geometry
+44,alternate_interior_angles,alternate interior angles,exercise.name,parallel-and-perpendicular-lines,geometry
+45,alternate_interior_angles_2,alternate interior angles 2,exercise.name,parallel-and-perpendicular-lines,geometry
+46,altitude_and_hypotenuse,altitude and hypotenuse,exercise.name,triangle-properties,geometry
+47,angle types,angle types,exercise.name,N/A,N/A
+48,angle-types,angle-types,exercise.name,N/A,N/A
+49,angle_addition_postulate,angle addition postulate,exercise.name,segments-and-angles,analytic-geometry
+50,angle_bisector_theorem,angle bisector theorem,exercise.name,triangle-properties,geometry
+51,angle_of_osculation,angle of osculation,exercise.name,circle-properties,geometry
+52,angle_rotation,angle rotation,exercise.name,basic-geometry,geometry
+53,angle_types,angle types,exercise.name,segments-and-angles,analytic-geometry
+54,angles_1,angles 1,exercise.name,triangle-properties,geometry
+55,angles_2,angles 2,exercise.name,triangle-properties,geometry
+56,angles_of_a_polygon,angles of a polygon,exercise.name,quadrilaterals-and-polygons,geometry
+57,application_add_large_nums,application add large nums,exercise.name,addition-subtraction,arithmetic
+58,application_division_large_nums,application division large nums,exercise.name,addition-subtraction,arithmetic
+59,application_of_gcd_and_lcm_1,application of gcd and lcm 1,exercise.name,factors-multiples,arithmetic
+60,application_of_linear_equations_1,application of linear equations 1,exercise.name,solving-linear-equations-and-inequalities,algebra
+61,application_of_linear_equations_2,application of linear equations 2,exercise.name,solving-linear-equations-and-inequalities,algebra
+62,application_of_scientific_notation,application of scientific notation,exercise.name,exponents-radicals,algebra
+63,application_of_scientific_notation_2,application of scientific notation 2,exercise.name,exponents-radicals,algebra
+64,applications_of_index,applications of index,exercise.name,exponents-radicals,algebra
+65,approximate_number,approximate number,exercise.name,decimals,arithmetic
+66,arc_length_and_circular_sector_area,arc length and circular sector area,exercise.name,circle-properties,geometry
+67,area_1,area 1,exercise.name,basic-geometry,geometry
+68,area_of_a_circle,area of a circle,exercise.name,basic-geometry,geometry
+69,area_of_a_circle2,area of a circle2,exercise.name,basic-geometry,geometry
+70,area_of_fans,area of fans,exercise.name,circle-properties,geometry
+71,area_of_parallelograms,area of parallelograms,exercise.name,area-perimeter-and-volume,geometry
+72,area_of_squares_and_rectangles,area of squares and rectangles,exercise.name,basic-geometry,geometry
+73,area_of_triangles_1,area of triangles 1,exercise.name,basic-geometry,geometry
+74,area_of_triangular_shapes,area of triangular shapes,exercise.name,basic-geometry,geometry
+75,area_relationship_larger_narrow_graph,area relationship larger narrow graph,exercise.name,similar-triangle,geometry
+76,area_relationship_larger_narrow_num,area relationship larger narrow num,exercise.name,similar-triangle,geometry
+77,area_unit_cm_square,area unit cm square,exercise.name,area-perimeter-and-volume,geometry
+78,areas_of_circles_and_sectors,areas of circles and sectors,exercise.name,area-perimeter-and-volume,geometry
+79,areas_of_kites,areas of kites,exercise.name,area-perimeter-and-volume,geometry
+80,areas_of_rhombi,areas of rhombi,exercise.name,area-perimeter-and-volume,geometry
+81,areas_of_trapezoids,areas of trapezoids,exercise.name,area-perimeter-and-volume,geometry
+82,areas_of_trapezoids_rhombi_and_kites,areas of trapezoids rhombi and kites,exercise.name,area-perimeter-and-volume,geometry
+83,arithmetic_means,arithmetic means,exercise.name,sequence_and_series,arithmetic
+84,arithmetic_reasoning,arithmetic reasoning,exercise.name,order-of-operations,arithmetic
+85,arithmetic_sequences_3,arithmetic sequences 3,exercise.name,sequence_and_series,arithmetic
+86,arithmetic_series,arithmetic series,exercise.name,sequence_and_series,arithmetic
+87,arithmetic_series_1,arithmetic series 1,exercise.name,sequence_and_series,arithmetic
+88,arithmetic_word_problems,arithmetic word problems,exercise.name,multiplication-division,arithmetic
+89,arithmetic_word_problems_1,arithmetic word problems 1,exercise.name,addition-subtraction,arithmetic
+90,arithmetic_word_problems_2,arithmetic word problems 2,exercise.name,multiplication-division,arithmetic
+91,attributs_of_shapes,attributs of shapes,exercise.name,basic-geometry,geometry
+92,average_word_problems,average word problems,exercise.name,statistics,probability-statistics
+93,axis_of_symmetry,axis of symmetry,exercise.name,transformations,geometry
+94,baseline_compareline,baseline compareline,exercise.name,rates-and-ratios,arithmetic
+95,baseline_compareline_application,baseline compareline application,exercise.name,rates-and-ratios,arithmetic
+96,basic_compared_with_the_reference_quantity,basic compared with the reference quantity,exercise.name,rates-and-ratios,arithmetic
+97,basic_concept_of_circumcenter,basic concept of circumcenter,exercise.name,triangle-properties,geometry
+98,basic_concept_of_congruent_triangles,basic concept of congruent triangles,exercise.name,congruent-triangles,geometry
+99,basic_concept_of_similar_shapes,basic concept of similar shapes,exercise.name,similar-triangle,geometry
+100,basic_concepts_of_probability_1,basic concepts of probability 1,exercise.name,probability,probability-statistics
+101,basic_concepts_of_probability_2,basic concepts of probability 2,exercise.name,probability,probability-statistics
+102,basic_graph_and_composite_graph_area,basic graph and composite graph area,exercise.name,area-perimeter-and-volume,geometry
+103,calculating_averages_advanced,calculating averages advanced,exercise.name,statistics,probability-statistics
+104,calculation_of_proportions,calculation of proportions,exercise.name,rates-and-ratios,arithmetic
+105,calculations_using_similar_shapes,calculations using similar shapes,exercise.name,similar-triangle,geometry
+106,cc_and_cubic_meter_conversion,cc and cubic meter conversion,exercise.name,N/A,N/A
+107,cell_bctest_cap,cell bctest cap,exercise.name,biology,biology
+108,chain_rule_1,chain rule 1,exercise.name,calculus,calculus
+109,chickens_and_rabbits_questions,chickens and rabbits questions,exercise.name,order-of-operations,arithmetic
+110,circles_and_arcs,circles and arcs,exercise.name,area-perimeter-and-volume,geometry
+111,circumferential_angle,circumferential angle,exercise.name,circle-properties,geometry
+112,classification_bctest_cap,classification bctest cap,exercise.name,biology,biology
+113,combinations_of_polynomials,combinations of polynomials,exercise.name,polynomials,algebra
+114,combining_like_terms_1,combining like terms 1,exercise.name,solving-linear-equations-and-inequalities,algebra
+115,combining_like_terms_2,combining like terms 2,exercise.name,solving-linear-equations-and-inequalities,algebra
+116,combining_like_terms_with_two_variables,combining like terms with two variables,exercise.name,solving-linear-equations-and-inequalities,algebra
+117,common_factor,common factor,exercise.name,polynomials,algebra
+118,common_factor_advance,common factor advance,exercise.name,polynomials,algebra
+119,common_factors_of_a_polynomial_1,common factors of a polynomial 1,exercise.name,quadtratics,algebra
+120,common_factors_of_a_polynomial_2,common factors of a polynomial 2,exercise.name,quadtratics,algebra
+121,common_form_for_life,common form for life,exercise.name,statistics,probability-statistics
+122,compare_shapes,compare shapes,exercise.name,basic-geometry,geometry
+123,comparing_absolute_values,comparing absolute values,exercise.name,absolute-value,algebra
+124,comparing_decimal_place_value,comparing decimal place value,exercise.name,decimals,arithmetic
+125,comparing_decimals_1,comparing decimals 1,exercise.name,decimals,arithmetic
+126,comparing_decimals_2,comparing decimals 2,exercise.name,decimals,arithmetic
+127,comparing_fractions_1,comparing fractions 1,exercise.name,fractions,arithmetic
+128,comparing_fractions_2,comparing fractions 2,exercise.name,fractions,arithmetic
+129,comparing_improper_fractions_and_mixed_numbers,comparing improper fractions and mixed numbers,exercise.name,fractions,arithmetic
+130,comparing_lengths,comparing lengths,exercise.name,basic-geometry,geometry
+131,comparing_objects,comparing objects,exercise.name,basic-geometry,geometry
+132,comparing_size,comparing size,exercise.name,basic-geometry,geometry
+133,comparing_with_multiplication,comparing with multiplication,exercise.name,multiplication-division,arithmetic
+134,comparison_between_numbers_within_ten,comparison between numbers within ten,exercise.name,addition-subtraction,arithmetic
+135,comparison_between_numbers_within_ten_0.5,comparison between numbers within ten 0.5,exercise.name,addition-subtraction,arithmetic
+136,complementary_and_supplementary_angles,complementary and supplementary angles,exercise.name,segments-and-angles,analytic-geometry
+137,complementary_angles,complementary angles,exercise.name,segments-and-angles,analytic-geometry
+138,completing_the_square_1,completing the square 1,exercise.name,quadtratics,algebra
+139,completing_the_square_1_new,completing the square 1 new,exercise.name,quadtratics,algebra
+140,completing_the_square_2,completing the square 2,exercise.name,quadtratics,algebra
+141,completing_the_square_2_new,completing the square 2 new,exercise.name,quadtratics,algebra
+142,complex_fraction,complex fraction,exercise.name,fractions,arithmetic
+143,complex_number_polar_form_intuition_new,complex number polar form intuition new,exercise.name,complex-numbers,algebra
+144,composing_shapes,composing shapes,exercise.name,basic-geometry,geometry
+145,composite_numbers,composite numbers,exercise.name,factors-multiples,arithmetic
+146,compound_inequalities,compound inequalities,exercise.name,solving-linear-equations-and-inequalities,algebra
+147,compound_numbers_world_problems,compound numbers world problems,exercise.name,unit-conversion,arithmetic
+148,computing_law_with_power,computing law with power,exercise.name,exponents-radicals,algebra
+149,concepts_related_to_diamond,concepts related to diamond,exercise.name,quadrilaterals-and-polygons,geometry
+150,concepts_related_to_kite,concepts related to kite,exercise.name,quadrilaterals-and-polygons,geometry
+151,concepts_related_to_parallelogram,concepts related to parallelogram,exercise.name,quadrilaterals-and-polygons,geometry
+152,conditional_statements_2,conditional statements 2,exercise.name,logical-reasoning,logics
+153,conditional_statements_and_truth_value,conditional statements and truth value,exercise.name,logical-reasoning,logics
+154,cone_surface_arc,cone surface arc,exercise.name,area-perimeter-and-volume,geometry
+155,congruency_postulates,congruency postulates,exercise.name,congruent-triangles,geometry
+156,congruent_angles,congruent angles,exercise.name,parallel-and-perpendicular-lines,geometry
+157,congruent_segments,congruent segments,exercise.name,segments-and-angles,analytic-geometry
+158,congruent_triangles_1,congruent triangles 1,exercise.name,congruent-triangles,geometry
+159,congruent_triangles_2,congruent triangles 2,exercise.name,congruent-triangles,geometry
+160,consistency_bctest_cap,consistency bctest cap,exercise.name,biology,biology
+161,constant_function_and_a_fuction,constant function and a fuction,exercise.name,algebra-functions,algebra
+162,constructing_and_interpreting_absolute_value,constructing and interpreting absolute value,exercise.name,absolute-value,algebra
+163,converse_inverse_and_contrapositive,converse inverse and contrapositive,exercise.name,logical-reasoning,logics
+164,converting_between_point_slope_and_slope_intercept,converting between point slope and slope intercept,exercise.name,linear-equations-and-inequalitie,algebra
+165,converting_between_slope_intercept_and_standard_form,converting between slope intercept and standard form,exercise.name,linear-equations-and-inequalitie,algebra
+166,converting_decimals_to_fractions_1,converting decimals to fractions 1,exercise.name,fractions,arithmetic
+167,converting_decimals_to_fractions_2,converting decimals to fractions 2,exercise.name,fractions,arithmetic
+168,converting_decimals_to_percents,converting decimals to percents,exercise.name,ratio-percentage,arithmetic
+169,converting_fractions_to_decimals,converting fractions to decimals,exercise.name,fractions,arithmetic
+170,converting_mixed_numbers_and_improper_fractions,converting mixed numbers and improper fractions,exercise.name,fractions,arithmetic
+171,converting_percents_to_decimals,converting percents to decimals,exercise.name,ratio-percentage,arithmetic
+172,converting_repeating_decimals_to_fractions_1,converting repeating decimals to fractions 1,exercise.name,solving-linear-equations-and-inequalities,algebra
+173,converting_repeating_decimals_to_fractions_2,converting repeating decimals to fractions 2,exercise.name,solving-linear-equations-and-inequalities,algebra
+174,coordination_bctest_cap,coordination bctest cap,exercise.name,biology,biology
+175,corresponding_angles,corresponding angles,exercise.name,parallel-and-perpendicular-lines,geometry
+176,corresponding_angles_2,corresponding angles 2,exercise.name,parallel-and-perpendicular-lines,geometry
+177,count_number_to_100,count number to 100,exercise.name,addition-subtraction,arithmetic
+178,count_number_to_20,count number to 20,exercise.name,addition-subtraction,arithmetic
+179,count_number_to_20_2,count number to 20 2,exercise.name,addition-subtraction,arithmetic
+180,count_number_to_50,count number to 50,exercise.name,addition-subtraction,arithmetic
+181,count_numbers,count numbers,exercise.name,addition-subtraction,arithmetic
+182,count_one_by_one_1,count one by one 1,exercise.name,addition-subtraction,arithmetic
+183,counting_1,counting 1,exercise.name,probability,probability-statistics
+184,counting_2,counting 2,exercise.name,probability,probability-statistics
+185,creating_bar_charts_1,creating bar charts 1,exercise.name,statistics,probability-statistics
+186,creating_box_and_whisker_plots,creating box and whisker plots,exercise.name,statistics,probability-statistics
+187,cross_multiplication_advanced,cross multiplication advanced,exercise.name,systems-of-eq-and-ineq,algebra
+188,cube_rectangular_and_regular_tetrahedron,cube rectangular and regular tetrahedron,exercise.name,basic-geometry,geometry
+189,cube_roots,cube roots,exercise.name,exponents-radicals,algebra
+190,cube_volume_calculation,cube volume calculation,exercise.name,N/A,N/A
+191,cuboid_volume_calculation,cuboid volume calculation,exercise.name,N/A,N/A
+192,date_and_weekday,date and weekday,exercise.name,telling-time,arithmetic
+193,decimal_multiplier_calculation,decimal multiplier calculation,exercise.name,decimals,arithmetic
+194,decimal_two_steps,decimal two steps,exercise.name,decimals,arithmetic
+195,decimals_distributive_law_of_multiplication,decimals distributive law of multiplication,exercise.name,decimals,arithmetic
+196,decimals_on_the_number_line_1,decimals on the number line 1,exercise.name,decimals,arithmetic
+197,decimals_on_the_number_line_2,decimals on the number line 2,exercise.name,decimals,arithmetic
+198,decimals_on_the_number_line_2_new,decimals on the number line 2 new,exercise.name,decimals,arithmetic
+199,decomposing_fractions,decomposing fractions,exercise.name,fractions,arithmetic
+200,define_one_function,define one function,exercise.name,algebra-functions,algebra
+201,definition_opposite_number,definition opposite number,exercise.name,absolute-value,algebra
+202,degrees_to_radians,degrees to radians,exercise.name,trigonometry,analytic-geometry
+203,denominator_comparison,denominator comparison,exercise.name,fractions,arithmetic
+204,dependent_probability,dependent probability,exercise.name,probability,probability-statistics
+205,derivative_intuition,derivative intuition,exercise.name,calculus,calculus
+206,derivatives_1,derivatives 1,exercise.name,calculus,calculus
+207,difference_between_solid_and_plane_graphics,difference between solid and plane graphics,exercise.name,basic-geometry,geometry
+208,direct_and_inverse_variation,direct and inverse variation,exercise.name,algebra-functions,algebra
+209,discount_tax_and_tip_word_problems,discount tax and tip word problems,exercise.name,ratio-percentage,arithmetic
+210,distance_between_point_and_line,distance between point and line,exercise.name,systems-of-eq-and-ineq,algebra
+211,distance_formula,distance formula,exercise.name,pythagorean-theorem,algebra
+212,distributive_property,distributive property,exercise.name,order-of-operations,arithmetic
+213,distributive_property_with_variables,distributive property with variables,exercise.name,solving-linear-equations-and-inequalities,algebra
+214,dividing_complex_numbers,dividing complex numbers,exercise.name,complex-numbers,algebra
+215,dividing_decimals,dividing decimals,exercise.name,decimals,arithmetic
+216,dividing_decimals_0.5,dividing decimals 0.5,exercise.name,decimals,arithmetic
+217,dividing_decimals_1,dividing decimals 1,exercise.name,decimals,arithmetic
+218,dividing_decimals_2,dividing decimals 2,exercise.name,decimals,arithmetic
+219,dividing_decimals_int_to_int_0.5,dividing decimals int to int 0.5,exercise.name,decimals,arithmetic
+220,dividing_decimals_int_to_int_0.7,dividing decimals int to int 0.7,exercise.name,decimals,arithmetic
+221,dividing_fractions,dividing fractions,exercise.name,fractions,arithmetic
+222,dividing_fractions_0.5,dividing fractions 0.5,exercise.name,fractions,arithmetic
+223,dividing_fractions_word_problems,dividing fractions word problems,exercise.name,fractions,arithmetic
+224,dividing_polynomials,dividing polynomials,exercise.name,polynomials,algebra
+225,dividing_polynomials_1,dividing polynomials 1,exercise.name,polynomials,algebra
+226,dividing_polynomials_2,dividing polynomials 2,exercise.name,polynomials,algebra
+227,dividing_polynomials_3,dividing polynomials 3,exercise.name,polynomials,algebra
+228,dividing_polynomials_4,dividing polynomials 4,exercise.name,polynomials,algebra
+229,dividing_polynomials_5,dividing polynomials 5,exercise.name,polynomials,algebra
+230,dividing_polynomials_6,dividing polynomials 6,exercise.name,polynomials,algebra
+231,divisibility,divisibility,exercise.name,factors-multiples,arithmetic
+232,divisibility_0.5,divisibility 0.5,exercise.name,factors-multiples,arithmetic
+233,divisibility_intuition,divisibility intuition,exercise.name,factors-multiples,arithmetic
+234,divisibility_tests,divisibility tests,exercise.name,factors-multiples,arithmetic
+235,division_0.5,division 0.5,exercise.name,multiplication-division,arithmetic
+236,division_0.9,division 0.9,exercise.name,multiplication-division,arithmetic
+237,division_1,division 1,exercise.name,multiplication-division,arithmetic
+238,division_1.4,division 1.4,exercise.name,multiplication-division,arithmetic
+239,division_1.5,division 1.5,exercise.name,multiplication-division,arithmetic
+240,division_2,division 2,exercise.name,multiplication-division,arithmetic
+241,division_2.9,division 2.9,exercise.name,multiplication-division,arithmetic
+242,division_3,division 3,exercise.name,multiplication-division,arithmetic
+243,division_4,division 4,exercise.name,multiplication-division,arithmetic
+244,division_word_problems_1,division word problems 1,exercise.name,multiplication-division,arithmetic
+245,division_word_problems_2,division word problems 2,exercise.name,multiplication-division,arithmetic
+246,domain_and_range_0.5,domain and range 0.5,exercise.name,algebra-functions,algebra
+247,domain_of_a_function,domain of a function,exercise.name,algebra-functions,algebra
+248,draw_a_pie_chart,draw a pie chart,exercise.name,statistics,probability-statistics
+249,ecology_bctest_cap,ecology bctest cap,exercise.name,biology,biology
+250,empirical_rule,empirical rule,exercise.name,statistics,probability-statistics
+251,environment_bctest_cap,environment bctest cap,exercise.name,biology,biology
+252,equal_parts_of_circles_and_rectangles,equal parts of circles and rectangles,exercise.name,fractions,arithmetic
+253,equation_of_a_circle_1,equation of a circle 1,exercise.name,conic-sections,algebra
+254,equation_of_a_circle_2,equation of a circle 2,exercise.name,conic-sections,algebra
+255,equation_of_a_hyperbola,equation of a hyperbola,exercise.name,conic-sections,algebra
+256,equation_of_a_line,equation of a line,exercise.name,linear-equations-and-inequalitie,algebra
+257,equation_of_an_ellipse,equation of an ellipse,exercise.name,conic-sections,algebra
+258,equivalent_fractions,equivalent fractions,exercise.name,fractions,arithmetic
+259,equivalent_fractions_2,equivalent fractions 2,exercise.name,fractions,arithmetic
+260,equivalent_fractions_conversion,equivalent fractions conversion,exercise.name,fractions,arithmetic
+261,estimation_three-digit_add_sub,estimation three-digit add sub,exercise.name,addition-subtraction,arithmetic
+262,estimation_with_decimals,estimation with decimals,exercise.name,decimals,arithmetic
+263,eval_expressions_w_two_var,eval expressions w two var,exercise.name,solving-linear-equations-and-inequalities,algebra
+264,evaluating_expressions_1,evaluating expressions 1,exercise.name,solving-linear-equations-and-inequalities,algebra
+265,evaluating_expressions_2,evaluating expressions 2,exercise.name,solving-linear-equations-and-inequalities,algebra
+266,even_and_odd_functions,even and odd functions,exercise.name,algebra-functions,algebra
+267,evolution_bctest_cap,evolution bctest cap,exercise.name,biology,biology
+268,exploring_angle_pairs_1,exploring angle pairs 1,exercise.name,segments-and-angles,analytic-geometry
+269,exploring_mean_and_median,exploring mean and median,exercise.name,statistics,probability-statistics
+270,exploring_standard_deviation_1,exploring standard deviation 1,exercise.name,statistics,probability-statistics
+271,exponent_rules,exponent rules,exercise.name,exponents-radicals,algebra
+272,exponents_1,exponents 1,exercise.name,exponents-radicals,algebra
+273,exponents_2,exponents 2,exercise.name,exponents-radicals,algebra
+274,exponents_3,exponents 3,exercise.name,exponents-radicals,algebra
+275,exponents_4,exponents 4,exercise.name,exponents-radicals,algebra
+276,expressing_ratios_as_fractions,expressing ratios as fractions,exercise.name,rates-and-ratios,arithmetic
+277,expressions_with_unknown_variables,expressions with unknown variables,exercise.name,quadtratics,algebra
+278,expressions_with_unknown_variables_2,expressions with unknown variables 2,exercise.name,quadtratics,algebra
+279,factor_word_problems,factor word problems,exercise.name,factors-multiples,arithmetic
+280,factoring_difference_of_squares_1,factoring difference of squares 1,exercise.name,polynomials,algebra
+281,factoring_difference_of_squares_2,factoring difference of squares 2,exercise.name,polynomials,algebra
+282,factoring_difference_of_squares_3,factoring difference of squares 3,exercise.name,polynomials,algebra
+283,factoring_difference_of_squares_4,factoring difference of squares 4,exercise.name,polynomials,algebra
+284,factoring_polynomials_1,factoring polynomials 1,exercise.name,polynomials,algebra
+285,factoring_polynomials_2,factoring polynomials 2,exercise.name,polynomials,algebra
+286,factoring_polynomials_3,factoring polynomials 3,exercise.name,polynomials,algebra
+287,factoring_polynomials_by_grouping_1,factoring polynomials by grouping 1,exercise.name,polynomials,algebra
+288,factoring_polynomials_with_two_variables,factoring polynomials with two variables,exercise.name,polynomials,algebra
+289,factorization_by_add_sub_square,factorization by add sub square,exercise.name,polynomials,algebra
+290,factorization_quadratic_polynomial,factorization quadratic polynomial,exercise.name,quadtratics,algebra
+291,filling_rectangles_with_same-sized_squares,filling rectangles with same-sized squares,exercise.name,fractions,arithmetic
+292,find_gcd_and_lcm,find gcd and lcm,exercise.name,factors-multiples,arithmetic
+293,finding_axis_of_symmetry,finding axis of symmetry,exercise.name,transformations,geometry
+294,finding_percentage,finding percentage,exercise.name,ratio-percentage,arithmetic
+295,four_operations_and_decimal_fraction,four operations and decimal fraction,exercise.name,order-of-operations,arithmetic
+296,fraction_and_per_swap_divide,fraction and per swap divide,exercise.name,N/A,N/A
+297,fraction_integer,fraction integer,exercise.name,fractions,arithmetic
+298,fraction_of_one_step_to_unknow_formula,fraction of one step to unknow formula,exercise.name,fractions,arithmetic
+299,fraction_word_problems_1,fraction word problems 1,exercise.name,fractions,arithmetic
+300,fractional_division_life_problem,fractional division life problem,exercise.name,fractions,arithmetic
+301,fractions_and_percentage_of_exchange,fractions and percentage of exchange,exercise.name,N/A,N/A
+302,fractions_cut_and_copy,fractions cut and copy,exercise.name,N/A,N/A
+303,fractions_cut_and_copy_1,fractions cut and copy 1,exercise.name,fractions,arithmetic
+304,fractions_cut_and_copy_2,fractions cut and copy 2,exercise.name,fractions,arithmetic
+305,fractions_on_the_number_line_1,fractions on the number line 1,exercise.name,fractions,arithmetic
+306,fractions_on_the_number_line_2,fractions on the number line 2,exercise.name,fractions,arithmetic
+307,fractions_on_the_number_line_3,fractions on the number line 3,exercise.name,fractions,arithmetic
+308,fractions_word_problem,fractions word problem,exercise.name,fractions,arithmetic
+309,functions_1,functions 1,exercise.name,algebra-functions,algebra
+310,functions_2,functions 2,exercise.name,algebra-functions,algebra
+311,functions_3,functions 3,exercise.name,algebra-functions,algebra
+312,g_and_kg_word_problems,g and kg word problems,exercise.name,N/A,N/A
+313,gcd_and_lcm_word_problems,gcd and lcm word problems,exercise.name,factors-multiples,arithmetic
+314,gcd_of_life,gcd of life,exercise.name,factors-multiples,arithmetic
+315,geometric_construction,geometric construction,exercise.name,basic-geometry,geometry
+316,geometry_1,geometry 1,exercise.name,basic-geometry,geometry
+317,geometry_about_circle_concept,geometry about circle concept,exercise.name,circle-properties,geometry
+318,geometry_categorial_proposition,geometry categorial proposition,exercise.name,quadrilaterals-and-polygons,geometry
+319,geometry_identification_concept,geometry identification concept,exercise.name,congruent-triangles,geometry
+320,geometry_proofs_1,geometry proofs 1,exercise.name,congruent-triangles,geometry
+321,geometry_proofs_2,geometry proofs 2,exercise.name,congruent-triangles,geometry
+322,geometry_proofs_intro,geometry proofs intro,exercise.name,congruent-triangles,geometry
+323,get_gcd_and_lcm,get gcd and lcm,exercise.name,factors-multiples,arithmetic
+324,graphing_inequalities,graphing inequalities,exercise.name,linear-equations-and-inequalitie,algebra
+325,graphing_inequalities_2,graphing inequalities 2,exercise.name,linear-equations-and-inequalitie,algebra
+326,graphing_linear_equations,graphing linear equations,exercise.name,linear-equations-and-inequalitie,algebra
+327,graphing_parabolas_0.5,graphing parabolas 0.5,exercise.name,quadtratics,algebra
+328,graphing_parabolas_1,graphing parabolas 1,exercise.name,quadtratics,algebra
+329,graphing_parabolas_2,graphing parabolas 2,exercise.name,quadtratics,algebra
+330,graphing_points,graphing points,exercise.name,linear-equations-and-inequalitie,algebra
+331,graphing_points_2,graphing points 2,exercise.name,linear-equations-and-inequalitie,algebra
+332,graphing_points_fraction_1,graphing points fraction 1,exercise.name,solving-linear-equations-and-inequalities,algebra
+333,graphing_points_fraction_2,graphing points fraction 2,exercise.name,linear-equations-and-inequalitie,algebra
+334,graphing_scaling,graphing scaling,exercise.name,similar-triangle,geometry
+335,graphing_systems_of_equations,graphing systems of equations,exercise.name,systems-of-eq-and-ineq,algebra
+336,graphing_systems_of_inequalities,graphing systems of inequalities,exercise.name,systems-of-eq-and-ineq,algebra
+337,graphing_systems_of_inequalities_2,graphing systems of inequalities 2,exercise.name,systems-of-eq-and-ineq,algebra
+338,graphs_of_linear_equations,graphs of linear equations,exercise.name,linear-equations-and-inequalitie,algebra
+339,graphs_of_sine_and_cosine,graphs of sine and cosine,exercise.name,trigonometry,analytic-geometry
+340,greatest_common_divisor,greatest common divisor,exercise.name,factors-multiples,arithmetic
+341,halves_and_fourths,halves and fourths,exercise.name,fractions,arithmetic
+342,herons_formula,herons formula,exercise.name,area-perimeter-and-volume,geometry
+343,hundred_million_adding_and_subtracting,hundred million adding and subtracting,exercise.name,decimals,arithmetic
+344,identifying_points_1,identifying points 1,exercise.name,linear-equations-and-inequalitie,algebra
+345,identifying_points_2,identifying points 2,exercise.name,linear-equations-and-inequalitie,algebra
+346,imaginary_unit_powers,imaginary unit powers,exercise.name,complex-numbers,algebra
+347,independent_probability,independent probability,exercise.name,probability,probability-statistics
+348,inequalities_and_expressions,inequalities and expressions,exercise.name,solving-linear-equations-and-inequalities,algebra
+349,inequalities_on_a_number_line,inequalities on a number line,exercise.name,solving-linear-equations-and-inequalities,algebra
+350,inequality_properties,inequality properties,exercise.name,solving-linear-equations-and-inequalities,algebra
+351,inequality_symbol_word_problems,inequality symbol word problems,exercise.name,solving-linear-equations-and-inequalities,algebra
+352,inheritance_bctest_cap,inheritance bctest cap,exercise.name,biology,biology
+353,inscribed_angles_1,inscribed angles 1,exercise.name,circle-properties,geometry
+354,inscribed_angles_2,inscribed angles 2,exercise.name,circle-properties,geometry
+355,inscribed_angles_3,inscribed angles 3,exercise.name,circle-properties,geometry
+356,integer_arithmetic,integer arithmetic,exercise.name,order-of-operations,arithmetic
+357,integers_multiply_decimals,integers multiply decimals,exercise.name,decimals,arithmetic
+358,integers_multiply_decimals2,integers multiply decimals2,exercise.name,decimals,arithmetic
+359,interpreting_absolute_value,interpreting absolute value,exercise.name,absolute-value,algebra
+360,interpreting_linear_equations,interpreting linear equations,exercise.name,linear-equations-and-inequalitie,algebra
+361,interpreting_negative_numbers,interpreting negative numbers,exercise.name,absolute-value,algebra
+362,inverse_proportional_calculation,inverse proportional calculation,exercise.name,rates-and-ratios,arithmetic
+363,inverse_trig_functions,inverse trig functions,exercise.name,trigonometry,analytic-geometry
+364,inverses_of_functions,inverses of functions,exercise.name,algebra-functions,algebra
+365,judging_axis_of_symmetry,judging axis of symmetry,exercise.name,transformations,geometry
+366,kg_g_arithmatic,kg g arithmatic,exercise.name,unit-conversion,arithmetic
+367,kg_g_time_div,kg g time div,exercise.name,unit-conversion,arithmetic
+368,kg_g_unit_transform,kg g unit transform,exercise.name,unit-conversion,arithmetic
+369,kg_g_unit_transform2,kg g unit transform2,exercise.name,decimals,arithmetic
+370,kinematic_equations,kinematic equations,exercise.name,N/A,N/A
+371,km_m_unit_transform,km m unit transform,exercise.name,unit-conversion,arithmetic
+372,l_ml_arithmatic,l ml arithmatic,exercise.name,unit-conversion,arithmetic
+373,l_ml_time_div,l ml time div,exercise.name,unit-conversion,arithmetic
+374,l_ml_transform,l ml transform,exercise.name,unit-conversion,arithmetic
+375,l_ml_word_problem,l ml word problem,exercise.name,unit-conversion,arithmetic
+376,large_angle_long_edge,large angle long edge,exercise.name,triangle-properties,geometry
+377,lcm_word_problems,lcm word problems,exercise.name,factors-multiples,arithmetic
+378,least_common_multiple,least common multiple,exercise.name,factors-multiples,arithmetic
+379,least_common_multiple_and_greatest_common_divisor_word_problems,least common multiple and greatest common divisor word problems,exercise.name,factors-multiples,arithmetic
+380,length_word_problem,length word problem,exercise.name,basic-geometry,geometry
+381,lhopitals_rule,lhopitals rule,exercise.name,calculus,calculus
+382,life_1,life 1,exercise.name,biology,biology
+383,limits_1,limits 1,exercise.name,calculus,calculus
+384,limits_2,limits 2,exercise.name,calculus,calculus
+385,line_graph_intuition,line graph intuition,exercise.name,linear-equations-and-inequalitie,algebra
+386,line_relationships,line relationships,exercise.name,linear-equations-and-inequalitie,algebra
+387,linear_equations_1,linear equations 1,exercise.name,solving-linear-equations-and-inequalities,algebra
+388,linear_equations_2,linear equations 2,exercise.name,solving-linear-equations-and-inequalities,algebra
+389,linear_equations_3,linear equations 3,exercise.name,solving-linear-equations-and-inequalities,algebra
+390,linear_equations_4,linear equations 4,exercise.name,solving-linear-equations-and-inequalities,algebra
+391,linear_equations_word_problems_2,linear equations word problems 2,exercise.name,solving-linear-equations-and-inequalities,algebra
+392,linear_inequalities,linear inequalities,exercise.name,solving-linear-equations-and-inequalities,algebra
+393,lines_plane_vertical_parallel,lines plane vertical parallel,exercise.name,basic-geometry,geometry
+394,logarithms_1,logarithms 1,exercise.name,exponents-radicals,algebra
+395,logarithms_2,logarithms 2,exercise.name,exponents-radicals,algebra
+396,logical_arguments_deductive_reasoning,logical arguments deductive reasoning,exercise.name,logical-reasoning,logics
+397,make_a_line_by_ruler_and_compasses,make a line by ruler and compasses,exercise.name,segments-and-angles,analytic-geometry
+398,marking_inequalities_range_on_a_number_line,marking inequalities range on a number line,exercise.name,linear-equations-and-inequalitie,algebra
+399,markup_and_commission_word_problems,markup and commission word problems,exercise.name,ratio-percentage,arithmetic
+400,matrix_add_sub_2,matrix add sub 2,exercise.name,vectors-matrix,algebra
+401,matrix_add_sub_3,matrix add sub 3,exercise.name,vectors-matrix,algebra
+402,matrix_add_zero_negative,matrix add zero negative,exercise.name,vectors-matrix,algebra
+403,matrix_app_fruit_oil,matrix app fruit oil,exercise.name,vectors-matrix,algebra
+404,matrix_basic_distance,matrix basic distance,exercise.name,vectors-matrix,algebra
+405,matrix_basic_percentage,matrix basic percentage,exercise.name,vectors-matrix,algebra
+406,matrix_basic_product,matrix basic product,exercise.name,vectors-matrix,algebra
+407,matrix_gaussian_elimination,matrix gaussian elimination,exercise.name,vectors-matrix,algebra
+408,matrix_mul_scalar,matrix mul scalar,exercise.name,vectors-matrix,algebra
+409,matrix_mul_two,matrix mul two,exercise.name,N/A,N/A
+410,matrix_mul_two_2,matrix mul two 2,exercise.name,vectors-matrix,algebra
+411,matrix_mul_zero_one,matrix mul zero one,exercise.name,vectors-matrix,algebra
+412,matrix_row_echelon,matrix row echelon,exercise.name,vectors-matrix,algebra
+413,matrix_row_operation,matrix row operation,exercise.name,vectors-matrix,algebra
+414,matrix_submatrix,matrix submatrix,exercise.name,vectors-matrix,algebra
+415,matrix_transpose,matrix transpose,exercise.name,vectors-matrix,algebra
+416,matrix_triangular_and_symmetric,matrix triangular and symmetric,exercise.name,vectors-matrix,algebra
+417,mean_median_and_mode,mean median and mode,exercise.name,statistics,probability-statistics
+418,meaning_congruent_planar_graph,meaning congruent planar graph,exercise.name,congruent-triangles,geometry
+419,meaning_of_equal_sign,meaning of equal sign,exercise.name,addition-subtraction,arithmetic
+420,measuring_and_comparing_angles,measuring and comparing angles,exercise.name,segments-and-angles,analytic-geometry
+421,measuring_angles,measuring angles,exercise.name,segments-and-angles,analytic-geometry
+422,measuring_lengths_1,measuring lengths 1,exercise.name,basic-geometry,geometry
+423,measuring_lengths_2,measuring lengths 2,exercise.name,basic-geometry,geometry
+424,measuring_lengths_with_different_units,measuring lengths with different units,exercise.name,basic-geometry,geometry
+425,measuring_segments,measuring segments,exercise.name,segments-and-angles,analytic-geometry
+426,meters_and_centimeters,meters and centimeters,exercise.name,decimals,arithmetic
+427,meters_and_centimeters_conversion,meters and centimeters conversion,exercise.name,unit-conversion,arithmetic
+428,metric_area_unit_comparison,metric area unit comparison,exercise.name,unit-conversion,arithmetic
+429,metric_area_unit_conversion,metric area unit conversion,exercise.name,unit-conversion,arithmetic
+430,metric_weight_unit_conversion,metric weight unit conversion,exercise.name,unit-conversion,arithmetic
+431,metric_weight_unit_selection,metric weight unit selection,exercise.name,unit-conversion,arithmetic
+432,metric_weight_unit_word_problem,metric weight unit word problem,exercise.name,unit-conversion,arithmetic
+433,midpoint_coordinates,midpoint coordinates,exercise.name,segments-and-angles,analytic-geometry
+434,midpoint_formula,midpoint formula,exercise.name,pythagorean-theorem,algebra
+435,midpoint_of_a_segment,midpoint of a segment,exercise.name,segments-and-angles,analytic-geometry
+436,millimeter_and_centimeter,millimeter and centimeter,exercise.name,decimals,arithmetic
+437,morning_afternoon_night,morning afternoon night,exercise.name,telling-time,arithmetic
+438,moving_points,moving points,exercise.name,linear-equations-and-inequalitie,algebra
+439,multiple_brackets,multiple brackets,exercise.name,solving-linear-equations-and-inequalities,algebra
+440,multiple_proportions_reasoning,multiple proportions reasoning,exercise.name,rates-and-ratios,arithmetic
+441,multiple_unit_transate,multiple unit transate,exercise.name,decimals,arithmetic
+442,multiplication_0.5,multiplication 0.5,exercise.name,multiplication-division,arithmetic
+443,multiplication_1,multiplication 1,exercise.name,multiplication-division,arithmetic
+444,multiplication_1.5,multiplication 1.5,exercise.name,multiplication-division,arithmetic
+445,multiplication_2,multiplication 2,exercise.name,multiplication-division,arithmetic
+446,multiplication_3,multiplication 3,exercise.name,multiplication-division,arithmetic
+447,multiplication_4,multiplication 4,exercise.name,multiplication-division,arithmetic
+448,multiplication_and_division_order,multiplication and division order,exercise.name,multiplication-division,arithmetic
+449,multiplication_and_division_word_problems,multiplication and division word problems,exercise.name,multiplication-division,arithmetic
+450,multiplication_association_word_problems,multiplication association word problems,exercise.name,order-of-operations,arithmetic
+451,multiplication_formula_1,multiplication formula 1,exercise.name,polynomials,algebra
+452,multiplication_formula_add,multiplication formula add,exercise.name,polynomials,algebra
+453,multiplication_formula_minus,multiplication formula minus,exercise.name,polynomials,algebra
+454,multiplication_formula_sub,multiplication formula sub,exercise.name,polynomials,algebra
+455,multiplication_with_carrying,multiplication with carrying,exercise.name,multiplication-division,arithmetic
+456,multiplication_word_problems,multiplication word problems,exercise.name,multiplication-division,arithmetic
+457,multiplicative_problems,multiplicative problems,exercise.name,fractions,arithmetic
+458,multiply_by_tens,multiply by tens,exercise.name,multiplication-division,arithmetic
+459,multiplying_2_digits_by_2_digits_with_area_models,multiplying 2 digits by 2 digits with area models,exercise.name,multiplication-division,arithmetic
+460,multiplying_and_dividing,multiplying and dividing,exercise.name,multiplication-division,arithmetic
+461,multiplying_and_dividing_negative_numbers,multiplying and dividing negative numbers,exercise.name,absolute-value,algebra
+462,multiplying_and_dividing_negative_numbers_new,multiplying and dividing negative numbers new,exercise.name,absolute-value,algebra
+463,multiplying_and_dividing_scientific_notation,multiplying and dividing scientific notation,exercise.name,exponents-radicals,algebra
+464,multiplying_complex_numbers,multiplying complex numbers,exercise.name,complex-numbers,algebra
+465,multiplying_decimal_integer,multiplying decimal integer,exercise.name,decimals,arithmetic
+466,multiplying_decimals,multiplying decimals,exercise.name,decimals,arithmetic
+467,multiplying_expressions_0.5,multiplying expressions 0.5,exercise.name,polynomials,algebra
+468,multiplying_expressions_1,multiplying expressions 1,exercise.name,polynomials,algebra
+469,multiplying_fractions,multiplying fractions,exercise.name,fractions,arithmetic
+470,multiplying_fractions_0.5,multiplying fractions 0.5,exercise.name,fractions,arithmetic
+471,multiplying_fractions_and_whole_numbers_word_problems,multiplying fractions and whole numbers word problems,exercise.name,fractions,arithmetic
+472,multiplying_fractions_by_integers,multiplying fractions by integers,exercise.name,fractions,arithmetic
+473,multiplying_fractions_word_problems,multiplying fractions word problems,exercise.name,fractions,arithmetic
+474,multiplying_mixed_numbers_1,multiplying mixed numbers 1,exercise.name,fractions,arithmetic
+475,multiplying_polynomials,multiplying polynomials,exercise.name,polynomials,algebra
+476,multiplying_radicals,multiplying radicals,exercise.name,exponents-radicals,algebra
+477,naming_shapes,naming shapes,exercise.name,basic-geometry,geometry
+478,naming_shapes_2,naming shapes 2,exercise.name,basic-geometry,geometry
+479,narrative_and_opposite_narrative,narrative and opposite narrative,exercise.name,logical-reasoning,logics
+480,nature_of_isosceles_triangle,nature of isosceles triangle,exercise.name,triangle-properties,geometry
+481,negative_number_word_problems,negative number word problems,exercise.name,absolute-value,algebra
+482,negative_numbers_multiply_divide,negative numbers multiply divide,exercise.name,absolute-value,algebra
+483,negative_nums_on_num_line_without_reference_to_zero,negative nums on num line without reference to zero,exercise.name,absolute-value,algebra
+484,new_definitions_1,new definitions 1,exercise.name,algebra-functions,algebra
+485,new_definitions_2,new definitions 2,exercise.name,algebra-functions,algebra
+486,notation_calculation_type,notation calculation type,exercise.name,order-of-operations,arithmetic
+487,number_line,number line,exercise.name,addition-subtraction,arithmetic
+488,number_line_0.5,number line 0.5,exercise.name,absolute-value,algebra
+489,number_line_0.5_new,number line 0.5 new,exercise.name,absolute-value,algebra
+490,number_line_0.7,number line 0.7,exercise.name,absolute-value,algebra
+491,number_line_0.7_new,number line 0.7 new,exercise.name,absolute-value,algebra
+492,number_line_2,number line 2,exercise.name,absolute-value,algebra
+493,number_line_3,number line 3,exercise.name,absolute-value,algebra
+494,number_line_4,number line 4,exercise.name,absolute-value,algebra
+495,number_properties_terminology_1,number properties terminology 1,exercise.name,order-of-operations,arithmetic
+496,number_sense_length_l1,number sense length l1,exercise.name,quantity-sense,arithmetic
+497,number_sense_length_l2,number sense length l2,exercise.name,quantity-sense,arithmetic
+498,number_sense_length_l3,number sense length l3,exercise.name,quantity-sense,arithmetic
+499,number_sense_weight_L1,number sense weight L1,exercise.name,quantity-sense,arithmetic
+500,number_sense_weight_l1,number sense weight l1,exercise.name,quantity-sense,arithmetic
+501,number_sense_weight_l2,number sense weight l2,exercise.name,quantity-sense,arithmetic
+502,number_sense_weight_l3,number sense weight l3,exercise.name,quantity-sense,arithmetic
+503,number_sequence_within_ten,number sequence within ten,exercise.name,addition-subtraction,arithmetic
+504,number_within_fifty,number within fifty,exercise.name,addition-subtraction,arithmetic
+505,nutrition_bctest_cap,nutrition bctest cap,exercise.name,biology,biology
+506,one_more_one_less,one more one less,exercise.name,addition-subtraction,arithmetic
+507,one_step_equation_problems,one step equation problems,exercise.name,solving-linear-equations-and-inequalities,algebra
+508,one_step_equations,one step equations,exercise.name,solving-linear-equations-and-inequalities,algebra
+509,one_step_equations_0.5,one step equations 0.5,exercise.name,solving-linear-equations-and-inequalities,algebra
+510,one_step_inequalities,one step inequalities,exercise.name,solving-linear-equations-and-inequalities,algebra
+511,operations_with_negative_numbers,operations with negative numbers,exercise.name,absolute-value,algebra
+512,order_by_length,order by length,exercise.name,N/A,N/A
+513,order_of_operations,order of operations,exercise.name,order-of-operations,arithmetic
+514,ordering_decimals_new,ordering decimals new,exercise.name,decimals,arithmetic
+515,ordering_fractions,ordering fractions,exercise.name,fractions,arithmetic
+516,ordering_improper_fractions_and_mixed_numbers,ordering improper fractions and mixed numbers,exercise.name,fractions,arithmetic
+517,ordering_negative_numbers,ordering negative numbers,exercise.name,absolute-value,algebra
+518,ordering_numbers,ordering numbers,exercise.name,fractions,arithmetic
+519,ordering_objects,ordering objects,exercise.name,N/A,N/A
+520,parabola_intuition_1,parabola intuition 1,exercise.name,conic-sections,algebra
+521,parabola_intuition_2,parabola intuition 2,exercise.name,conic-sections,algebra
+522,parabola_intuition_3,parabola intuition 3,exercise.name,conic-sections,algebra
+523,parallel_and_perpendicular,parallel and perpendicular,exercise.name,basic-geometry,geometry
+524,parallel_lines_1,parallel lines 1,exercise.name,parallel-and-perpendicular-lines,geometry
+525,parallel_lines_2,parallel lines 2,exercise.name,parallel-and-perpendicular-lines,geometry
+526,parallel_lines_proportion,parallel lines proportion,exercise.name,parallel-and-perpendicular-lines,geometry
+527,parallelogram_concept_and_application,parallelogram concept and application,exercise.name,quadrilaterals-and-polygons,geometry
+528,parts_of_circles,parts of circles,exercise.name,basic-geometry,geometry
+529,percentage_concept,percentage concept,exercise.name,statistics,probability-statistics
+530,percentage_word_problems_1,percentage word problems 1,exercise.name,ratio-percentage,arithmetic
+531,percentage_word_problems_2,percentage word problems 2,exercise.name,ratio-percentage,arithmetic
+532,perimeter_1,perimeter 1,exercise.name,basic-geometry,geometry
+533,perimeter_deduction,perimeter deduction,exercise.name,basic-geometry,geometry
+534,perimeter_of_combined_shapes,perimeter of combined shapes,exercise.name,basic-geometry,geometry
+535,perimeter_of_sector,perimeter of sector,exercise.name,circle-properties,geometry
+536,perimeter_of_squares_and_rectangles,perimeter of squares and rectangles,exercise.name,basic-geometry,geometry
+537,permutations_1,permutations 1,exercise.name,probability,probability-statistics
+538,place_value,place value,exercise.name,decimals,arithmetic
+539,place_value_big_number,place value big number,exercise.name,decimals,arithmetic
+540,place_value_concept,place value concept,exercise.name,decimals,arithmetic
+541,planar_graph_resizing,planar graph resizing,exercise.name,congruent-triangles,geometry
+542,planting_problems,planting problems,exercise.name,probability,probability-statistics
+543,plotting_the_line_of_best_fit,plotting the line of best fit,exercise.name,statistics,probability-statistics
+544,plugging_in_values,plugging in values,exercise.name,linear-equations-and-inequalitie,algebra
+545,point_slope_form,point slope form,exercise.name,linear-equations-and-inequalitie,algebra
+546,points_lines_and_planes,points lines and planes,exercise.name,segments-and-angles,analytic-geometry
+547,polygon_geometry_characteristic,polygon geometry characteristic,exercise.name,congruent-triangles,geometry
+548,polygon_similarity,polygon similarity,exercise.name,similar-triangle,geometry
+549,polynomial_concept_and_proper_noun,polynomial concept and proper noun,exercise.name,polynomials,algebra
+550,position_relation_between_circle_point,position relation between circle point,exercise.name,circle-properties,geometry
+551,power_rule,power rule,exercise.name,calculus,calculus
+552,prime_factorization,prime factorization,exercise.name,factors-multiples,arithmetic
+553,prime_numbers,prime numbers,exercise.name,factors-multiples,arithmetic
+554,probability_1,probability 1,exercise.name,probability,probability-statistics
+555,product_rule,product rule,exercise.name,calculus,calculus
+556,properties_of_incenters,properties of incenters,exercise.name,quadrilaterals-and-polygons,geometry
+557,properties_of_numbers_1,properties of numbers 1,exercise.name,order-of-operations,arithmetic
+558,properties_of_numbers_2,properties of numbers 2,exercise.name,order-of-operations,arithmetic
+559,proportional_calculation,proportional calculation,exercise.name,rates-and-ratios,arithmetic
+560,proportional_life_problems,proportional life problems,exercise.name,rates-and-ratios,arithmetic
+561,proportional_or_inverse_proportional,proportional or inverse proportional,exercise.name,rates-and-ratios,arithmetic
+562,proportions_1,proportions 1,exercise.name,rates-and-ratios,arithmetic
+563,proportions_2,proportions 2,exercise.name,rates-and-ratios,arithmetic
+564,proportions_inner_outer_product,proportions inner outer product,exercise.name,rates-and-ratios,arithmetic
+565,pyramidal_prism,pyramidal prism,exercise.name,area-perimeter-and-volume,geometry
+566,pythagorean_thaorem_application,pythagorean thaorem application,exercise.name,pythagorean-theorem,algebra
+567,pythagorean_theorem_1,pythagorean theorem 1,exercise.name,pythagorean-theorem,algebra
+568,pythagorean_theorem_2,pythagorean theorem 2,exercise.name,trigonometry,analytic-geometry
+569,quadratic_equation,quadratic equation,exercise.name,quadtratics,algebra
+570,quadratic_function_concept,quadratic function concept,exercise.name,algebra-functions,algebra
+571,quadratic_function_graphing,quadratic function graphing,exercise.name,algebra-functions,algebra
+572,quadratic_function_maximum_and_minimum,quadratic function maximum and minimum,exercise.name,algebra-functions,algebra
+573,quadratic_function_word_problem,quadratic function word problem,exercise.name,algebra-functions,algebra
+574,quadratic_polynomial_word_problem,quadratic polynomial word problem,exercise.name,quadtratics,algebra
+575,quadratics_word_problems,quadratics word problems,exercise.name,quadtratics,algebra
+576,quadrilateral_angles,quadrilateral angles,exercise.name,quadrilaterals-and-polygons,geometry
+577,quadrilateral_types,quadrilateral types,exercise.name,quadrilaterals-and-polygons,geometry
+578,quotient_rule,quotient rule,exercise.name,calculus,calculus
+579,radians_and_degrees,radians and degrees,exercise.name,trigonometry,analytic-geometry
+580,radians_to_degrees,radians to degrees,exercise.name,trigonometry,analytic-geometry
+581,radical_equations,radical equations,exercise.name,exponents-radicals,algebra
+582,radical_multiplication_and_division,radical multiplication and division,exercise.name,exponents-radicals,algebra
+583,radius_and_diameter,radius and diameter,exercise.name,basic-geometry,geometry
+584,radius_angle,radius angle,exercise.name,circle-properties,geometry
+585,radius_angle_by_percentage,radius angle by percentage,exercise.name,circle-properties,geometry
+586,radius_diameter_and_circumference,radius diameter and circumference,exercise.name,basic-geometry,geometry
+587,radius_diameter_and_circumference_1,radius diameter and circumference 1,exercise.name,basic-geometry,geometry
+588,radius_diameter_and_circumference_314_1,radius diameter and circumference 314 1,exercise.name,basic-geometry,geometry
+589,range_of_a_function,range of a function,exercise.name,algebra-functions,algebra
+590,range_of_triangle_sides_2,range of triangle sides 2,exercise.name,triangle-properties,geometry
+591,range_quarter_case_chart,range quarter case chart,exercise.name,statistics,probability-statistics
+592,rate_problems_0.5,rate problems 0.5,exercise.name,rates-and-ratios,arithmetic
+593,rate_problems_1,rate problems 1,exercise.name,rates-and-ratios,arithmetic
+594,rate_problems_2,rate problems 2,exercise.name,rates-and-ratios,arithmetic
+595,rate_unit_transform,rate unit transform,exercise.name,rates-and-ratios,arithmetic
+596,rates_and_ratios,rates and ratios,exercise.name,rates-and-ratios,arithmetic
+597,ratio,ratio,exercise.name,rates-and-ratios,arithmetic
+598,ratio_and_the_ratio_of,ratio and the ratio of,exercise.name,rates-and-ratios,arithmetic
+599,ratio_discount,ratio discount,exercise.name,rates-and-ratios,arithmetic
+600,ratio_money,ratio money,exercise.name,rates-and-ratios,arithmetic
+601,ratio_word_problems,ratio word problems,exercise.name,rates-and-ratios,arithmetic
+602,re_graphics,re graphics,exercise.name,basic-geometry,geometry
+603,reading_bar_charts_1,reading bar charts 1,exercise.name,statistics,probability-statistics
+604,reading_bar_charts_2,reading bar charts 2,exercise.name,statistics,probability-statistics
+605,reading_bar_charts_3,reading bar charts 3,exercise.name,statistics,probability-statistics
+606,reading_fractions_in_chinese,reading fractions in chinese,exercise.name,fractions,arithmetic
+607,reading_line_charts_1,reading line charts 1,exercise.name,statistics,probability-statistics
+608,reading_pictographs_1,reading pictographs 1,exercise.name,statistics,probability-statistics
+609,reading_pictographs_2,reading pictographs 2,exercise.name,statistics,probability-statistics
+610,reading_stem_and_leaf_plots,reading stem and leaf plots,exercise.name,statistics,probability-statistics
+611,reading_tables_1,reading tables 1,exercise.name,statistics,probability-statistics
+612,reading_tables_2,reading tables 2,exercise.name,statistics,probability-statistics
+613,realizing_inequalities,realizing inequalities,exercise.name,solving-linear-equations-and-inequalities,algebra
+614,recognize_decimal_percentile_position,recognize decimal percentile position,exercise.name,decimals,arithmetic
+615,recognize_graph_zoom_effect,recognize graph zoom effect,exercise.name,similar-triangle,geometry
+616,recognize_num_less_than_10000,recognize num less than 10000,exercise.name,addition-subtraction,arithmetic
+617,recognizing_conic_sections,recognizing conic sections,exercise.name,conic-sections,algebra
+618,recognizing_factoring,recognizing factoring,exercise.name,polynomials,algebra
+619,recognizing_fractions,recognizing fractions,exercise.name,fractions,arithmetic
+620,recognizing_fractions_0.5,recognizing fractions 0.5,exercise.name,fractions,arithmetic
+621,recognizing_rays_lines_and_line_segments,recognizing rays lines and line segments,exercise.name,segments-and-angles,analytic-geometry
+622,recognizing_shapes,recognizing shapes,exercise.name,basic-geometry,geometry
+623,recording_life _problem_by_expressions,recording life  problem by expressions,exercise.name,solving-linear-equations-and-inequalities,algebra
+624,recording_life_problem_by_expressions,recording life problem by expressions,exercise.name,solving-linear-equations-and-inequalities,algebra
+625,regrouping_decimals,regrouping decimals,exercise.name,decimals,arithmetic
+626,regular_number_of_columns,regular number of columns,exercise.name,sequence_and_series,arithmetic
+627,relationships_linear_equations,relationships linear equations,exercise.name,linear-equations-and-inequalitie,algebra
+628,repeated_addition,repeated addition,exercise.name,addition-subtraction,arithmetic
+629,represent_by_symbol_addend,represent by symbol addend,exercise.name,solving-linear-equations-and-inequalities,algebra
+630,represent_by_symbol_dividend,represent by symbol dividend,exercise.name,solving-linear-equations-and-inequalities,algebra
+631,represent_by_symbol_multiplier,represent by symbol multiplier,exercise.name,solving-linear-equations-and-inequalities,algebra
+632,represent_by_symbol_subtrahend,represent by symbol subtrahend,exercise.name,solving-linear-equations-and-inequalities,algebra
+633,representing_numbers,representing numbers,exercise.name,addition-subtraction,arithmetic
+634,reproduction,reproduction,exercise.name,N/A,N/A
+635,reproduction_bctest_cap,reproduction bctest cap,exercise.name,biology,biology
+636,rounding_numbers,rounding numbers,exercise.name,decimals,arithmetic
+637,rounding_whole_numbers,rounding whole numbers,exercise.name,decimals,arithmetic
+638,same_side_exterior_angles,same side exterior angles,exercise.name,parallel-and-perpendicular-lines,geometry
+639,same_side_exterior_angles_2,same side exterior angles 2,exercise.name,parallel-and-perpendicular-lines,geometry
+640,same_side_interior_angles,same side interior angles,exercise.name,parallel-and-perpendicular-lines,geometry
+641,same_side_interior_angles_2,same side interior angles 2,exercise.name,parallel-and-perpendicular-lines,geometry
+642,scale,scale,exercise.name,rates-and-ratios,arithmetic
+643,scale_see_compare_see,scale see compare see,exercise.name,unit-conversion,arithmetic
+644,scaling_vectors,scaling vectors,exercise.name,vectors-matrix,algebra
+645,scientific_notation,scientific notation,exercise.name,exponents-radicals,algebra
+646,scientific_notation_decimals,scientific notation decimals,exercise.name,exponents-radicals,algebra
+647,scientific_notation_intuition,scientific notation intuition,exercise.name,exponents-radicals,algebra
+648,sectors_as_fraction_of_circles_1,sectors as fraction of circles 1,exercise.name,circle-properties,geometry
+649,sectors_as_fraction_of_circles_2,sectors as fraction of circles 2,exercise.name,circle-properties,geometry
+650,segment_addition,segment addition,exercise.name,segments-and-angles,analytic-geometry
+651,separation_and_union,separation and union,exercise.name,addition-subtraction,arithmetic
+652,seq-arithmetic-means-1,seq-arithmetic-means-1,exercise.name,sequence_and_series,arithmetic
+653,seq-arithmetic-means-2,seq-arithmetic-means-2,exercise.name,sequence_and_series,arithmetic
+654,seq-arithmetic-sequences-l1,seq-arithmetic-sequences-l1,exercise.name,sequence_and_series,arithmetic
+655,seq-arithmetic-sequences-l2,seq-arithmetic-sequences-l2,exercise.name,sequence_and_series,arithmetic
+656,seq-understaning-arithmetic-sequence,seq-understaning-arithmetic-sequence,exercise.name,N/A,N/A
+657,seq-understaning-arithmetic-sequence-1,seq-understaning-arithmetic-sequence-1,exercise.name,N/A,N/A
+658,seq-understaning-arithmetic-sequence-2,seq-understaning-arithmetic-sequence-2,exercise.name,N/A,N/A
+659,seq_sequence_exam_1,seq sequence exam 1,exercise.name,sequence_and_series,arithmetic
+660,seq_sequence_exam_2,seq sequence exam 2,exercise.name,sequence_and_series,arithmetic
+661,seq_sequence_exam_3,seq sequence exam 3,exercise.name,sequence_and_series,arithmetic
+662,seq_sequence_pattern_1,seq sequence pattern 1,exercise.name,sequence_and_series,arithmetic
+663,seq_sequence_pattern_2,seq sequence pattern 2,exercise.name,sequence_and_series,arithmetic
+664,seq_understanding_sequence_1,seq understanding sequence 1,exercise.name,sequence_and_series,arithmetic
+665,seq_understanding_sequence_2,seq understanding sequence 2,exercise.name,sequence_and_series,arithmetic
+666,seq_understaning_arithmetic_sequence_1,seq understaning arithmetic sequence 1,exercise.name,sequence_and_series,arithmetic
+667,seq_understaning_arithmetic_sequence_2,seq understaning arithmetic sequence 2,exercise.name,sequence_and_series,arithmetic
+668,sequences_word_problems,sequences word problems,exercise.name,sequence_and_series,arithmetic
+669,shaded_areas,shaded areas,exercise.name,area-perimeter-and-volume,geometry
+670,shifting_and_reflecting_functions,shifting and reflecting functions,exercise.name,algebra-functions,algebra
+671,short_divide_gcf_and_lcm,short divide gcf and lcm,exercise.name,factors-multiples,arithmetic
+672,side_length_cube_and_relationship_with_volume_cuboid,side length cube and relationship with volume cuboid,exercise.name,N/A,N/A
+673,sides_and_angles_of_simple_shapes,sides and angles of simple shapes,exercise.name,basic-geometry,geometry
+674,significant_figures_1,significant figures 1,exercise.name,exponents-radicals,algebra
+675,similar_triangles_1,similar triangles 1,exercise.name,similar-triangle,geometry
+676,similar_triangles_2,similar triangles 2,exercise.name,similar-triangle,geometry
+677,similar_triangles_review,similar triangles review,exercise.name,similar-triangle,geometry
+678,simple_calculation_of_composite_volume,simple calculation of composite volume,exercise.name,N/A,N/A
+679,simple_hologram_concept,simple hologram concept,exercise.name,area-perimeter-and-volume,geometry
+680,simple_hologram_surface_area,simple hologram surface area,exercise.name,area-perimeter-and-volume,geometry
+681,simplificate_ractional_formula,simplificate ractional formula,exercise.name,solving-linear-equations-and-inequalities,algebra
+682,simplify_expressions_w_two_var_1,simplify expressions w two var 1,exercise.name,solving-linear-equations-and-inequalities,algebra
+683,simplify_expressions_w_two_var_2,simplify expressions w two var 2,exercise.name,solving-linear-equations-and-inequalities,algebra
+684,simplify_expressions_w_two_var_3,simplify expressions w two var 3,exercise.name,solving-linear-equations-and-inequalities,algebra
+685,simplify_the_root_type,simplify the root type,exercise.name,exponents-radicals,algebra
+686,simplifying_expressions_with_exponents,simplifying expressions with exponents,exercise.name,exponents-radicals,algebra
+687,simplifying_fractions,simplifying fractions,exercise.name,fractions,arithmetic
+688,simplifying_radicals,simplifying radicals,exercise.name,exponents-radicals,algebra
+689,simplifying_rational_expressions_1,simplifying rational expressions 1,exercise.name,quadtratics,algebra
+690,simplifying_rational_expressions_2,simplifying rational expressions 2,exercise.name,quadtratics,algebra
+691,skip_counting_by_100s,skip counting by 100s,exercise.name,addition-subtraction,arithmetic
+692,skip_counting_by_10s,skip counting by 10s,exercise.name,addition-subtraction,arithmetic
+693,skip_counting_by_5s,skip counting by 5s,exercise.name,addition-subtraction,arithmetic
+694,slope_intercept_form,slope intercept form,exercise.name,linear-equations-and-inequalitie,algebra
+695,slope_of_a_line,slope of a line,exercise.name,linear-equations-and-inequalitie,algebra
+696,solid_geometry,solid geometry,exercise.name,area-perimeter-and-volume,geometry
+697,solutions_to_systems_of_equations,solutions to systems of equations,exercise.name,systems-of-eq-and-ineq,algebra
+698,solving_for_a_variable,solving for a variable,exercise.name,solving-linear-equations-and-inequalities,algebra
+699,solving_for_the_x-intercept,solving for the x-intercept,exercise.name,linear-equations-and-inequalitie,algebra
+700,solving_for_the_y-intercept,solving for the y-intercept,exercise.name,linear-equations-and-inequalitie,algebra
+701,solving_linear_equations,solving linear equations,exercise.name,solving-linear-equations-and-inequalities,algebra
+702,solving_linear_inequalities,solving linear inequalities,exercise.name,solving-linear-equations-and-inequalities,algebra
+703,solving_problems_with_line_plots_1,solving problems with line plots 1,exercise.name,complex-numbers,algebra
+704,solving_problems_with_picture_graphs_1,solving problems with picture graphs 1,exercise.name,statistics,probability-statistics
+705,solving_quadratics_by_factoring,solving quadratics by factoring,exercise.name,quadtratics,algebra
+706,solving_quadratics_by_factoring_2,solving quadratics by factoring 2,exercise.name,quadtratics,algebra
+707,solving_quadratics_by_taking_the_square_root,solving quadratics by taking the square root,exercise.name,quadtratics,algebra
+708,solving_similar_triangles_1,solving similar triangles 1,exercise.name,similar-triangle,geometry
+709,solving_similar_triangles_2,solving similar triangles 2,exercise.name,similar-triangle,geometry
+710,sort-groups-by-count_1,sort-groups-by-count 1,exercise.name,statistics,probability-statistics
+711,special_derivatives,special derivatives,exercise.name,calculus,calculus
+712,special_right_triangles,special right triangles,exercise.name,pythagorean-theorem,algebra
+713,special_triangle_and_quadrilateral_concept,special triangle and quadrilateral concept,exercise.name,quadrilaterals-and-polygons,geometry
+714,speed_applying,speed applying,exercise.name,rates-and-ratios,arithmetic
+715,speed_equal_to_distance_divide_time,speed equal to distance divide time,exercise.name,rates-and-ratios,arithmetic
+716,square_cm_square_m_unit_transform,square cm square m unit transform,exercise.name,area-perimeter-and-volume,geometry
+717,square_root_calculation_3,square root calculation 3,exercise.name,exponents-radicals,algebra
+718,square_roots,square roots,exercise.name,exponents-radicals,algebra
+719,square_roots_2,square roots 2,exercise.name,exponents-radicals,algebra
+720,standard_deviation,standard deviation,exercise.name,statistics,probability-statistics
+721,statistical_table_and_chart,statistical table and chart,exercise.name,statistics,probability-statistics
+722,subtract_of_positive_negative_fraction,subtract of positive negative fraction,exercise.name,fractions,arithmetic
+723,subtracting_decimals,subtracting decimals,exercise.name,decimals,arithmetic
+724,subtracting_decimals_0.5,subtracting decimals 0.5,exercise.name,decimals,arithmetic
+725,subtracting_fractions,subtracting fractions,exercise.name,fractions,arithmetic
+726,subtracting_fractions_with_common_denominators,subtracting fractions with common denominators,exercise.name,fractions,arithmetic
+727,subtraction_1,subtraction 1,exercise.name,addition-subtraction,arithmetic
+728,subtraction_2,subtraction 2,exercise.name,addition-subtraction,arithmetic
+729,subtraction_3,subtraction 3,exercise.name,addition-subtraction,arithmetic
+730,subtraction_4,subtraction 4,exercise.name,addition-subtraction,arithmetic
+731,subtraction_and_addition,subtraction and addition,exercise.name,addition-subtraction,arithmetic
+732,subtraction_of_vary_denominator_fraction,subtraction of vary denominator fraction,exercise.name,fractions,arithmetic
+733,subtraction_within_20,subtraction within 20,exercise.name,addition-subtraction,arithmetic
+734,supplementary_angles,supplementary angles,exercise.name,segments-and-angles,analytic-geometry
+735,surface_area_of_cylinders,surface area of cylinders,exercise.name,area-perimeter-and-volume,geometry
+736,surface_area_of_rectangular_boxes,surface area of rectangular boxes,exercise.name,area-perimeter-and-volume,geometry
+737,symmetry_concept_and_application,symmetry concept and application,exercise.name,transformations,geometry
+738,systems_of_equ_elimination_1,systems of equ elimination 1,exercise.name,systems-of-eq-and-ineq,algebra
+739,systems_of_equ_substitution_1,systems of equ substitution 1,exercise.name,systems-of-eq-and-ineq,algebra
+740,systems_of_equ_substitution_2,systems of equ substitution 2,exercise.name,systems-of-eq-and-ineq,algebra
+741,systems_of_equations,systems of equations,exercise.name,systems-of-eq-and-ineq,algebra
+742,systems_of_equations_with_elimination,systems of equations with elimination,exercise.name,systems-of-eq-and-ineq,algebra
+743,systems_of_equations_with_elimination_0.5,systems of equations with elimination 0.5,exercise.name,systems-of-eq-and-ineq,algebra
+744,systems_of_equations_with_elimination_2,systems of equations with elimination 2,exercise.name,systems-of-eq-and-ineq,algebra
+745,systems_of_equations_with_elimination_3,systems of equations with elimination 3,exercise.name,systems-of-eq-and-ineq,algebra
+746,systems_of_equations_with_substitution,systems of equations with substitution,exercise.name,systems-of-eq-and-ineq,algebra
+747,systems_of_equations_word_problems,systems of equations word problems,exercise.name,systems-of-eq-and-ineq,algebra
+748,telling_time,telling time,exercise.name,telling-time,arithmetic
+749,telling_time_0.5,telling time 0.5,exercise.name,telling-time,arithmetic
+750,telling_time_2,telling time 2,exercise.name,telling-time,arithmetic
+751,telling_time_comparing,telling time comparing,exercise.name,telling-time,arithmetic
+752,tenfold_and_hundred_fold,tenfold and hundred fold,exercise.name,addition-subtraction,arithmetic
+753,the_complex_plane,the complex plane,exercise.name,complex-numbers,algebra
+754,the_four_arithmetic_exponentially,the four arithmetic exponentially,exercise.name,exponents-radicals,algebra
+755,the_fundamental_theorem_of_arithmetic,the fundamental theorem of arithmetic,exercise.name,factors-multiples,arithmetic
+756,time_terminology,time terminology,exercise.name,telling-time,arithmetic
+757,time_units_transformation_1,time units transformation 1,exercise.name,telling-time,arithmetic
+758,time_units_transformation_2,time units transformation 2,exercise.name,telling-time,arithmetic
+759,time_units_transformation_3,time units transformation 3,exercise.name,telling-time,arithmetic
+760,time_word_problem_1,time word problem 1,exercise.name,telling-time,arithmetic
+761,time_word_problem_2,time word problem 2,exercise.name,telling-time,arithmetic
+762,time_word_problem_3,time word problem 3,exercise.name,telling-time,arithmetic
+763,time_word_problem_4,time word problem 4,exercise.name,telling-time,arithmetic
+764,time_word_problem_5,time word problem 5,exercise.name,telling-time,arithmetic
+765,transportation_bctest_cap,transportation bctest cap,exercise.name,biology,biology
+766,trapezoid_concept_and_application,trapezoid concept and application,exercise.name,quadrilaterals-and-polygons,geometry
+767,triangle_angles_1,triangle angles 1,exercise.name,triangle-properties,geometry
+768,triangle_angles_sum,triangle angles sum,exercise.name,triangle-properties,geometry
+769,triangle_central_core_concept,triangle central core concept,exercise.name,triangle-properties,geometry
+770,triangle_inequality_theorem,triangle inequality theorem,exercise.name,triangle-properties,geometry
+771,triangle_length_of_side,triangle length of side,exercise.name,triangle-properties,geometry
+772,triangle_types,triangle types,exercise.name,triangle-properties,geometry
+773,triangles_congruent_nature_aas,triangles congruent nature aas,exercise.name,congruent-triangles,geometry
+774,triangles_congruent_nature_asa,triangles congruent nature asa,exercise.name,congruent-triangles,geometry
+775,triangles_congruent_nature_rhs,triangles congruent nature rhs,exercise.name,congruent-triangles,geometry
+776,triangles_congruent_nature_sas,triangles congruent nature sas,exercise.name,congruent-triangles,geometry
+777,triangles_congruent_nature_sss,triangles congruent nature sss,exercise.name,congruent-triangles,geometry
+778,triangles_similar_nature,triangles similar nature,exercise.name,similar-triangle,geometry
+779,trig_identities_1,trig identities 1,exercise.name,trigonometry,analytic-geometry
+780,trigonometry_0.5,trigonometry 0.5,exercise.name,trigonometry,analytic-geometry
+781,trigonometry_1,trigonometry 1,exercise.name,trigonometry,analytic-geometry
+782,trigonometry_1.5,trigonometry 1.5,exercise.name,trigonometry,analytic-geometry
+783,trigonometry_2,trigonometry 2,exercise.name,trigonometry,analytic-geometry
+784,understand_circle,understand circle,exercise.name,basic-geometry,geometry
+785,understand_coins,understand coins,exercise.name,addition-subtraction,arithmetic
+786,understand_equivalent_axiom,understand equivalent axiom,exercise.name,solving-linear-equations-and-inequalities,algebra
+787,understand_large_numbers_and_conversion,understand large numbers and conversion,exercise.name,decimals,arithmetic
+788,understand_length_unit,understand length unit,exercise.name,decimals,arithmetic
+789,understand_percentage,understand percentage,exercise.name,ratio-percentage,arithmetic
+790,understand_range_of_graphie,understand range of graphie,exercise.name,area-perimeter-and-volume,geometry
+791,understanding_comparing_angle,understanding comparing angle,exercise.name,basic-geometry,geometry
+792,understanding_decimals_place_value,understanding decimals place value,exercise.name,decimals,arithmetic
+793,understanding_km,understanding km,exercise.name,decimals,arithmetic
+794,understanding_moving_the_decimal,understanding moving the decimal,exercise.name,decimals,arithmetic
+795,understanding_square_rectangular,understanding square rectangular,exercise.name,basic-geometry,geometry
+796,ungroup_median,ungroup median,exercise.name,statistics,probability-statistics
+797,unit_circle,unit circle,exercise.name,trigonometry,analytic-geometry
+798,unit_conversion_rate,unit conversion rate,exercise.name,rates-and-ratios,arithmetic
+799,units,units,exercise.name,rates-and-ratios,arithmetic
+800,using_fractions_to_divide_pizzas_pies_and_cakes,using fractions to divide pizzas pies and cakes,exercise.name,fractions,arithmetic
+801,variables_word_problems_1,variables word problems 1,exercise.name,solving-linear-equations-and-inequalities,algebra
+802,variables_word_problems_2,variables word problems 2,exercise.name,solving-linear-equations-and-inequalities,algebra
+803,variance,variance,exercise.name,statistics,probability-statistics
+804,vector_add_sub_two,vector add sub two,exercise.name,vectors-matrix,algebra
+805,vertex_of_a_parabola,vertex of a parabola,exercise.name,quadtratics,algebra
+806,vertical_and_parallel,vertical and parallel,exercise.name,basic-geometry,geometry
+807,vertical_angles,vertical angles,exercise.name,segments-and-angles,analytic-geometry
+808,vertical_angles_2,vertical angles 2,exercise.name,segments-and-angles,analytic-geometry
+809,vertical_concepts,vertical concepts,exercise.name,parallel-and-perpendicular-lines,geometry
+810,visualizing_equivalent_fraction,visualizing equivalent fraction,exercise.name,fractions,arithmetic
+811,volume_and_cc,volume and cc,exercise.name,area-perimeter-and-volume,geometry
+812,volume_box,volume box,exercise.name,area-perimeter-and-volume,geometry
+813,volume_box_cover,volume box cover,exercise.name,area-perimeter-and-volume,geometry
+814,volume_box_nocover,volume box nocover,exercise.name,area-perimeter-and-volume,geometry
+815,volume_container,volume container,exercise.name,area-perimeter-and-volume,geometry
+816,volume_container_hight,volume container hight,exercise.name,area-perimeter-and-volume,geometry
+817,volume_of_cylinders,volume of cylinders,exercise.name,area-perimeter-and-volume,geometry
+818,volume_of_rectangular_boxes,volume of rectangular boxes,exercise.name,area-perimeter-and-volume,geometry
+819,volume_of_rectangular_boxes_2,volume of rectangular boxes 2,exercise.name,area-perimeter-and-volume,geometry
+820,volume_of_rectangular_boxes_3,volume of rectangular boxes 3,exercise.name,area-perimeter-and-volume,geometry
+821,volume_of_triangular_prisms,volume of triangular prisms,exercise.name,area-perimeter-and-volume,geometry
+822,volume_space,volume space,exercise.name,area-perimeter-and-volume,geometry
+823,volume_unit_conversion,volume unit conversion,exercise.name,area-perimeter-and-volume,geometry
+824,word_problem_formula_translate,word problem formula translate,exercise.name,order-of-operations,arithmetic
+825,writing_and_interpreting_decimals,writing and interpreting decimals,exercise.name,decimals,arithmetic
+826,writing_expressions_1,writing expressions 1,exercise.name,solving-linear-equations-and-inequalities,algebra
+827,writing_expressions_2,writing expressions 2,exercise.name,solving-linear-equations-and-inequalities,algebra
+828,writing_expressions_3,writing expressions 3,exercise.name,solving-linear-equations-and-inequalities,algebra
+829,writing_expressions_w_two_var,writing expressions w two var,exercise.name,solving-linear-equations-and-inequalities,algebra
+830,writing_fractions_1,writing fractions 1,exercise.name,fractions,arithmetic
+831,writing_proportions,writing proportions,exercise.name,rates-and-ratios,arithmetic
+832,z_scores_1,z scores 1,exercise.name,statistics,probability-statistics
+833,z_scores_2,z scores 2,exercise.name,statistics,probability-statistics
+834,z_scores_3,z scores 3,exercise.name,statistics,probability-statistics

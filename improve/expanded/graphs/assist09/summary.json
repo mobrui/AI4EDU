@@ -1,0 +1,13 @@
+{
+  "before": {
+    "P": 61,
+    "S": 24,
+    "isolated": 30
+  },
+  "after": {
+    "P": 61,
+    "S": 65,
+    "isolated": 16
+  },
+  "cycles": 0
+}

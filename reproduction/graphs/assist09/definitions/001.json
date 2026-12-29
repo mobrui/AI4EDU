@@ -1,0 +1,42 @@
+{
+  "body": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "thinking": {
+      "type": "disabled"
+    },
+    "max_tokens": 2500,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Act as a mathematics educator. Generate concise definitions of these curriculum concepts to support later inference of direct prerequisites and close similarities. Review each for correctness and distinguish related skills. Never state relations as facts solely from adjacency. Exactly one plain line per ID: K123: explanation (at most 11 words). No other output.\nK51: Unit Rate\nK52: Scientific Notation\nK53: Divisibility Rules\nK54: Prime Number\nK55: Absolute Value\nK56: Exponents\nK58: Pattern Finding\nK67: D.4.8-understanding-concept-of-probabilities\nK68: Absolute Value\nK69: Algebraic Simplification\nK70: Algebraic Solving\nK71: Choose an Equation from Given Information\nK74: Percent Discount\nK75: Percents\nK76: Rate\nK78: Multiplication and Division Positive Decimals\nK79: Addition and Subtraction Integers\nK80: Addition and Subtraction Positive Decimals\nK81: Multiplication and Division Integers\nK82: Addition and Subtraction Fractions\nK83: Reflection\nK84: Rotations\nK85: Translations\nK86: Area Irregular Figure\nK87: Area Parallelogram\nK88: Area Rectangle\nK89: Area Trapezoid\nK90: Area Triangle\nK91: Surface Area Cylinder\nK92: Surface Area Rectangular Prism\nK93: Volume Cylinder\nK94: Volume Rectangular Prism\nK95: Volume Sphere\nK96: Order of Operations +,-,/,* () positive reals\nK97: Order of Operations All\nK98: Equation Solving Two or Fewer Steps\nK99: Equation Solving More Than Two Steps\nK100: Angles - Obtuse, Acute, and Right\nK101: Greatest Common Factor\nK103: Write Linear Equation from Ordered Pairs\nK104: Write Linear Equation from Situation\nK105: Recognize Linear Pattern\nK106: Write Linear Equation from Graph\nK107: Finding Slope From Situation\nK108: Finding Slope From Equation"
+      }
+    ]
+  },
+  "response": {
+    "id": "bfc3ff2d-da16-440a-8925-6e24ccf195b7",
+    "created": 1797207345,
+    "model": "deepseek-flash",
+    "usage": {
+      "prompt_tokens": 422,
+      "completion_tokens": 602,
+      "total_tokens": 1024,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 422
+    },
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "K51: A ratio comparing quantities with different units, expressed per one unit.\nK52: Expressing numbers as a coefficient times a power of ten.\nK53: Shortcut tests determining whether one integer divides another evenly.\nK54: A whole number greater than one with exactly two factors.\nK55: A number's distance from zero on the number line.\nK56: Notation showing repeated multiplication via a base and power.\nK58: Identifying regularity or structure in sequences, shapes, or numbers.\nK67: Quantifying likelihood of events using ratios of outcomes.\nK68: A number's distance from zero, always nonnegative.\nK69: Rewriting expressions into equivalent simpler forms using operations.\nK70: Finding unknown values satisfying equations through inverse operations.\nK71: Selecting an equation that models described relationships.\nK74: Reducing a price by a percentage of the original amount.\nK75: Rates, ratios, and proportions expressed per hundred.\nK76: A ratio comparing two quantities with different units.\nK78: Multiplying and dividing decimals with positive values.\nK79: Combining positive and negative integers via addition and subtraction.\nK80: Combining positive decimal values via addition and subtraction.\nK81: Multiplying and dividing positive and negative integers.\nK82: Combining fractional quantities via addition and subtraction.\nK83: Flipping a figure across a line to produce a mirror image.\nK84: Turning a figure about a fixed point by an angle.\nK85: Sliding a figure without rotating or reflecting it.\nK86: Computing area of shapes lacking simple standard formulas.\nK87: Area equals base times height for parallelograms.\nK88: Area equals length times width for rectangles.\nK89: Area equals half the sum of parallel bases times height.\nK90: Area equals half base times height for triangles.\nK91: Total area of a cylinder's curved surface plus two circular bases.\nK92: Sum of areas of six rectangular faces of a prism.\nK93: Space inside a cylinder, computed as base area times height.\nK94: Space inside a rectangular prism, length times width times height.\nK95: Space inside a sphere, four-thirds pi times radius cubed.\nK96: Evaluating expressions with four operations and parentheses on positive numbers.\nK97: Evaluating expressions applying all operations with correct precedence.\nK98: Solving equations requiring at most two inverse operations.\nK99: Solving equations requiring multiple sequential inverse operations.\nK100: Classifying angles by measure as less than, equal to, or greater than ninety.\nK101: Largest integer dividing two or more numbers without remainder.\nK103: Deriving a linear equation from two coordinate points.\nK104: Deriving a linear equation from a described real-world relationship.\nK105: Identifying constant-rate change characteristic of linear relationships.\nK106: Deriving a linear equation from its plotted line.\nK107: Determining rate of change from a described relationship.\nK108: Determining slope directly from a linear equation's coefficients."
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ]
+  }
+}
